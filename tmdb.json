@@ -870,7 +870,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://program.tving.com/tvn/snl",
-    "cached_at": "2026-11-27T23:17:46.101794+00:00"
+    "cached_at": "2026-11-28T22:03:56.624905+00:00"
   },
   "movie:1658705": {
     "id": 1658705,
@@ -925,7 +925,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.hbo.com/content/a-knight-of-the-seven-kingdoms",
-    "cached_at": "2026-11-27T23:17:46.213195+00:00"
+    "cached_at": "2026-11-28T22:03:56.659784+00:00"
   },
   "tv:33833": {
     "id": 33833,
@@ -946,7 +946,7 @@
     "cast": [],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:46.325427+00:00"
+    "cached_at": "2026-11-28T22:03:56.703163+00:00"
   },
   "tv:305719": {
     "id": 305719,
@@ -1878,8 +1878,8 @@
     "original_title": "너 말고 다른 연애",
     "poster_path": "/mryeyCsFApnwYDpDcy3I6fYx2Dd.jpg",
     "backdrop_path": "/moUjiEzpJVNZc7hyNRBbLPt0CPX.jpg",
-    "vote_average": 5.8,
-    "vote_count": 15,
+    "vote_average": 6.1,
+    "vote_count": 17,
     "release_date": "2026-09-12",
     "genres": [
       "드라마"
@@ -1893,7 +1893,7 @@
     ],
     "trailer_key": "nQWv70PTHFM",
     "homepage": "https://program.kbs.co.kr/2tv/drama/loveotherthanyours",
-    "cached_at": "2026-11-21T20:50:03.777393+00:00"
+    "cached_at": "2026-11-28T22:03:56.578749+00:00"
   },
   "movie:714650": {
     "id": 714650,
@@ -2716,8 +2716,8 @@
     "original_title": "군체",
     "poster_path": "/hDPGsJxo8xX0OyqcMB8xI3RdaF3.jpg",
     "backdrop_path": "/iGViga8sDCET1S6GfwOlAbuhSGQ.jpg",
-    "vote_average": 8.175,
-    "vote_count": 1627,
+    "vote_average": 8.167,
+    "vote_count": 1650,
     "release_date": "2026-05-21",
     "genres": [
       "공포",
@@ -2743,7 +2743,7 @@
     ],
     "trailer_key": "AZ6zGFKO1xQ",
     "homepage": "",
-    "cached_at": "2026-11-21T20:50:03.562310+00:00"
+    "cached_at": "2026-11-28T22:03:56.437309+00:00"
   },
   "movie:348": {
     "id": 348,
@@ -3701,15 +3701,15 @@
     "original_title": "The Bear",
     "poster_path": "/t23nESlKRH1qQYWIoUQCOWkS2dl.jpg",
     "backdrop_path": "/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
-    "vote_average": 8.16,
-    "vote_count": 2005,
+    "vote_average": 8.152,
+    "vote_count": 2065,
     "release_date": "2022-06-23",
     "genres": [
       "드라마",
       "코미디"
     ],
     "runtime": null,
-    "overview": "망해가는 식당을 살려라. 최고급 레스토랑의 유명 셰프가 죽은 형이 운영하던 싸구려 샌드위치 가게를 물려받는다.",
+    "overview": "미슐랭 스타 레스토랑을 거친 실력파 셰프 카미 버자토는 형 마이클이 세상을 떠나면서 가족이 운영하던 시카고의 낡은 이탈리안 비프 샌드위치 가게를 물려받는다. 화려한 파인 다이닝의 세계를 뒤로하고 고향으로 돌아온 그를 기다리는 것은 형이 남긴 정체불명의 빚, 다 쓰러져 가는 주방, 그리고 새로운 방식이라면 질색하는 고집 센 직원들뿐이다. 매일같이 터지는 사고를 수습하며 가게를 살리려 애쓰는 카미는 형을 잃은 슬픔과 오래된 가족의 상처까지 함께 감당해야 한다. 쉴 새 없이 돌아가는 주방 한가운데서, 그는 무너진 가게와 자기 자신을 다시 일으켜 세울 수 있을까?",
     "director": [],
     "cast": [
       "제레미 앨런 화이트",
@@ -3723,7 +3723,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.fxnetworks.com/shows/the-bear",
-    "cached_at": "2026-10-25T18:15:25.467946+00:00"
+    "cached_at": "2026-11-28T22:03:56.340810+00:00"
   },
   "tv:1480": {
     "id": 1480,
@@ -3964,12 +3964,12 @@
     "original_title": "라이어",
     "poster_path": "/up1YBgPq6lC0ut2JvjguNwLiXw4.jpg",
     "backdrop_path": "/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg",
-    "vote_average": 8.5,
-    "vote_count": 2,
+    "vote_average": 6.0,
+    "vote_count": 3,
     "release_date": "2026-10-30",
     "genres": [
-      "드라마",
       "범죄",
+      "드라마",
       "미스터리"
     ],
     "runtime": null,
@@ -3991,7 +3991,7 @@
     ],
     "trailer_key": "fkTp8shK6JA",
     "homepage": "https://program.imbc.com/ThePerfectLie",
-    "cached_at": "2026-11-21T20:50:03.234953+00:00"
+    "cached_at": "2026-11-28T22:03:56.187604+00:00"
   },
   "tv:1100": {
     "id": 1100,
@@ -4584,7 +4584,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:42.909710+00:00"
+    "cached_at": "2026-11-28T22:03:55.573218+00:00"
   },
   "movie:49051": {
     "id": 49051,
@@ -5055,8 +5055,8 @@
     "original_title": "Home Alone",
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "vote_average": 7.473,
-    "vote_count": 13129,
+    "vote_average": 7.474,
+    "vote_count": 13140,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5081,7 +5081,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:43.624012+00:00"
+    "cached_at": "2026-11-28T22:03:55.765097+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5292,7 +5292,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:43.019158+00:00"
+    "cached_at": "2026-11-28T22:03:55.617062+00:00"
   },
   "movie:205775": {
     "id": 205775,
@@ -5374,8 +5374,8 @@
     "original_title": "Heartland",
     "poster_path": "/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
     "backdrop_path": "/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
-    "vote_average": 6.174,
-    "vote_count": 135,
+    "vote_average": 6.17,
+    "vote_count": 138,
     "release_date": "2026-11-13",
     "genres": [
       "스릴러",
@@ -5400,7 +5400,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:43.116116+00:00"
+    "cached_at": "2026-11-28T22:03:55.653835+00:00"
   },
   "movie:157336": {
     "id": 157336,
@@ -5556,8 +5556,8 @@
     "original_title": "The Hunger Games",
     "poster_path": "/iZWZcLJ2NoyM1UoDJexgSWmXOC.jpg",
     "backdrop_path": "/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
-    "vote_average": 7.228,
-    "vote_count": 24144,
+    "vote_average": 7.2,
+    "vote_count": 24152,
     "release_date": "2012-03-12",
     "genres": [
       "SF",
@@ -5584,7 +5584,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:45.063762+00:00"
+    "cached_at": "2026-11-28T22:03:56.500903+00:00"
   },
   "tv:1420": {
     "id": 1420,
@@ -5593,8 +5593,8 @@
     "original_title": "New Girl",
     "poster_path": "/4OBdGUx78ZBLUVqs0EhUVkpJEOU.jpg",
     "backdrop_path": "/959IFVeGqz2M6qGvQ1RxN2r6Mq6.jpg",
-    "vote_average": 7.358,
-    "vote_count": 1789,
+    "vote_average": 7.4,
+    "vote_count": 1791,
     "release_date": "2011-09-20",
     "genres": [
       "코미디"
@@ -5611,7 +5611,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://www.fox.com/new-girl",
-    "cached_at": "2026-11-27T23:17:44.257765+00:00"
+    "cached_at": "2026-11-28T22:03:56.296620+00:00"
   },
   "movie:1122573": {
     "id": 1122573,
@@ -5655,8 +5655,8 @@
     "original_title": "Guarding Stars",
     "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
     "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-    "vote_average": 6.734,
-    "vote_count": 145,
+    "vote_average": 6.77,
+    "vote_count": 159,
     "release_date": "2026-11-18",
     "genres": [
       "로맨스",
@@ -5681,7 +5681,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:43.208992+00:00"
+    "cached_at": "2026-11-28T22:03:55.686770+00:00"
   },
   "movie:458638": {
     "id": 458638,
@@ -5713,7 +5713,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:43.321057+00:00"
+    "cached_at": "2026-11-28T22:03:55.725305+00:00"
   },
   "movie:1595124": {
     "id": 1595124,
@@ -5872,7 +5872,7 @@
     "original_title": "X-Men",
     "poster_path": "/2OFwsFhAobczgJWnVdwd9oZAF2N.jpg",
     "backdrop_path": "/8GlKBQJTFZp9mpLXJrmNCtdTyxx.jpg",
-    "vote_average": 8.199,
+    "vote_average": 8.2,
     "vote_count": 1439,
     "release_date": "1992-10-31",
     "genres": [
@@ -5897,7 +5897,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d",
-    "cached_at": "2026-11-27T23:17:44.159922+00:00"
+    "cached_at": "2026-11-28T22:03:56.253818+00:00"
   },
   "movie:986056": {
     "id": 986056,
@@ -5993,5 +5993,76 @@
     "trailer_key": "Pkn0igHyYLo",
     "homepage": "",
     "cached_at": "2026-11-27T23:17:45.503751+00:00"
+  },
+  "tv:105009": {
+    "id": 105009,
+    "media_type": "tv",
+    "title": "도쿄 리벤저스",
+    "original_title": "東京リベンジャーズ",
+    "poster_path": "/qmFk2I6ov8kEVshSMyg1ZBEfvte.jpg",
+    "backdrop_path": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
+    "vote_average": 8.411,
+    "vote_count": 1389,
+    "release_date": "2021-04-11",
+    "genres": [
+      "애니메이션",
+      "Action & Adventure",
+      "범죄",
+      "드라마"
+    ],
+    "runtime": 24,
+    "overview": "변변치 못한 아르바이트로 하루하루를 버티는 26살 하나가키 타케미치는 중학생 시절의 유일한 여자친구였던 타치바나 히나타가 흉악한 불량배 집단 도쿄만지회의 항쟁에 휘말려 목숨을 잃었다는 뉴스를 접한다. 그리고 다음 날, 역 플랫폼에서 떠밀려 선로로 떨어진 순간 그는 12년 전 중학생 시절로 돌아가 있다. 과거를 바꾸면 미래도 바꿀 수 있다는 사실을 알게 된 타케미치는 히나타를 구하기 위해 도쿄만지회의 정점에 서기로 결심한다. 싸움 실력은 형편없지만 결코 물러서지 않는 근성 하나로, 그는 거친 불량배들의 세계 한가운데로 뛰어드는데...",
+    "director": [],
+    "cast": [
+      "신 유우키",
+      "와키 아즈미",
+      "오오사카 료타",
+      "하야시 유",
+      "스즈키 타츠히사",
+      "테라시마 타쿠마",
+      "히로세 유우야",
+      "타케우치 슌스케",
+      "하야마 쇼타",
+      "히노 사토시"
+    ],
+    "trailer_key": "",
+    "homepage": "https://tokyo-revengers-anime.com/",
+    "cached_at": "2026-11-28T22:03:56.221267+00:00"
+  },
+  "movie:1159559": {
+    "id": 1159559,
+    "media_type": "movie",
+    "title": "스크림 7",
+    "original_title": "Scream 7",
+    "poster_path": "/gqgBqxyr8tGQGJCFrRWAzfA7Cml.jpg",
+    "backdrop_path": "/3eUyLEF5M0ky3h6KJsWiWzaakB8.jpg",
+    "vote_average": 6.206,
+    "vote_count": 1458,
+    "release_date": "2026-02-25",
+    "genres": [
+      "공포",
+      "미스터리",
+      "범죄"
+    ],
+    "runtime": 114,
+    "overview": "시드니 프레스콧이 새롭게 정착한 조용한 마을에 새로운 고스트페이스가 등장한다. 그녀의 딸, 테이텀이 다음 표적이 되면서 우려했던 공포가 현실이 되고, 가족을 지키기 위해 시드니는 과거의 공포와 맞서 피의 학살을 영원히 끝내기로 결심하는데…",
+    "director": [
+      "케빈 윌리엄슨"
+    ],
+    "cast": [
+      "니브 캠벨",
+      "이사벨 메이",
+      "코트니 콕스",
+      "Jasmin Savoy Brown",
+      "메이슨 구딩",
+      "Roger L. Jackson",
+      "안나 캠프",
+      "조엘 맥헤일",
+      "셀레스트 오코너",
+      "Sam Rechner"
+    ],
+    "trailer_key": "7JrshNiqCeA",
+    "homepage": "",
+    "cached_at": "2026-11-28T22:03:56.537461+00:00"
   }
 }

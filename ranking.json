@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "items": [
     {
       "rank": 1,
@@ -368,8 +368,8 @@
       "tmdb_title": "나 홀로 집에",
       "tmdb_original_title": "Home Alone",
       "source": "top10",
-      "previous_rank": 7,
-      "change": 1
+      "previous_rank": 6,
+      "change": 0
     },
     {
       "rank": 7,
@@ -383,20 +383,20 @@
       "tmdb_title": "토이 스토리 5",
       "tmdb_original_title": "Toy Story 5",
       "source": "top10",
-      "previous_rank": 6,
-      "change": -1
+      "previous_rank": 7,
+      "change": 0
     },
     {
       "rank": 8,
-      "title": "나 홀로 집에 2: 뉴욕을 헤매다",
-      "original_title": "나 홀로 집에 2",
+      "title": "겨울왕국",
+      "original_title": "겨울왕국",
       "season_title": "",
       "platform": "Disney+",
       "category": "movie",
       "media_type": "movie",
-      "tmdb_id": 772,
-      "tmdb_title": "나 홀로 집에 2: 뉴욕을 헤매다",
-      "tmdb_original_title": "Home Alone 2: Lost in New York",
+      "tmdb_id": 109445,
+      "tmdb_title": "겨울왕국",
+      "tmdb_original_title": "Frozen",
       "source": "top10",
       "previous_rank": null,
       "change": "NEW"
@@ -443,8 +443,8 @@
       "tmdb_title": "라이어",
       "tmdb_original_title": "라이어",
       "source": "top10",
-      "previous_rank": 2,
-      "change": 1
+      "previous_rank": 1,
+      "change": 0
     },
     {
       "rank": 2,
@@ -458,8 +458,8 @@
       "tmdb_title": "크래시",
       "tmdb_original_title": "크래시",
       "source": "top10",
-      "previous_rank": 1,
-      "change": -1
+      "previous_rank": 2,
+      "change": 0
     },
     {
       "rank": 3,
@@ -523,18 +523,18 @@
     },
     {
       "rank": 7,
-      "title": "21세기 대군부인",
-      "original_title": "21세기 대군부인",
+      "title": "도쿄 리벤저스",
+      "original_title": "도쿄 리벤저스",
       "season_title": "",
       "platform": "Disney+",
       "category": "tv",
       "media_type": "tv",
-      "tmdb_id": 278573,
-      "tmdb_title": "21세기 대군부인",
-      "tmdb_original_title": "21세기 대군부인",
+      "tmdb_id": 105009,
+      "tmdb_title": "도쿄 리벤저스",
+      "tmdb_original_title": "東京リベンジャーズ",
       "source": "top10",
-      "previous_rank": 7,
-      "change": 0
+      "previous_rank": null,
+      "change": "NEW"
     },
     {
       "rank": 8,
@@ -548,8 +548,8 @@
       "tmdb_title": "엑스맨",
       "tmdb_original_title": "X-Men",
       "source": "top10",
-      "previous_rank": 9,
-      "change": 1
+      "previous_rank": 8,
+      "change": 0
     },
     {
       "rank": 9,
@@ -563,20 +563,20 @@
       "tmdb_title": "뉴 걸",
       "tmdb_original_title": "New Girl",
       "source": "tmdb_popular",
-      "previous_rank": 10,
-      "change": 1
+      "previous_rank": 9,
+      "change": 0
     },
     {
       "rank": 10,
-      "title": "아메리칸 호러 스토리",
-      "original_title": "아메리칸 호러 스토리",
+      "title": "더 베어",
+      "original_title": "더 베어",
       "season_title": "",
       "platform": "Disney+",
       "category": "tv",
       "media_type": "tv",
-      "tmdb_id": 1413,
-      "tmdb_title": "아메리칸 호러 스토리",
-      "tmdb_original_title": "American Horror Story",
+      "tmdb_id": 136315,
+      "tmdb_title": "더 베어",
+      "tmdb_original_title": "The Bear",
       "source": "tmdb_popular",
       "previous_rank": null,
       "change": "NEW"
@@ -709,17 +709,17 @@
     },
     {
       "rank": 10,
-      "title": "해리 포터와 아즈카반의 죄수",
-      "original_title": "해리 포터와 아즈카반의 죄수",
+      "title": "스크림 7",
+      "original_title": "스크림 7",
       "season_title": "",
       "platform": "Coupang Play",
       "category": "movie",
       "media_type": "movie",
-      "tmdb_id": 673,
-      "tmdb_title": "해리 포터와 아즈카반의 죄수",
-      "tmdb_original_title": "Harry Potter and the Prisoner of Azkaban",
-      "previous_rank": 10,
-      "change": 0
+      "tmdb_id": 1159559,
+      "tmdb_title": "스크림 7",
+      "tmdb_original_title": "Scream 7",
+      "previous_rank": null,
+      "change": "NEW"
     },
     {
       "rank": 1,
@@ -732,8 +732,8 @@
       "tmdb_id": 300397,
       "tmdb_title": "저스트 메이크업",
       "tmdb_original_title": "저스트 메이크업",
-      "previous_rank": null,
-      "change": "NEW"
+      "previous_rank": 1,
+      "change": 0
     },
     {
       "rank": 2,
@@ -746,8 +746,8 @@
       "tmdb_id": 284884,
       "tmdb_title": "직장인들",
       "tmdb_original_title": "직장인들",
-      "previous_rank": 1,
-      "change": -1
+      "previous_rank": 2,
+      "change": 0
     },
     {
       "rank": 3,
@@ -760,8 +760,8 @@
       "tmdb_id": 314939,
       "tmdb_title": "너 말고 다른 연애",
       "tmdb_original_title": "너 말고 다른 연애",
-      "previous_rank": 2,
-      "change": -1
+      "previous_rank": 3,
+      "change": 0
     },
     {
       "rank": 4,
@@ -774,8 +774,8 @@
       "tmdb_id": 301418,
       "tmdb_title": "지금 불륜이 문제가 아닙니다",
       "tmdb_original_title": "지금 불륜이 문제가 아닙니다",
-      "previous_rank": 3,
-      "change": -1
+      "previous_rank": 4,
+      "change": 0
     },
     {
       "rank": 5,
@@ -788,8 +788,8 @@
       "tmdb_id": 325269,
       "tmdb_title": "국대: 로드 투 노스 아메리카",
       "tmdb_original_title": "국대: 로드 투 노스 아메리카",
-      "previous_rank": 4,
-      "change": -1
+      "previous_rank": 5,
+      "change": 0
     },
     {
       "rank": 6,
@@ -802,8 +802,8 @@
       "tmdb_id": 325157,
       "tmdb_title": "원희는 스무살",
       "tmdb_original_title": "원희는 스무살",
-      "previous_rank": 5,
-      "change": -1
+      "previous_rank": 6,
+      "change": 0
     },
     {
       "rank": 7,
@@ -816,8 +816,8 @@
       "tmdb_id": 321885,
       "tmdb_title": "봉주르빵집",
       "tmdb_original_title": "봉주르빵집",
-      "previous_rank": 6,
-      "change": -1
+      "previous_rank": 7,
+      "change": 0
     },
     {
       "rank": 8,
@@ -830,8 +830,8 @@
       "tmdb_id": 73048,
       "tmdb_title": "SNL 코리아",
       "tmdb_original_title": "SNL 코리아",
-      "previous_rank": 7,
-      "change": -1
+      "previous_rank": 8,
+      "change": 0
     },
     {
       "rank": 9,
@@ -844,8 +844,8 @@
       "tmdb_id": 224372,
       "tmdb_title": "세븐킹덤의 기사",
       "tmdb_original_title": "A Knight of the Seven Kingdoms",
-      "previous_rank": 8,
-      "change": -1
+      "previous_rank": 9,
+      "change": 0
     },
     {
       "rank": 10,
@@ -858,8 +858,8 @@
       "tmdb_id": 33833,
       "tmdb_title": "HBO First Look",
       "tmdb_original_title": "HBO First Look",
-      "previous_rank": 9,
-      "change": -1
+      "previous_rank": 10,
+      "change": 0
     }
   ]
 }
