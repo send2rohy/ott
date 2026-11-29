@@ -870,7 +870,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://program.tving.com/tvn/snl",
-    "cached_at": "2026-11-28T22:03:56.624905+00:00"
+    "cached_at": "2026-11-29T22:04:30.091236+00:00"
   },
   "movie:1658705": {
     "id": 1658705,
@@ -908,8 +908,8 @@
     "original_title": "A Knight of the Seven Kingdoms",
     "poster_path": "/bgCgwKtZoPMcb8BVIFTkiWReTQF.jpg",
     "backdrop_path": "/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
-    "vote_average": 8.416,
-    "vote_count": 1304,
+    "vote_average": 8.415,
+    "vote_count": 1305,
     "release_date": "2026-01-18",
     "genres": [
       "드라마",
@@ -925,7 +925,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.hbo.com/content/a-knight-of-the-seven-kingdoms",
-    "cached_at": "2026-11-28T22:03:56.659784+00:00"
+    "cached_at": "2026-11-29T22:04:30.162548+00:00"
   },
   "tv:33833": {
     "id": 33833,
@@ -946,7 +946,7 @@
     "cast": [],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-28T22:03:56.703163+00:00"
+    "cached_at": "2026-11-29T22:04:30.236940+00:00"
   },
   "tv:305719": {
     "id": 305719,
@@ -4584,7 +4584,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-28T22:03:55.573218+00:00"
+    "cached_at": "2026-11-29T22:04:28.915722+00:00"
   },
   "movie:49051": {
     "id": 49051,
@@ -4871,8 +4871,8 @@
     "original_title": "Michael",
     "poster_path": "/piMZqtd0gGS7OgkhDwiQ7vVViBQ.jpg",
     "backdrop_path": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
-    "vote_average": 8.569,
-    "vote_count": 4762,
+    "vote_average": 8.56,
+    "vote_count": 4810,
     "release_date": "2026-04-22",
     "genres": [
       "음악",
@@ -4897,7 +4897,7 @@
     ],
     "trailer_key": "D5Wbzgi6Ivs",
     "homepage": "",
-    "cached_at": "2026-11-22T20:57:55.505329+00:00"
+    "cached_at": "2026-11-29T22:04:29.786959+00:00"
   },
   "movie:619803": {
     "id": 619803,
@@ -5056,7 +5056,7 @@
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
     "vote_average": 7.474,
-    "vote_count": 13140,
+    "vote_count": 13152,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5081,7 +5081,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-28T22:03:55.765097+00:00"
+    "cached_at": "2026-11-29T22:04:29.359170+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5219,7 +5219,7 @@
     ],
     "trailer_key": "EAAs_9tW_7w",
     "homepage": "https://program.kbs.co.kr/2tv/drama/thehusband",
-    "cached_at": "2026-11-16T23:40:33.988484+00:00"
+    "cached_at": "2026-11-29T22:04:29.452611+00:00"
   },
   "movie:1083381": {
     "id": 1083381,
@@ -5292,7 +5292,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-28T22:03:55.617062+00:00"
+    "cached_at": "2026-11-29T22:04:29.000582+00:00"
   },
   "movie:205775": {
     "id": 205775,
@@ -5374,8 +5374,8 @@
     "original_title": "Heartland",
     "poster_path": "/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
     "backdrop_path": "/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
-    "vote_average": 6.17,
-    "vote_count": 138,
+    "vote_average": 6.173,
+    "vote_count": 142,
     "release_date": "2026-11-13",
     "genres": [
       "스릴러",
@@ -5400,7 +5400,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-28T22:03:55.653835+00:00"
+    "cached_at": "2026-11-29T22:04:29.086888+00:00"
   },
   "movie:157336": {
     "id": 157336,
@@ -5556,8 +5556,8 @@
     "original_title": "The Hunger Games",
     "poster_path": "/iZWZcLJ2NoyM1UoDJexgSWmXOC.jpg",
     "backdrop_path": "/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
-    "vote_average": 7.2,
-    "vote_count": 24152,
+    "vote_average": 7.227,
+    "vote_count": 24167,
     "release_date": "2012-03-12",
     "genres": [
       "SF",
@@ -5584,7 +5584,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-28T22:03:56.500903+00:00"
+    "cached_at": "2026-11-29T22:04:29.901890+00:00"
   },
   "tv:1420": {
     "id": 1420,
@@ -5593,8 +5593,8 @@
     "original_title": "New Girl",
     "poster_path": "/4OBdGUx78ZBLUVqs0EhUVkpJEOU.jpg",
     "backdrop_path": "/959IFVeGqz2M6qGvQ1RxN2r6Mq6.jpg",
-    "vote_average": 7.4,
-    "vote_count": 1791,
+    "vote_average": 7.359,
+    "vote_count": 1794,
     "release_date": "2011-09-20",
     "genres": [
       "코미디"
@@ -5611,7 +5611,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://www.fox.com/new-girl",
-    "cached_at": "2026-11-28T22:03:56.296620+00:00"
+    "cached_at": "2026-11-29T22:04:29.712711+00:00"
   },
   "movie:1122573": {
     "id": 1122573,
@@ -5655,8 +5655,8 @@
     "original_title": "Guarding Stars",
     "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
     "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-    "vote_average": 6.77,
-    "vote_count": 159,
+    "vote_average": 6.78,
+    "vote_count": 168,
     "release_date": "2026-11-18",
     "genres": [
       "로맨스",
@@ -5681,7 +5681,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-28T22:03:55.686770+00:00"
+    "cached_at": "2026-11-29T22:04:29.166244+00:00"
   },
   "movie:458638": {
     "id": 458638,
@@ -5713,7 +5713,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-11-28T22:03:55.725305+00:00"
+    "cached_at": "2026-11-29T22:04:29.274319+00:00"
   },
   "movie:1595124": {
     "id": 1595124,
@@ -5897,7 +5897,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d",
-    "cached_at": "2026-11-28T22:03:56.253818+00:00"
+    "cached_at": "2026-11-29T22:04:29.625983+00:00"
   },
   "movie:986056": {
     "id": 986056,
@@ -6064,5 +6064,69 @@
     "trailer_key": "7JrshNiqCeA",
     "homepage": "",
     "cached_at": "2026-11-28T22:03:56.537461+00:00"
+  },
+  "tv:84958": {
+    "id": 84958,
+    "media_type": "tv",
+    "title": "로키",
+    "original_title": "Loki",
+    "poster_path": "/eSdTAyGeqZsQHezhdsCildVzrdK.jpg",
+    "backdrop_path": "/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
+    "vote_average": 8.182,
+    "vote_count": 12953,
+    "release_date": "2021-06-09",
+    "genres": [
+      "드라마",
+      "Sci-Fi & Fantasy"
+    ],
+    "runtime": null,
+    "overview": "2021년 6월 Disney+에서 방영을 시작한 드라마. 어벤져스: 엔드게임의 2012년 뉴욕 전투 직후. 아스가르드로 연행되던 로키는 뜬금없이 자신 앞에 밀려온 테서랙트를 들고 탈출해 또다른 가능성의 로키로 분화된다. 하지만 엉겹결에 고비 사막 한 가운데에 추락한 로키는 포털을 열고 나타난 TVA 요원들에 의해 단숨에 제압당하고 연행된다. 한편 1549년 프로방스 지방에 있는 성당, 모비어스는 이곳에서 헌터들에게 시간선 간섭이 일어났다는 보고를 받는데...",
+    "director": [],
+    "cast": [
+      "톰 히들스턴",
+      "소피아 디 마티노",
+      "운미 모사쿠",
+      "유진 코데로",
+      "키호이콴",
+      "오웬 윌슨"
+    ],
+    "trailer_key": "sRtVv44V4vI",
+    "homepage": "https://www.disneyplus.com/series/wp/6pARMvILBGzF",
+    "cached_at": "2026-11-29T22:04:29.524617+00:00"
+  },
+  "movie:693134": {
+    "id": 693134,
+    "media_type": "movie",
+    "title": "듄: 파트 2",
+    "original_title": "Dune: Part Two",
+    "poster_path": "/8AsDR2o5AC3V8Jmj6JH6cpta7dz.jpg",
+    "backdrop_path": "/l6b9YZEokZl1nt7q0pprrur6btG.jpg",
+    "vote_average": 8.143,
+    "vote_count": 9092,
+    "release_date": "2024-02-27",
+    "genres": [
+      "SF",
+      "모험"
+    ],
+    "runtime": 167,
+    "overview": "황제의 모략으로 멸문한 가문의 유일한 후계자 폴. 어머니 레이디 제시카와 간신히 목숨만 부지한 채 사막으로 도망친다. 그곳에서 만난 반란군들과 숨어 지내다 그들과 함께 황제의 모든 것을 파괴할 전투를 준비한다. 한편 반란군들의 기세가 높아질수록 불안해진 황제와 귀족 가문은 잔혹한 암살자 페이드 로타를 보내 반란군을 몰살하려 하는데…",
+    "director": [
+      "드니 빌뇌브"
+    ],
+    "cast": [
+      "티모시 샬라메",
+      "젠데이아",
+      "레베카 퍼거슨",
+      "하비에르 바르뎀",
+      "조쉬 브롤린",
+      "오스틴 버틀러",
+      "플로렌스 퓨",
+      "데이브 바티스타",
+      "크리스토퍼 워컨",
+      "레아 세이두"
+    ],
+    "trailer_key": "4JElrZ1WB40",
+    "homepage": "",
+    "cached_at": "2026-11-29T22:04:30.009001+00:00"
   }
 }
