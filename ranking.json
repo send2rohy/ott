@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
     {
       "rank": 1,
-      "title": "Possible Lovers",
-      "original_title": "Possible Love",
+      "title": "스파이더맨: 브랜드 뉴 데이",
+      "original_title": "Spider-Man: Brand New Day",
       "season_title": "N/A",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "movie",
-      "tmdb_id": 336815,
-      "tmdb_title": "Possible Lovers",
-      "tmdb_original_title": "Possible Lovers",
-      "previous_rank": 1,
-      "change": 0
+      "tmdb_id": 969681,
+      "tmdb_title": "스파이더맨: 브랜드 뉴 데이",
+      "tmdb_original_title": "Spider-Man: Brand New Day",
+      "previous_rank": null,
+      "change": "NEW"
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "original_title": "In the Grey",
       "season_title": "N/A",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "movie",
       "tmdb_id": 1122573,
       "tmdb_title": "인 더 그레이",
@@ -31,45 +31,45 @@
     },
     {
       "rank": 3,
-      "title": "Never Surrender",
-      "original_title": "Never Surrender",
+      "title": "모스키토 볼: 전장의 마지막 터치다운",
+      "original_title": "The Mosquito Bowl",
       "season_title": "N/A",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "movie",
-      "tmdb_id": 20184,
-      "tmdb_title": "Never Surrender",
-      "tmdb_original_title": "Never Surrender",
-      "previous_rank": 3,
-      "change": 0
+      "tmdb_id": 1458300,
+      "tmdb_title": "모스키토 볼: 전장의 마지막 터치다운",
+      "tmdb_original_title": "The Mosquito Bowl",
+      "previous_rank": null,
+      "change": "NEW"
     },
     {
       "rank": 4,
-      "title": "하트랜드",
-      "original_title": "Heartland",
+      "title": "Possible Lovers",
+      "original_title": "Possible Love",
       "season_title": "N/A",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "movie",
-      "tmdb_id": 1543469,
-      "tmdb_title": "하트랜드",
-      "tmdb_original_title": "Heartland",
-      "previous_rank": 4,
-      "change": 0
+      "tmdb_id": 336815,
+      "tmdb_title": "Possible Lovers",
+      "tmdb_original_title": "Possible Lovers",
+      "previous_rank": 1,
+      "change": -3
     },
     {
       "rank": 5,
-      "title": "백룸",
-      "original_title": "Backrooms",
+      "title": "스텝스",
+      "original_title": "Steps",
       "season_title": "N/A",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "movie",
-      "tmdb_id": 1083381,
-      "tmdb_title": "백룸",
-      "tmdb_original_title": "Backrooms",
-      "previous_rank": 5,
-      "change": 0
+      "tmdb_id": 1595124,
+      "tmdb_title": "스텝스",
+      "tmdb_original_title": "Steps",
+      "previous_rank": 9,
+      "change": 4
     },
     {
       "rank": 6,
@@ -77,7 +77,7 @@
       "original_title": "Guarding Stars",
       "season_title": "N/A",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "movie",
       "tmdb_id": 1551025,
       "tmdb_title": "스타의 보디가드",
@@ -87,59 +87,59 @@
     },
     {
       "rank": 7,
+      "title": "플래시드 3",
+      "original_title": "Lake Placid 3",
+      "season_title": "N/A",
+      "platform": "Netflix",
+      "week": "2026-11-29",
+      "media_type": "movie",
+      "tmdb_id": 44037,
+      "tmdb_title": "플래시드 3",
+      "tmdb_original_title": "Lake Placid 3",
+      "previous_rank": null,
+      "change": "NEW"
+    },
+    {
+      "rank": 8,
+      "title": "백룸",
+      "original_title": "Backrooms",
+      "season_title": "N/A",
+      "platform": "Netflix",
+      "week": "2026-11-29",
+      "media_type": "movie",
+      "tmdb_id": 1083381,
+      "tmdb_title": "백룸",
+      "tmdb_original_title": "Backrooms",
+      "previous_rank": 5,
+      "change": -3
+    },
+    {
+      "rank": 9,
       "title": "Dirty Money",
       "original_title": "Dirty Money",
       "season_title": "N/A",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "movie",
       "tmdb_id": 458638,
       "tmdb_title": "Dirty Money",
       "tmdb_original_title": "Dirty Money",
       "previous_rank": 7,
-      "change": 0
-    },
-    {
-      "rank": 8,
-      "title": "One Year to Live, Buy a Man",
-      "original_title": "One Year to Live, Buy a Man",
-      "season_title": "N/A",
-      "platform": "Netflix",
-      "week": "2026-11-22",
-      "media_type": "movie",
-      "tmdb_id": null,
-      "tmdb_title": null,
-      "tmdb_original_title": null,
-      "previous_rank": 8,
-      "change": 0
-    },
-    {
-      "rank": 9,
-      "title": "스텝스",
-      "original_title": "Steps",
-      "season_title": "N/A",
-      "platform": "Netflix",
-      "week": "2026-11-22",
-      "media_type": "movie",
-      "tmdb_id": 1595124,
-      "tmdb_title": "스텝스",
-      "tmdb_original_title": "Steps",
-      "previous_rank": 9,
-      "change": 0
+      "change": -2
     },
     {
       "rank": 10,
-      "title": "다윗",
-      "original_title": "David",
+      "title": "Mantis",
+      "original_title": "Mantis",
       "season_title": "N/A",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "movie",
-      "tmdb_id": 1167307,
-      "tmdb_title": "다윗",
-      "tmdb_original_title": "David",
-      "previous_rank": 10,
-      "change": 0
+      "tmdb_id": 1498658,
+      "tmdb_title": "Mantis",
+      "tmdb_original_title": "Mantis",
+      "previous_rank": null,
+      "change": "NEW"
     },
     {
       "rank": 1,
@@ -147,7 +147,7 @@
       "original_title": "The Blue Road",
       "season_title": "The Blue Road: Limited Series",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "tv",
       "tmdb_id": null,
       "tmdb_title": null,
@@ -157,73 +157,73 @@
     },
     {
       "rank": 2,
-      "title": "The Devil's Plan",
-      "original_title": "The Devil's Plan",
-      "season_title": "The Devil's Plan: Season 3",
-      "platform": "Netflix",
-      "week": "2026-11-22",
-      "media_type": "tv",
-      "tmdb_id": null,
-      "tmdb_title": null,
-      "tmdb_original_title": null,
-      "previous_rank": 2,
-      "change": 0
-    },
-    {
-      "rank": 3,
       "title": "Good Partner",
       "original_title": "Good Partner",
       "season_title": "Good Partner: Season 2",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "tv",
       "tmdb_id": null,
       "tmdb_title": null,
       "tmdb_original_title": null,
       "previous_rank": 3,
-      "change": 0
+      "change": 1
     },
     {
-      "rank": 4,
-      "title": "Sword & Silence",
-      "original_title": "Sword & Silence",
-      "season_title": "Sword & Silence: Season 1",
+      "rank": 3,
+      "title": "The Devil's Plan",
+      "original_title": "The Devil's Plan",
+      "season_title": "The Devil's Plan: Season 3",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "tv",
       "tmdb_id": null,
       "tmdb_title": null,
       "tmdb_original_title": null,
-      "previous_rank": 4,
-      "change": 0
+      "previous_rank": 2,
+      "change": -1
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "100 Days of Deception",
       "original_title": "100 Days of Deception",
       "season_title": "100 Days of Deception: Limited Series",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "tv",
       "tmdb_id": null,
       "tmdb_title": null,
       "tmdb_original_title": null,
       "previous_rank": 5,
-      "change": 0
+      "change": 1
     },
     {
-      "rank": 6,
-      "title": "Doctor X: Mafia in White",
-      "original_title": "Doctor X: Mafia in White",
-      "season_title": "Doctor X: Mafia in White: Limited Series",
+      "rank": 5,
+      "title": "Nine to Six",
+      "original_title": "Nine to Six",
+      "season_title": "Nine to Six: Season1",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "tv",
       "tmdb_id": null,
       "tmdb_title": null,
       "tmdb_original_title": null,
-      "previous_rank": 6,
-      "change": 0
+      "previous_rank": null,
+      "change": "NEW"
+    },
+    {
+      "rank": 6,
+      "title": "Sword & Silence",
+      "original_title": "Sword & Silence",
+      "season_title": "Sword & Silence: Season 1",
+      "platform": "Netflix",
+      "week": "2026-11-29",
+      "media_type": "tv",
+      "tmdb_id": null,
+      "tmdb_title": null,
+      "tmdb_original_title": null,
+      "previous_rank": 4,
+      "change": -2
     },
     {
       "rank": 7,
@@ -231,7 +231,7 @@
       "original_title": "The Devil's Plan B",
       "season_title": "The Devil's Plan B: Season 1",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "tv",
       "tmdb_id": null,
       "tmdb_title": null,
@@ -241,31 +241,31 @@
     },
     {
       "rank": 8,
-      "title": "Dead-End Job",
-      "original_title": "Dead-End Job",
-      "season_title": "Dead-End Job: Limited Series",
-      "platform": "Netflix",
-      "week": "2026-11-22",
-      "media_type": "tv",
-      "tmdb_id": null,
-      "tmdb_title": null,
-      "tmdb_original_title": null,
-      "previous_rank": 8,
-      "change": 0
-    },
-    {
-      "rank": 9,
       "title": "I am Solo",
       "original_title": "I am Solo",
       "season_title": "I am Solo: Part 34",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "tv",
       "tmdb_id": null,
       "tmdb_title": null,
       "tmdb_original_title": null,
       "previous_rank": 9,
-      "change": 0
+      "change": 1
+    },
+    {
+      "rank": 9,
+      "title": "Doctor X: Mafia in White",
+      "original_title": "Doctor X: Mafia in White",
+      "season_title": "Doctor X: Mafia in White: Limited Series",
+      "platform": "Netflix",
+      "week": "2026-11-29",
+      "media_type": "tv",
+      "tmdb_id": null,
+      "tmdb_title": null,
+      "tmdb_original_title": null,
+      "previous_rank": 6,
+      "change": -3
     },
     {
       "rank": 10,
@@ -273,7 +273,7 @@
       "original_title": "Romance School : First & Again",
       "season_title": "Romance School : First & Again: Season 2",
       "platform": "Netflix",
-      "week": "2026-11-22",
+      "week": "2026-11-29",
       "media_type": "tv",
       "tmdb_id": null,
       "tmdb_title": null,
@@ -308,26 +308,11 @@
       "tmdb_title": "샹치와 텐 링즈의 전설",
       "tmdb_original_title": "Shang-Chi and the Legend of the Ten Rings",
       "source": "top10",
-      "previous_rank": 3,
-      "change": 1
+      "previous_rank": 2,
+      "change": 0
     },
     {
       "rank": 3,
-      "title": "판타스틱 4: 새로운 출발",
-      "original_title": "판타스틱 4: 새로운 출발",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 617126,
-      "tmdb_title": "판타스틱 4: 새로운 출발",
-      "tmdb_original_title": "The Fantastic 4: First Steps",
-      "source": "top10",
-      "previous_rank": 2,
-      "change": -1
-    },
-    {
-      "rank": 4,
       "title": "썬더볼츠*",
       "original_title": "썬더볼츠*",
       "season_title": "",
@@ -339,7 +324,22 @@
       "tmdb_original_title": "Thunderbolts*",
       "source": "top10",
       "previous_rank": 4,
-      "change": 0
+      "change": 1
+    },
+    {
+      "rank": 4,
+      "title": "판타스틱 4: 새로운 출발",
+      "original_title": "판타스틱 4: 새로운 출발",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 617126,
+      "tmdb_title": "판타스틱 4: 새로운 출발",
+      "tmdb_original_title": "The Fantastic 4: First Steps",
+      "source": "top10",
+      "previous_rank": 3,
+      "change": -1
     },
     {
       "rank": 5,
@@ -353,41 +353,11 @@
       "tmdb_title": "데드풀과 울버린",
       "tmdb_original_title": "Deadpool & Wolverine",
       "source": "top10",
-      "previous_rank": null,
-      "change": "NEW"
+      "previous_rank": 5,
+      "change": 0
     },
     {
       "rank": 6,
-      "title": "나 홀로 집에",
-      "original_title": "나 홀로 집에",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 771,
-      "tmdb_title": "나 홀로 집에",
-      "tmdb_original_title": "Home Alone",
-      "source": "top10",
-      "previous_rank": 5,
-      "change": -1
-    },
-    {
-      "rank": 7,
-      "title": "엑스맨 2",
-      "original_title": "엑스맨 2",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 36658,
-      "tmdb_title": "엑스맨  2",
-      "tmdb_original_title": "X2",
-      "source": "top10",
-      "previous_rank": null,
-      "change": "NEW"
-    },
-    {
-      "rank": 8,
       "title": "캡틴 아메리카: 브레이브 뉴 월드",
       "original_title": "캡틴 아메리카: 브레이브 뉴 월드",
       "season_title": "",
@@ -398,8 +368,38 @@
       "tmdb_title": "캡틴 아메리카: 브레이브 뉴 월드",
       "tmdb_original_title": "Captain America: Brave New World",
       "source": "top10",
-      "previous_rank": null,
-      "change": "NEW"
+      "previous_rank": 8,
+      "change": 2
+    },
+    {
+      "rank": 7,
+      "title": "나 홀로 집에",
+      "original_title": "나 홀로 집에",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 771,
+      "tmdb_title": "나 홀로 집에",
+      "tmdb_original_title": "Home Alone",
+      "source": "top10",
+      "previous_rank": 6,
+      "change": -1
+    },
+    {
+      "rank": 8,
+      "title": "엑스맨 2",
+      "original_title": "엑스맨 2",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 36658,
+      "tmdb_title": "엑스맨  2",
+      "tmdb_original_title": "X2",
+      "source": "top10",
+      "previous_rank": 7,
+      "change": -1
     },
     {
       "rank": 9,
@@ -428,41 +428,11 @@
       "tmdb_title": "토이 스토리 5",
       "tmdb_original_title": "Toy Story 5",
       "source": "tmdb_popular",
-      "previous_rank": 7,
-      "change": -3
+      "previous_rank": 10,
+      "change": 0
     },
     {
       "rank": 1,
-      "title": "라이어",
-      "original_title": "라이어",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "tv",
-      "media_type": "tv",
-      "tmdb_id": 307478,
-      "tmdb_title": "라이어",
-      "tmdb_original_title": "라이어",
-      "source": "top10",
-      "previous_rank": 1,
-      "change": 0
-    },
-    {
-      "rank": 2,
-      "title": "파이널 테이블",
-      "original_title": "파이널 테이블",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "tv",
-      "media_type": "tv",
-      "tmdb_id": 316702,
-      "tmdb_title": "파이널 테이블",
-      "tmdb_original_title": "파이널 테이블",
-      "source": "top10",
-      "previous_rank": 2,
-      "change": 0
-    },
-    {
-      "rank": 3,
       "title": "크래시",
       "original_title": "크래시",
       "season_title": "",
@@ -474,7 +444,37 @@
       "tmdb_original_title": "크래시",
       "source": "top10",
       "previous_rank": 3,
-      "change": 0
+      "change": 2
+    },
+    {
+      "rank": 2,
+      "title": "라이어",
+      "original_title": "라이어",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "tv",
+      "media_type": "tv",
+      "tmdb_id": 307478,
+      "tmdb_title": "라이어",
+      "tmdb_original_title": "라이어",
+      "source": "top10",
+      "previous_rank": 1,
+      "change": -1
+    },
+    {
+      "rank": 3,
+      "title": "파이널 테이블",
+      "original_title": "파이널 테이블",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "tv",
+      "media_type": "tv",
+      "tmdb_id": 316702,
+      "tmdb_title": "파이널 테이블",
+      "tmdb_original_title": "파이널 테이블",
+      "source": "top10",
+      "previous_rank": 2,
+      "change": -1
     },
     {
       "rank": 4,
@@ -493,21 +493,6 @@
     },
     {
       "rank": 5,
-      "title": "결혼의 완성",
-      "original_title": "결혼의 완성",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "tv",
-      "media_type": "tv",
-      "tmdb_id": 300954,
-      "tmdb_title": "결혼의 완성",
-      "tmdb_original_title": "결혼의 완성",
-      "source": "top10",
-      "previous_rank": 5,
-      "change": 0
-    },
-    {
-      "rank": 6,
       "title": "공감세포",
       "original_title": "공감세포",
       "season_title": "",
@@ -519,10 +504,10 @@
       "tmdb_original_title": "공감세포",
       "source": "top10",
       "previous_rank": 6,
-      "change": 0
+      "change": 1
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "스타일 워즈",
       "original_title": "스타일 워즈",
       "season_title": "",
@@ -534,7 +519,22 @@
       "tmdb_original_title": "스타일 워즈",
       "source": "top10",
       "previous_rank": 7,
-      "change": 0
+      "change": 1
+    },
+    {
+      "rank": 7,
+      "title": "결혼의 완성",
+      "original_title": "결혼의 완성",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "tv",
+      "media_type": "tv",
+      "tmdb_id": 300954,
+      "tmdb_title": "결혼의 완성",
+      "tmdb_original_title": "결혼의 완성",
+      "source": "top10",
+      "previous_rank": 5,
+      "change": -2
     },
     {
       "rank": 8,
@@ -548,8 +548,8 @@
       "tmdb_title": "메이드 인 코리아",
       "tmdb_original_title": "메이드 인 코리아",
       "source": "top10",
-      "previous_rank": null,
-      "change": "NEW"
+      "previous_rank": 8,
+      "change": 0
     },
     {
       "rank": 9,
@@ -563,8 +563,8 @@
       "tmdb_title": "로키",
       "tmdb_original_title": "Loki",
       "source": "top10",
-      "previous_rank": 8,
-      "change": -1
+      "previous_rank": 9,
+      "change": 0
     },
     {
       "rank": 10,
@@ -578,8 +578,8 @@
       "tmdb_title": "엑스맨",
       "tmdb_original_title": "X-Men",
       "source": "top10",
-      "previous_rank": 9,
-      "change": -1
+      "previous_rank": 10,
+      "change": 0
     },
     {
       "rank": 1,
@@ -597,20 +597,6 @@
     },
     {
       "rank": 2,
-      "title": "마이클",
-      "original_title": "마이클",
-      "season_title": "",
-      "platform": "Coupang Play",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 936075,
-      "tmdb_title": "마이클",
-      "tmdb_original_title": "Michael",
-      "previous_rank": 2,
-      "change": 0
-    },
-    {
-      "rank": 3,
       "title": "군체",
       "original_title": "군체",
       "season_title": "",
@@ -621,7 +607,21 @@
       "tmdb_title": "군체",
       "tmdb_original_title": "군체",
       "previous_rank": 3,
-      "change": 0
+      "change": 1
+    },
+    {
+      "rank": 3,
+      "title": "마이클",
+      "original_title": "마이클",
+      "season_title": "",
+      "platform": "Coupang Play",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 936075,
+      "tmdb_title": "마이클",
+      "tmdb_original_title": "Michael",
+      "previous_rank": 2,
+      "change": -1
     },
     {
       "rank": 4,
@@ -653,6 +653,20 @@
     },
     {
       "rank": 6,
+      "title": "듄: 파트 2",
+      "original_title": "듄: 파트 2",
+      "season_title": "",
+      "platform": "Coupang Play",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 693134,
+      "tmdb_title": "듄: 파트 2",
+      "tmdb_original_title": "Dune: Part Two",
+      "previous_rank": 7,
+      "change": 1
+    },
+    {
+      "rank": 7,
       "title": "왕과 사는 남자",
       "original_title": "왕과 사는 남자",
       "season_title": "",
@@ -663,21 +677,7 @@
       "tmdb_title": "왕과 사는 남자",
       "tmdb_original_title": "왕과 사는 남자",
       "previous_rank": 6,
-      "change": 0
-    },
-    {
-      "rank": 7,
-      "title": "듄: 파트 2",
-      "original_title": "듄: 파트 2",
-      "season_title": "",
-      "platform": "Coupang Play",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 693134,
-      "tmdb_title": "듄: 파트 2",
-      "tmdb_original_title": "Dune: Part Two",
-      "previous_rank": 9,
-      "change": 2
+      "change": -1
     },
     {
       "rank": 8,
@@ -704,8 +704,8 @@
       "tmdb_id": 70160,
       "tmdb_title": "헝거게임: 판엠의 불꽃",
       "tmdb_original_title": "The Hunger Games",
-      "previous_rank": 7,
-      "change": -2
+      "previous_rank": 9,
+      "change": 0
     },
     {
       "rank": 10,
@@ -718,8 +718,8 @@
       "tmdb_id": 1264805,
       "tmdb_title": "만약에 우리",
       "tmdb_original_title": "만약에 우리",
-      "previous_rank": null,
-      "change": "NEW"
+      "previous_rank": 10,
+      "change": 0
     },
     {
       "rank": 1,

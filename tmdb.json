@@ -381,7 +381,7 @@
     "original_title": "메이드 인 코리아",
     "poster_path": "/lhZCpYVMKZanGTMabOYHTZLD1WY.jpg",
     "backdrop_path": "/fRR6jHutlHuYxMeZp4cZfjgafzd.jpg",
-    "vote_average": 8.1,
+    "vote_average": 8.098,
     "vote_count": 41,
     "release_date": "2025-12-24",
     "genres": [
@@ -400,7 +400,7 @@
     ],
     "trailer_key": "RgbDMRpTHxk",
     "homepage": "https://www.disneyplus.com/browse/entity-5acf7909-5d2f-494e-91a9-2fe0555c220f",
-    "cached_at": "2026-11-24T23:47:46.534206+00:00"
+    "cached_at": "2026-12-02T12:59:12.029901+00:00"
   },
   "tv:220074": {
     "id": 220074,
@@ -870,7 +870,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://program.tving.com/tvn/snl",
-    "cached_at": "2026-12-01T05:36:24.576116+00:00"
+    "cached_at": "2026-12-02T12:59:12.308124+00:00"
   },
   "movie:1658705": {
     "id": 1658705,
@@ -908,8 +908,8 @@
     "original_title": "A Knight of the Seven Kingdoms",
     "poster_path": "/bgCgwKtZoPMcb8BVIFTkiWReTQF.jpg",
     "backdrop_path": "/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
-    "vote_average": 8.416,
-    "vote_count": 1308,
+    "vote_average": 8.415,
+    "vote_count": 1310,
     "release_date": "2026-01-18",
     "genres": [
       "드라마",
@@ -925,7 +925,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.hbo.com/content/a-knight-of-the-seven-kingdoms",
-    "cached_at": "2026-12-01T05:36:24.598649+00:00"
+    "cached_at": "2026-12-02T12:59:12.389880+00:00"
   },
   "tv:33833": {
     "id": 33833,
@@ -946,7 +946,7 @@
     "cast": [],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-01T05:36:24.640703+00:00"
+    "cached_at": "2026-12-02T12:59:12.491119+00:00"
   },
   "tv:305719": {
     "id": 305719,
@@ -3896,8 +3896,8 @@
     "original_title": "파이널 테이블",
     "poster_path": "/zNSBXSIOMZWFZ5dqtm7tFBKFMrk.jpg",
     "backdrop_path": "/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg",
-    "vote_average": 9.0,
-    "vote_count": 16,
+    "vote_average": 8.882,
+    "vote_count": 17,
     "release_date": "2026-10-24",
     "genres": [
       "드라마"
@@ -3920,7 +3920,7 @@
     ],
     "trailer_key": "JpDD_kbMT_I",
     "homepage": "https://tv.jtbc.co.kr/finaltable",
-    "cached_at": "2026-11-24T23:47:46.513336+00:00"
+    "cached_at": "2026-12-02T12:59:11.944402+00:00"
   },
   "movie:1368166": {
     "id": 1368166,
@@ -4584,7 +4584,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-01T05:36:24.218681+00:00"
+    "cached_at": "2026-12-02T12:59:11.022617+00:00"
   },
   "movie:49051": {
     "id": 49051,
@@ -5055,8 +5055,8 @@
     "original_title": "Home Alone",
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "vote_average": 7.473,
-    "vote_count": 13164,
+    "vote_average": 7.474,
+    "vote_count": 13171,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5081,7 +5081,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-01T05:36:24.394899+00:00"
+    "cached_at": "2026-12-02T12:59:11.798966+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5228,8 +5228,8 @@
     "original_title": "Backrooms",
     "poster_path": "/tcqLtpb8EUDqbct2YFl8ZGNfP2p.jpg",
     "backdrop_path": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
-    "vote_average": 6.981,
-    "vote_count": 4171,
+    "vote_average": 6.977,
+    "vote_count": 4228,
     "release_date": "2026-05-27",
     "genres": [
       "공포",
@@ -5255,7 +5255,7 @@
     ],
     "trailer_key": "RiK3su5spKw",
     "homepage": "",
-    "cached_at": "2026-11-24T23:47:45.765073+00:00"
+    "cached_at": "2026-12-02T12:59:11.349458+00:00"
   },
   "movie:20184": {
     "id": 20184,
@@ -5557,7 +5557,7 @@
     "poster_path": "/iZWZcLJ2NoyM1UoDJexgSWmXOC.jpg",
     "backdrop_path": "/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
     "vote_average": 7.228,
-    "vote_count": 24180,
+    "vote_count": 24189,
     "release_date": "2012-03-12",
     "genres": [
       "SF",
@@ -5584,7 +5584,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-01T05:36:24.544529+00:00"
+    "cached_at": "2026-12-02T12:59:12.224390+00:00"
   },
   "tv:1420": {
     "id": 1420,
@@ -5621,7 +5621,7 @@
     "poster_path": "/wilN2jrZqClKcgONqyXQUnB4btD.jpg",
     "backdrop_path": "/qcIKxhqGMIj8uujsSoSMZWr8QqU.jpg",
     "vote_average": 7.5,
-    "vote_count": 1228,
+    "vote_count": 1252,
     "release_date": "2026-05-13",
     "genres": [
       "액션",
@@ -5646,7 +5646,7 @@
     ],
     "trailer_key": "Ss6f5k_egaA",
     "homepage": "",
-    "cached_at": "2026-11-24T23:47:45.672919+00:00"
+    "cached_at": "2026-12-02T12:59:10.818098+00:00"
   },
   "movie:1551025": {
     "id": 1551025,
@@ -5655,8 +5655,8 @@
     "original_title": "Guarding Stars",
     "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
     "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-    "vote_average": 6.785,
-    "vote_count": 184,
+    "vote_average": 6.784,
+    "vote_count": 194,
     "release_date": "2026-11-18",
     "genres": [
       "로맨스",
@@ -5681,7 +5681,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-01T05:36:24.301039+00:00"
+    "cached_at": "2026-12-02T12:59:11.178947+00:00"
   },
   "movie:458638": {
     "id": 458638,
@@ -5713,7 +5713,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-01T05:36:24.328528+00:00"
+    "cached_at": "2026-12-02T12:59:11.419074+00:00"
   },
   "movie:1595124": {
     "id": 1595124,
@@ -5722,8 +5722,8 @@
     "original_title": "Steps",
     "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
     "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-    "vote_average": 7.241,
-    "vote_count": 85,
+    "vote_average": 7.199,
+    "vote_count": 163,
     "release_date": "2026-11-20",
     "genres": [
       "애니메이션",
@@ -5752,7 +5752,7 @@
     ],
     "trailer_key": "yW6_97U-tlI",
     "homepage": "https://www.netflix.com/kr/title/81212809",
-    "cached_at": "2026-11-24T23:47:45.830551+00:00"
+    "cached_at": "2026-12-02T12:59:11.100481+00:00"
   },
   "movie:1167307": {
     "id": 1167307,
@@ -5800,8 +5800,8 @@
     "original_title": "The Fantastic 4: First Steps",
     "poster_path": "/vXvcMeUL6dGr9iBhNOMG3SPRHGA.jpg",
     "backdrop_path": "/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-    "vote_average": 6.9,
-    "vote_count": 4186,
+    "vote_average": 6.922,
+    "vote_count": 4236,
     "release_date": "2025-07-23",
     "genres": [
       "SF",
@@ -5827,7 +5827,7 @@
     ],
     "trailer_key": "ZltyHct1UV4",
     "homepage": "",
-    "cached_at": "2026-11-24T23:47:46.405360+00:00"
+    "cached_at": "2026-12-02T12:59:11.724713+00:00"
   },
   "movie:566525": {
     "id": 566525,
@@ -5836,8 +5836,8 @@
     "original_title": "Shang-Chi and the Legend of the Ten Rings",
     "poster_path": "/14L4NGrqO4r7gJtVRiSRP5rNsL5.jpg",
     "backdrop_path": "/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
-    "vote_average": 7.476,
-    "vote_count": 10996,
+    "vote_average": 7.474,
+    "vote_count": 11032,
     "release_date": "2021-09-01",
     "genres": [
       "액션",
@@ -5863,7 +5863,7 @@
     ],
     "trailer_key": "Pj7CadRf82k",
     "homepage": "",
-    "cached_at": "2026-11-24T23:47:46.433527+00:00"
+    "cached_at": "2026-12-02T12:59:11.631067+00:00"
   },
   "tv:4574": {
     "id": 4574,
@@ -5897,7 +5897,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d",
-    "cached_at": "2026-12-01T05:36:24.506236+00:00"
+    "cached_at": "2026-12-02T12:59:12.110684+00:00"
   },
   "movie:986056": {
     "id": 986056,
@@ -6136,8 +6136,8 @@
     "original_title": "X2",
     "poster_path": "/bTKR1QrmQWdg2iWJIkwnFwrCHQD.jpg",
     "backdrop_path": "/s8ftvFvafWWEhApISamHx32bx6h.jpg",
-    "vote_average": 7.048,
-    "vote_count": 11410,
+    "vote_average": 7.0,
+    "vote_count": 11415,
     "release_date": "2003-04-27",
     "genres": [
       "모험",
@@ -6163,6 +6163,143 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-01T05:36:24.428410+00:00"
+    "cached_at": "2026-12-02T12:59:11.878395+00:00"
+  },
+  "movie:969681": {
+    "id": 969681,
+    "media_type": "movie",
+    "title": "스파이더맨: 브랜드 뉴 데이",
+    "original_title": "Spider-Man: Brand New Day",
+    "poster_path": "/mt6uZzy7DAsncHlGGzMsyNgLR6v.jpg",
+    "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+    "vote_average": 8.447,
+    "vote_count": 7266,
+    "release_date": "2026-07-29",
+    "genres": [
+      "SF",
+      "액션",
+      "모험"
+    ],
+    "runtime": 145,
+    "overview": "4년 전 소중한 사람들을 지키기 위해 모두의 기억에서 사라진 피터 파커. 친절한 이웃 스파이더맨으로서 뉴욕을 지키며 고독한 삶을 살아가던 피터는 어느 날, 예상치 못한 DNA 변이로 인해 통제 불가능한 힘에 사로잡히고 그의 진짜 정체를 알고 있는 적까지 마주하게 된다. 타인의 의식을 조종하는 정체불명의 존재로 인해 모두가 피터를 노리는 적이 될 수 있는 혼란 속에서 피터는 다시 위협에 빠진 MJ와 모두를 지키기 위해 스파이더맨으로 그들 앞에 서게 되는데...",
+    "director": [
+      "데스틴 대니얼 크레턴"
+    ],
+    "cast": [
+      "톰 홀랜드",
+      "세이디 싱크",
+      "트라멜 틸만",
+      "젠데이아",
+      "제이콥 배털런",
+      "존 번설",
+      "마크 러팔로",
+      "플로렌스 퓨",
+      "리자 콜론-자야스",
+      "마리사 토메이"
+    ],
+    "trailer_key": "KRarob7gwC4",
+    "homepage": "",
+    "cached_at": "2026-12-02T12:59:10.746665+00:00"
+  },
+  "movie:1458300": {
+    "id": 1458300,
+    "media_type": "movie",
+    "title": "모스키토 볼: 전장의 마지막 터치다운",
+    "original_title": "The Mosquito Bowl",
+    "poster_path": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+    "backdrop_path": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+    "vote_average": 7.48,
+    "vote_count": 147,
+    "release_date": "2026-10-29",
+    "genres": [
+      "전쟁",
+      "드라마"
+    ],
+    "runtime": 129,
+    "overview": "진주만 공습 이후 미국 해병대에 자원입대한 대학 미식축구 스타 네 명. 전쟁을 겪으며 전우애의 힘과 전쟁의 대가를 깨닫는다.",
+    "director": [
+      "피터 버그"
+    ],
+    "cast": [
+      "니콜라스 갈리친",
+      "빌 스카스가드",
+      "Ray Nicholson",
+      "Tom Francis",
+      "Brent Comer",
+      "Jack Ingram",
+      "Ella Newton",
+      "피터 버그",
+      "Dominic Bogart",
+      "Lola Bond"
+    ],
+    "trailer_key": "5PXjdr_Aeyw",
+    "homepage": "https://www.netflix.com/kr/title/81661161",
+    "cached_at": "2026-12-02T12:59:10.902500+00:00"
+  },
+  "movie:44037": {
+    "id": 44037,
+    "media_type": "movie",
+    "title": "플래시드 3",
+    "original_title": "Lake Placid 3",
+    "poster_path": "/aHH3fy5ZVs4nrzNLZYIe1p2PJSc.jpg",
+    "backdrop_path": "/zCJqzdXCKBnkIL5S618bDq4dMbT.jpg",
+    "vote_average": 4.993,
+    "vote_count": 281,
+    "release_date": "2010-10-06",
+    "genres": [
+      "공포",
+      "액션",
+      "SF",
+      "스릴러"
+    ],
+    "runtime": 93,
+    "overview": "수렵감시관은 그의 가족과 함께 한때 살인 악어들의 본거지였던 레이크 플래시드 인근으로 이주한다. 주민들은 이제 살인 악어는 모두 사라지고 평화롭다고 확신하고 있었다. 그러나 장난끼 많은 어린 아들은 새끼 악어를 발겨하고 비밀스럽게 먹이를 주며 키우기 시작한다. 악어들은 아주 빠르게 성장하고 급기야 서서히 인간사냥을 시작하는데....",
+    "director": [
+      "그리프 퍼스트"
+    ],
+    "cast": [
+      "Colin Ferguson",
+      "Yancy Butler",
+      "Kirsty Mitchell",
+      "Kacey Barnfield",
+      "마이클 아이언사이드",
+      "Mark Evans",
+      "Nils Hognestad",
+      "Bianca Ilich",
+      "Brian Landon",
+      "John Laskowski"
+    ],
+    "trailer_key": "",
+    "homepage": "",
+    "cached_at": "2026-12-02T12:59:11.261086+00:00"
+  },
+  "movie:1498658": {
+    "id": 1498658,
+    "media_type": "movie",
+    "title": "Mantis",
+    "original_title": "Mantis",
+    "poster_path": "/jYxdUltC1BADOIuDrltcenkTWei.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "release_date": "2025-09-19",
+    "genres": [],
+    "runtime": 10,
+    "overview": "",
+    "director": [
+      "Paolo Gallina"
+    ],
+    "cast": [
+      "Paolo Gallina",
+      "Matteo Radaelli",
+      "Alessandro Calì Ventura",
+      "Marco Antonini",
+      "Salvatore Torrisi",
+      "Angelo Thomann",
+      "Alessandro Ambrosini"
+    ],
+    "trailer_key": "",
+    "homepage": "",
+    "cached_at": "2026-12-02T12:59:11.497346+00:00"
   }
 }
