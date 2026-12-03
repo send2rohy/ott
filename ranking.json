@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "items": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "tmdb_id": 969681,
       "tmdb_title": "스파이더맨: 브랜드 뉴 데이",
       "tmdb_original_title": "Spider-Man: Brand New Day",
-      "previous_rank": null,
-      "change": "NEW"
+      "previous_rank": 1,
+      "change": 0
     },
     {
       "rank": 2,
@@ -40,8 +40,8 @@
       "tmdb_id": 1458300,
       "tmdb_title": "모스키토 볼: 전장의 마지막 터치다운",
       "tmdb_original_title": "The Mosquito Bowl",
-      "previous_rank": null,
-      "change": "NEW"
+      "previous_rank": 3,
+      "change": 0
     },
     {
       "rank": 4,
@@ -54,8 +54,8 @@
       "tmdb_id": 336815,
       "tmdb_title": "Possible Lovers",
       "tmdb_original_title": "Possible Lovers",
-      "previous_rank": 1,
-      "change": -3
+      "previous_rank": 4,
+      "change": 0
     },
     {
       "rank": 5,
@@ -68,8 +68,8 @@
       "tmdb_id": 1595124,
       "tmdb_title": "스텝스",
       "tmdb_original_title": "Steps",
-      "previous_rank": 9,
-      "change": 4
+      "previous_rank": 5,
+      "change": 0
     },
     {
       "rank": 6,
@@ -96,8 +96,8 @@
       "tmdb_id": 44037,
       "tmdb_title": "플래시드 3",
       "tmdb_original_title": "Lake Placid 3",
-      "previous_rank": null,
-      "change": "NEW"
+      "previous_rank": 7,
+      "change": 0
     },
     {
       "rank": 8,
@@ -110,8 +110,8 @@
       "tmdb_id": 1083381,
       "tmdb_title": "백룸",
       "tmdb_original_title": "Backrooms",
-      "previous_rank": 5,
-      "change": -3
+      "previous_rank": 8,
+      "change": 0
     },
     {
       "rank": 9,
@@ -124,8 +124,8 @@
       "tmdb_id": 458638,
       "tmdb_title": "Dirty Money",
       "tmdb_original_title": "Dirty Money",
-      "previous_rank": 7,
-      "change": -2
+      "previous_rank": 9,
+      "change": 0
     },
     {
       "rank": 10,
@@ -138,8 +138,8 @@
       "tmdb_id": 1498658,
       "tmdb_title": "Mantis",
       "tmdb_original_title": "Mantis",
-      "previous_rank": null,
-      "change": "NEW"
+      "previous_rank": 10,
+      "change": 0
     },
     {
       "rank": 1,
@@ -166,8 +166,8 @@
       "tmdb_id": null,
       "tmdb_title": null,
       "tmdb_original_title": null,
-      "previous_rank": 3,
-      "change": 1
+      "previous_rank": 2,
+      "change": 0
     },
     {
       "rank": 3,
@@ -180,8 +180,8 @@
       "tmdb_id": null,
       "tmdb_title": null,
       "tmdb_original_title": null,
-      "previous_rank": 2,
-      "change": -1
+      "previous_rank": 3,
+      "change": 0
     },
     {
       "rank": 4,
@@ -194,8 +194,8 @@
       "tmdb_id": null,
       "tmdb_title": null,
       "tmdb_original_title": null,
-      "previous_rank": 5,
-      "change": 1
+      "previous_rank": 4,
+      "change": 0
     },
     {
       "rank": 5,
@@ -208,8 +208,8 @@
       "tmdb_id": null,
       "tmdb_title": null,
       "tmdb_original_title": null,
-      "previous_rank": null,
-      "change": "NEW"
+      "previous_rank": 5,
+      "change": 0
     },
     {
       "rank": 6,
@@ -222,8 +222,8 @@
       "tmdb_id": null,
       "tmdb_title": null,
       "tmdb_original_title": null,
-      "previous_rank": 4,
-      "change": -2
+      "previous_rank": 6,
+      "change": 0
     },
     {
       "rank": 7,
@@ -250,8 +250,8 @@
       "tmdb_id": null,
       "tmdb_title": null,
       "tmdb_original_title": null,
-      "previous_rank": 9,
-      "change": 1
+      "previous_rank": 8,
+      "change": 0
     },
     {
       "rank": 9,
@@ -264,8 +264,8 @@
       "tmdb_id": null,
       "tmdb_title": null,
       "tmdb_original_title": null,
-      "previous_rank": 6,
-      "change": -3
+      "previous_rank": 9,
+      "change": 0
     },
     {
       "rank": 10,
@@ -323,8 +323,8 @@
       "tmdb_title": "썬더볼츠*",
       "tmdb_original_title": "Thunderbolts*",
       "source": "top10",
-      "previous_rank": 4,
-      "change": 1
+      "previous_rank": 3,
+      "change": 0
     },
     {
       "rank": 4,
@@ -338,8 +338,8 @@
       "tmdb_title": "판타스틱 4: 새로운 출발",
       "tmdb_original_title": "The Fantastic 4: First Steps",
       "source": "top10",
-      "previous_rank": 3,
-      "change": -1
+      "previous_rank": 4,
+      "change": 0
     },
     {
       "rank": 5,
@@ -368,26 +368,11 @@
       "tmdb_title": "캡틴 아메리카: 브레이브 뉴 월드",
       "tmdb_original_title": "Captain America: Brave New World",
       "source": "top10",
-      "previous_rank": 8,
-      "change": 2
+      "previous_rank": 6,
+      "change": 0
     },
     {
       "rank": 7,
-      "title": "나 홀로 집에",
-      "original_title": "나 홀로 집에",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 771,
-      "tmdb_title": "나 홀로 집에",
-      "tmdb_original_title": "Home Alone",
-      "source": "top10",
-      "previous_rank": 6,
-      "change": -1
-    },
-    {
-      "rank": 8,
       "title": "엑스맨 2",
       "original_title": "엑스맨 2",
       "season_title": "",
@@ -397,6 +382,21 @@
       "tmdb_id": 36658,
       "tmdb_title": "엑스맨  2",
       "tmdb_original_title": "X2",
+      "source": "top10",
+      "previous_rank": 8,
+      "change": 1
+    },
+    {
+      "rank": 8,
+      "title": "나 홀로 집에",
+      "original_title": "나 홀로 집에",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 771,
+      "tmdb_title": "나 홀로 집에",
+      "tmdb_original_title": "Home Alone",
       "source": "top10",
       "previous_rank": 7,
       "change": -1
@@ -418,18 +418,18 @@
     },
     {
       "rank": 10,
-      "title": "토이 스토리 5",
-      "original_title": "토이 스토리 5",
+      "title": "어벤져스: 엔드게임",
+      "original_title": "어벤져스: 엔드게임",
       "season_title": "",
       "platform": "Disney+",
       "category": "movie",
       "media_type": "movie",
-      "tmdb_id": 1084244,
-      "tmdb_title": "토이 스토리 5",
-      "tmdb_original_title": "Toy Story 5",
+      "tmdb_id": 299534,
+      "tmdb_title": "어벤져스: 엔드게임",
+      "tmdb_original_title": "Avengers: Endgame",
       "source": "tmdb_popular",
-      "previous_rank": 10,
-      "change": 0
+      "previous_rank": null,
+      "change": "NEW"
     },
     {
       "rank": 1,
@@ -443,8 +443,8 @@
       "tmdb_title": "크래시",
       "tmdb_original_title": "크래시",
       "source": "top10",
-      "previous_rank": 3,
-      "change": 2
+      "previous_rank": 1,
+      "change": 0
     },
     {
       "rank": 2,
@@ -458,11 +458,26 @@
       "tmdb_title": "라이어",
       "tmdb_original_title": "라이어",
       "source": "top10",
-      "previous_rank": 1,
-      "change": -1
+      "previous_rank": 2,
+      "change": 0
     },
     {
       "rank": 3,
+      "title": "스타일 워즈",
+      "original_title": "스타일 워즈",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "tv",
+      "media_type": "tv",
+      "tmdb_id": 340321,
+      "tmdb_title": "스타일 워즈",
+      "tmdb_original_title": "스타일 워즈",
+      "source": "top10",
+      "previous_rank": 6,
+      "change": 3
+    },
+    {
+      "rank": 4,
       "title": "파이널 테이블",
       "original_title": "파이널 테이블",
       "season_title": "",
@@ -473,11 +488,11 @@
       "tmdb_title": "파이널 테이블",
       "tmdb_original_title": "파이널 테이블",
       "source": "top10",
-      "previous_rank": 2,
+      "previous_rank": 3,
       "change": -1
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "메리 베리 러브",
       "original_title": "메리 베리 러브",
       "season_title": "",
@@ -489,10 +504,25 @@
       "tmdb_original_title": "メリーベリーラブ",
       "source": "top10",
       "previous_rank": 4,
-      "change": 0
+      "change": -1
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "키드냅 게임",
+      "original_title": "키드냅 게임",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "tv",
+      "media_type": "tv",
+      "tmdb_id": 320513,
+      "tmdb_title": "키드냅 게임",
+      "tmdb_original_title": "kiDnap GAME",
+      "source": "top10",
+      "previous_rank": null,
+      "change": "NEW"
+    },
+    {
+      "rank": 7,
       "title": "공감세포",
       "original_title": "공감세포",
       "season_title": "",
@@ -503,56 +533,11 @@
       "tmdb_title": "공감세포",
       "tmdb_original_title": "공감세포",
       "source": "top10",
-      "previous_rank": 6,
-      "change": 1
-    },
-    {
-      "rank": 6,
-      "title": "스타일 워즈",
-      "original_title": "스타일 워즈",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "tv",
-      "media_type": "tv",
-      "tmdb_id": 340321,
-      "tmdb_title": "스타일 워즈",
-      "tmdb_original_title": "스타일 워즈",
-      "source": "top10",
-      "previous_rank": 7,
-      "change": 1
-    },
-    {
-      "rank": 7,
-      "title": "결혼의 완성",
-      "original_title": "결혼의 완성",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "tv",
-      "media_type": "tv",
-      "tmdb_id": 300954,
-      "tmdb_title": "결혼의 완성",
-      "tmdb_original_title": "결혼의 완성",
-      "source": "top10",
       "previous_rank": 5,
       "change": -2
     },
     {
       "rank": 8,
-      "title": "메이드 인 코리아",
-      "original_title": "메이드 인 코리아",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "tv",
-      "media_type": "tv",
-      "tmdb_id": 246473,
-      "tmdb_title": "메이드 인 코리아",
-      "tmdb_original_title": "메이드 인 코리아",
-      "source": "top10",
-      "previous_rank": 8,
-      "change": 0
-    },
-    {
-      "rank": 9,
       "title": "로키",
       "original_title": "로키",
       "season_title": "",
@@ -564,10 +549,10 @@
       "tmdb_original_title": "Loki",
       "source": "top10",
       "previous_rank": 9,
-      "change": 0
+      "change": 1
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "엑스맨",
       "original_title": "엑스맨",
       "season_title": "",
@@ -579,7 +564,22 @@
       "tmdb_original_title": "X-Men",
       "source": "top10",
       "previous_rank": 10,
-      "change": 0
+      "change": 1
+    },
+    {
+      "rank": 10,
+      "title": "뉴 걸",
+      "original_title": "뉴 걸",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "tv",
+      "media_type": "tv",
+      "tmdb_id": 1420,
+      "tmdb_title": "뉴 걸",
+      "tmdb_original_title": "New Girl",
+      "source": "tmdb_popular",
+      "previous_rank": null,
+      "change": "NEW"
     },
     {
       "rank": 1,
@@ -606,8 +606,8 @@
       "tmdb_id": 1375646,
       "tmdb_title": "군체",
       "tmdb_original_title": "군체",
-      "previous_rank": 3,
-      "change": 1
+      "previous_rank": 2,
+      "change": 0
     },
     {
       "rank": 3,
@@ -620,8 +620,8 @@
       "tmdb_id": 936075,
       "tmdb_title": "마이클",
       "tmdb_original_title": "Michael",
-      "previous_rank": 2,
-      "change": -1
+      "previous_rank": 3,
+      "change": 0
     },
     {
       "rank": 4,
@@ -639,6 +639,20 @@
     },
     {
       "rank": 5,
+      "title": "듄: 파트 2",
+      "original_title": "듄: 파트 2",
+      "season_title": "",
+      "platform": "Coupang Play",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 693134,
+      "tmdb_title": "듄: 파트 2",
+      "tmdb_original_title": "Dune: Part Two",
+      "previous_rank": 6,
+      "change": 1
+    },
+    {
+      "rank": 6,
       "title": "히든페이스",
       "original_title": "히든페이스",
       "season_title": "",
@@ -649,21 +663,7 @@
       "tmdb_title": "히든페이스",
       "tmdb_original_title": "히든페이스",
       "previous_rank": 5,
-      "change": 0
-    },
-    {
-      "rank": 6,
-      "title": "듄: 파트 2",
-      "original_title": "듄: 파트 2",
-      "season_title": "",
-      "platform": "Coupang Play",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 693134,
-      "tmdb_title": "듄: 파트 2",
-      "tmdb_original_title": "Dune: Part Two",
-      "previous_rank": 7,
-      "change": 1
+      "change": -1
     },
     {
       "rank": 7,
@@ -676,8 +676,8 @@
       "tmdb_id": 1321179,
       "tmdb_title": "왕과 사는 남자",
       "tmdb_original_title": "왕과 사는 남자",
-      "previous_rank": 6,
-      "change": -1
+      "previous_rank": 7,
+      "change": 0
     },
     {
       "rank": 8,
@@ -695,20 +695,6 @@
     },
     {
       "rank": 9,
-      "title": "헝거게임: 판엠의 불꽃",
-      "original_title": "헝거게임: 판엠의 불꽃",
-      "season_title": "",
-      "platform": "Coupang Play",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 70160,
-      "tmdb_title": "헝거게임: 판엠의 불꽃",
-      "tmdb_original_title": "The Hunger Games",
-      "previous_rank": 9,
-      "change": 0
-    },
-    {
-      "rank": 10,
       "title": "만약에 우리",
       "original_title": "만약에 우리",
       "season_title": "",
@@ -719,10 +705,38 @@
       "tmdb_title": "만약에 우리",
       "tmdb_original_title": "만약에 우리",
       "previous_rank": 10,
-      "change": 0
+      "change": 1
+    },
+    {
+      "rank": 10,
+      "title": "헝거게임: 판엠의 불꽃",
+      "original_title": "헝거게임: 판엠의 불꽃",
+      "season_title": "",
+      "platform": "Coupang Play",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 70160,
+      "tmdb_title": "헝거게임: 판엠의 불꽃",
+      "tmdb_original_title": "The Hunger Games",
+      "previous_rank": 9,
+      "change": -1
     },
     {
       "rank": 1,
+      "title": "스마일 클리닉",
+      "original_title": "스마일 클리닉",
+      "season_title": "",
+      "platform": "Coupang Play",
+      "category": "tv",
+      "media_type": "tv",
+      "tmdb_id": 344564,
+      "tmdb_title": "스마일 클리닉",
+      "tmdb_original_title": "스마일 클리닉",
+      "previous_rank": null,
+      "change": "NEW"
+    },
+    {
+      "rank": 2,
       "title": "저스트 메이크업",
       "original_title": "저스트 메이크업",
       "season_title": "",
@@ -733,10 +747,10 @@
       "tmdb_title": "저스트 메이크업",
       "tmdb_original_title": "저스트 메이크업",
       "previous_rank": 1,
-      "change": 0
+      "change": -1
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "직장인들",
       "original_title": "직장인들",
       "season_title": "",
@@ -747,10 +761,10 @@
       "tmdb_title": "직장인들",
       "tmdb_original_title": "직장인들",
       "previous_rank": 2,
-      "change": 0
+      "change": -1
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "너 말고 다른 연애",
       "original_title": "너 말고 다른 연애",
       "season_title": "",
@@ -761,10 +775,10 @@
       "tmdb_title": "너 말고 다른 연애",
       "tmdb_original_title": "너 말고 다른 연애",
       "previous_rank": 3,
-      "change": 0
+      "change": -1
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "지금 불륜이 문제가 아닙니다",
       "original_title": "지금 불륜이 문제가 아닙니다",
       "season_title": "",
@@ -775,10 +789,10 @@
       "tmdb_title": "지금 불륜이 문제가 아닙니다",
       "tmdb_original_title": "지금 불륜이 문제가 아닙니다",
       "previous_rank": 4,
-      "change": 0
+      "change": -1
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "국대: 로드 투 노스 아메리카",
       "original_title": "국대: 로드 투 노스 아메리카",
       "season_title": "",
@@ -789,10 +803,10 @@
       "tmdb_title": "국대: 로드 투 노스 아메리카",
       "tmdb_original_title": "국대: 로드 투 노스 아메리카",
       "previous_rank": 5,
-      "change": 0
+      "change": -1
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "원희는 스무살",
       "original_title": "원희는 스무살",
       "season_title": "",
@@ -803,10 +817,10 @@
       "tmdb_title": "원희는 스무살",
       "tmdb_original_title": "원희는 스무살",
       "previous_rank": 6,
-      "change": 0
+      "change": -1
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "봉주르빵집",
       "original_title": "봉주르빵집",
       "season_title": "",
@@ -817,10 +831,10 @@
       "tmdb_title": "봉주르빵집",
       "tmdb_original_title": "봉주르빵집",
       "previous_rank": 7,
-      "change": 0
+      "change": -1
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "SNL 코리아",
       "original_title": "SNL 코리아",
       "season_title": "",
@@ -831,10 +845,10 @@
       "tmdb_title": "SNL 코리아",
       "tmdb_original_title": "SNL 코리아",
       "previous_rank": 8,
-      "change": 0
+      "change": -1
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "세븐킹덤의 기사",
       "original_title": "세븐킹덤의 기사",
       "season_title": "",
@@ -845,21 +859,7 @@
       "tmdb_title": "세븐킹덤의 기사",
       "tmdb_original_title": "A Knight of the Seven Kingdoms",
       "previous_rank": 9,
-      "change": 0
-    },
-    {
-      "rank": 10,
-      "title": "HBO First Look",
-      "original_title": "HBO",
-      "season_title": "",
-      "platform": "Coupang Play",
-      "category": "tv",
-      "media_type": "tv",
-      "tmdb_id": 33833,
-      "tmdb_title": "HBO First Look",
-      "tmdb_original_title": "HBO First Look",
-      "previous_rank": 10,
-      "change": 0
+      "change": -1
     }
   ]
 }
