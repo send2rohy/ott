@@ -870,7 +870,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://program.tving.com/tvn/snl",
-    "cached_at": "2026-12-03T17:05:54.469804+00:00"
+    "cached_at": "2026-12-04T22:23:51.932851+00:00"
   },
   "movie:1658705": {
     "id": 1658705,
@@ -908,8 +908,8 @@
     "original_title": "A Knight of the Seven Kingdoms",
     "poster_path": "/bgCgwKtZoPMcb8BVIFTkiWReTQF.jpg",
     "backdrop_path": "/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
-    "vote_average": 8.415,
-    "vote_count": 1310,
+    "vote_average": 8.412,
+    "vote_count": 1312,
     "release_date": "2026-01-18",
     "genres": [
       "드라마",
@@ -925,7 +925,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.hbo.com/content/a-knight-of-the-seven-kingdoms",
-    "cached_at": "2026-12-03T17:05:54.574156+00:00"
+    "cached_at": "2026-12-04T22:23:52.054873+00:00"
   },
   "tv:33833": {
     "id": 33833,
@@ -1409,8 +1409,8 @@
     "original_title": "Avengers: Infinity War",
     "poster_path": "/kmP6viwzcEkZeoi1LaVcQemcvZh.jpg",
     "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
-    "vote_average": 8.247,
-    "vote_count": 33387,
+    "vote_average": 8.246,
+    "vote_count": 33551,
     "release_date": "2018-04-25",
     "genres": [
       "모험",
@@ -1437,7 +1437,7 @@
     ],
     "trailer_key": "F0kvfk1ghjA",
     "homepage": "",
-    "cached_at": "2026-11-13T21:17:20.140734+00:00"
+    "cached_at": "2026-12-04T22:23:51.110290+00:00"
   },
   "movie:1084242": {
     "id": 1084242,
@@ -1644,7 +1644,7 @@
     "poster_path": "/lCUvpSvjAPU82HvJ8XfR74Chv5r.jpg",
     "backdrop_path": "/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
     "vote_average": 8.2,
-    "vote_count": 11107,
+    "vote_count": 11156,
     "release_date": "2005-03-27",
     "genres": [
       "드라마"
@@ -1666,7 +1666,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://abc.com/show/b7d90f97-dbb2-4ab5-b141-f9cbeae53581",
-    "cached_at": "2026-10-29T20:07:11.648141+00:00"
+    "cached_at": "2026-12-04T22:23:51.526815+00:00"
   },
   "tv:1911": {
     "id": 1911,
@@ -3075,7 +3075,7 @@
     "original_title": "メリーベリーラブ",
     "poster_path": "/vMCPcrzBeU603KUZDM374Boprh6.jpg",
     "backdrop_path": "/vPDVee1j6w0hJ2xMJ2bU5HVBA0Z.jpg",
-    "vote_average": 7.208,
+    "vote_average": 7.2,
     "vote_count": 12,
     "release_date": "2026-10-07",
     "genres": [
@@ -3102,7 +3102,7 @@
     ],
     "trailer_key": "AS6eCeBIzAQ",
     "homepage": "https://www.ntv.co.jp/merryberrylove",
-    "cached_at": "2026-11-26T23:34:12.589788+00:00"
+    "cached_at": "2026-12-04T22:23:51.222666+00:00"
   },
   "tv:320513": {
     "id": 320513,
@@ -4584,7 +4584,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-03T17:05:52.879704+00:00"
+    "cached_at": "2026-12-04T22:23:49.865233+00:00"
   },
   "movie:49051": {
     "id": 49051,
@@ -5055,8 +5055,8 @@
     "original_title": "Home Alone",
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "vote_average": 7.474,
-    "vote_count": 13179,
+    "vote_average": 7.475,
+    "vote_count": 13191,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5081,7 +5081,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-03T17:05:53.518359+00:00"
+    "cached_at": "2026-12-04T22:23:50.933361+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5611,7 +5611,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://www.fox.com/new-girl",
-    "cached_at": "2026-12-03T17:05:54.108729+00:00"
+    "cached_at": "2026-12-04T22:23:51.629202+00:00"
   },
   "movie:1122573": {
     "id": 1122573,
@@ -5655,8 +5655,8 @@
     "original_title": "Guarding Stars",
     "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
     "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-    "vote_average": 6.8,
-    "vote_count": 200,
+    "vote_average": 6.722,
+    "vote_count": 214,
     "release_date": "2026-11-18",
     "genres": [
       "로맨스",
@@ -5681,7 +5681,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-03T17:05:52.989553+00:00"
+    "cached_at": "2026-12-04T22:23:49.961991+00:00"
   },
   "movie:458638": {
     "id": 458638,
@@ -5713,7 +5713,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-03T17:05:53.203532+00:00"
+    "cached_at": "2026-12-04T22:23:50.180572+00:00"
   },
   "movie:1595124": {
     "id": 1595124,
@@ -5897,7 +5897,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d",
-    "cached_at": "2026-12-03T17:05:54.006061+00:00"
+    "cached_at": "2026-12-04T22:23:51.422980+00:00"
   },
   "movie:986056": {
     "id": 986056,
@@ -5906,8 +5906,8 @@
     "original_title": "Thunderbolts*",
     "poster_path": "/iTX4O9gb8Jn0F5N5WgYnbIopdnP.jpg",
     "backdrop_path": "/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
-    "vote_average": 7.292,
-    "vote_count": 4346,
+    "vote_average": 7.291,
+    "vote_count": 4393,
     "release_date": "2025-04-30",
     "genres": [
       "액션",
@@ -5933,7 +5933,7 @@
     ],
     "trailer_key": "4txrPwjxSRI",
     "homepage": "",
-    "cached_at": "2026-11-26T23:34:12.378062+00:00"
+    "cached_at": "2026-12-04T22:23:50.454622+00:00"
   },
   "tv:278573": {
     "id": 278573,
@@ -6271,7 +6271,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-03T17:05:53.103078+00:00"
+    "cached_at": "2026-12-04T22:23:50.074297+00:00"
   },
   "movie:1498658": {
     "id": 1498658,
@@ -6300,25 +6300,174 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-03T17:05:53.300702+00:00"
+    "cached_at": "2026-12-04T22:23:50.285085+00:00"
   },
   "tv:344564": {
     "id": 344564,
     "media_type": "tv",
     "title": "스마일 클리닉",
     "original_title": "스마일 클리닉",
-    "poster_path": null,
-    "backdrop_path": null,
+    "poster_path": "/1rIKubfWScLzzzzK9fQAGFtoTAc.jpg",
+    "backdrop_path": "/xwfMbK4NvjcGjCbYrEkwry4zBj1.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "release_date": "2026-12-03",
-    "genres": [],
+    "genres": [
+      "드라마"
+    ],
     "runtime": null,
     "overview": "K-뷰티 열풍으로 새 단장한 피부과에서 레드오션 속 생존을 위한 치열한 경쟁과 여우 같은 직원들의 아찔한 기싸움을 그린 메디컬 시트콤.",
     "director": [],
-    "cast": [],
-    "trailer_key": "",
+    "cast": [
+      "이수지",
+      "김원훈",
+      "김규원",
+      "지예은",
+      "안주미",
+      "공민정",
+      "정창환",
+      "이아라"
+    ],
+    "trailer_key": "sDM3EBrcCYQ",
     "homepage": "",
-    "cached_at": "2026-12-03T17:05:54.374510+00:00"
+    "cached_at": "2026-12-04T22:23:51.840462+00:00"
+  },
+  "movie:1384216": {
+    "id": 1384216,
+    "media_type": "movie",
+    "title": "도그 스타: 마지막 희망",
+    "original_title": "The Dog Stars",
+    "poster_path": "/cttXvh438Mqp55loQMDofsd4yiC.jpg",
+    "backdrop_path": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+    "vote_average": 7.165,
+    "vote_count": 1136,
+    "release_date": "2026-08-26",
+    "genres": [
+      "액션",
+      "스릴러",
+      "SF"
+    ],
+    "runtime": 119,
+    "overview": "인류를 휩쓴 대재앙으로 문명이 무너지고 폐허가 된 세상. 임신한 아내를 잃은 파일럿 힉은 반려견 재스퍼와 함께 살아남기 위해 매일 목숨을 건 사투를 벌이고, 생존을 위해서는 누군가를 죽여야만 하는 냉혹한 현실 속에서 점점 삶의 희망마저 잃어간다. 어느 날, 다른 구역에서 들려온 의문의 라디오 무전은 힉에게 새로운 땅과 삶에 대한 희망을 안겨준다. 유일한 이웃인 뱅리의 염세적인 만류에도 불구하고 무전의 발신지를 찾아 길을 떠난 힉은 다른 구역의 생존자 시마와 팝스를 만나 오랜만에 인간다운 온기와 희망을 되찾는다. 그러나 평화도 잠시, 야만적인 생존자들의 위협이 그들을 덮치고 힉과 동료들은 살아남기 위한 마지막 사투에 뛰어든다.",
+    "director": [
+      "리들리 스콧"
+    ],
+    "cast": [
+      "제이콥 엘로디",
+      "조쉬 브롤린",
+      "마가렛 퀄리",
+      "가이 피어스",
+      "베네딕트 웡",
+      "앨리슨 제니",
+      "이완 브렘너",
+      "샘 스프루엘",
+      "James Craze",
+      "Sai Bennett"
+    ],
+    "trailer_key": "Qx-j5MM_JdE",
+    "homepage": "",
+    "cached_at": "2026-12-04T22:23:50.658635+00:00"
+  },
+  "movie:453395": {
+    "id": 453395,
+    "media_type": "movie",
+    "title": "닥터 스트레인지: 대혼돈의 멀티버스",
+    "original_title": "Doctor Strange in the Multiverse of Madness",
+    "poster_path": "/vL5ktZauR0fZMDOHKjakb1idhuU.jpg",
+    "backdrop_path": "/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
+    "vote_average": 7.213,
+    "vote_count": 11236,
+    "release_date": "2022-05-04",
+    "genres": [
+      "판타지",
+      "액션",
+      "모험"
+    ],
+    "runtime": 126,
+    "overview": "아메리카는 어느 날 멀티버스 사이를 오갈 수 있는 힘에 눈을 뜨지만 완전히 제어하지 못한다. 정체불명의 악마가 아메리카를 죽이려 하자 다른 우주의 스트레인지가 이를 막아보지만 결국 살해당한다. 우여곡절 끝에 우리가 알고 있는 우주로 넘어온 아메리카는 어벤져스 멤버인 닥터 스트레인지의 도움과 보호를 받는다. 닥터 스트레인지는 웨스트뷰 사건 이후 잠적한 완다에게 도움을 청하지만 곧바로 그녀가 사건의 진정한 흑막, 스칼렛 위치임이 드러난다. 스칼렛 위치는 자신의 원하는 멀티버스로 가기 위해 아메리카의 힘을 흡수하려 한다. 닥터 스트레인지와 아메리카는 압도적인 힘을 지닌 스칼렛 위치를 피해 또 한번 다른 멀티버스로 도망치지만 그의 끈질긴 추격을 받는다.",
+    "director": [
+      "샘 레이미"
+    ],
+    "cast": [
+      "베네딕트 컴버배치",
+      "소치틀 고메즈",
+      "엘리자베스 올슨",
+      "치웨텔 에지오포",
+      "베네딕트 웡",
+      "레이첼 맥아담스",
+      "제트 클라인",
+      "줄리안 힐리어드",
+      "마이클 스툴바그",
+      "헤일리 앳웰"
+    ],
+    "trailer_key": "mI9oyFMUlfg",
+    "homepage": "",
+    "cached_at": "2026-12-04T22:23:50.823655+00:00"
+  },
+  "tv:103540": {
+    "id": 103540,
+    "media_type": "tv",
+    "title": "퍼시 잭슨과 올림포스의 신들",
+    "original_title": "Percy Jackson and the Olympians",
+    "poster_path": "/3lCExsvn5CKzfRXFUIp7LIoUgfd.jpg",
+    "backdrop_path": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+    "vote_average": 7.274,
+    "vote_count": 895,
+    "release_date": "2023-12-19",
+    "genres": [
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "드라마",
+      "가족"
+    ],
+    "runtime": null,
+    "overview": "괴물들과 상대하고 신들을 따돌리며 미국 곳곳을 탐험하는 것도 모자라 제우스의 번개 화살을 되찾고 전쟁을 저지해야하는 위험천만한 모험이 퍼시를 기다린다. 그는 모험을 함께하는 동료 아나베스, 그로버의 도움으로 평생을 짓누르던 의문, 이 세상에 어떻게 적응할 것이고, 그의 운명은 무엇인지에 대한 답을 찾아간다.",
+    "director": [],
+    "cast": [
+      "워커 스코벨",
+      "레아 사바 제프리스",
+      "아리안 심하드리",
+      "Charlie Bushnell",
+      "Tamara Smart",
+      "Levi Chrisopulos"
+    ],
+    "trailer_key": "zoxFqR67yBU",
+    "homepage": "https://www.disneyplus.com/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4",
+    "cached_at": "2026-12-04T22:23:51.317986+00:00"
+  },
+  "movie:1316092": {
+    "id": 1316092,
+    "media_type": "movie",
+    "title": "“폭풍의 언덕”",
+    "original_title": "“Wuthering Heights”",
+    "poster_path": "/oDXVQRHTomnm9N569Pu2d38IubP.jpg",
+    "backdrop_path": "/2KArIXEUQbLuCYPnvPfQAZqnHpg.jpg",
+    "vote_average": 6.62,
+    "vote_count": 1473,
+    "release_date": "2026-02-11",
+    "genres": [
+      "로맨스",
+      "드라마"
+    ],
+    "runtime": 136,
+    "overview": "요크셔의 황량한 황야에 자리한 저택 워더링 하이츠에서, 어린 캐서린은 아버지가 거리에서 데려온 소년에게 히스클리프라는 이름을 붙여 주고 두 사람은 누구보다 가까운 사이로 함께 자라난다. 세월이 흘러 아버지의 술과 도박으로 집안이 기울자, 캐시는 쇠락해 가는 삶에서 벗어나기 위해 부유한 이웃 에드거 린튼에게 눈을 돌린다. 그러나 하인 신분인 히스클리프를 향한 마음은 좀처럼 사그라지지 않고, 히스클리프 역시 캐시를 향한 질투와 열망에 사로잡힌다. 신분의 벽과 엇갈린 오해 속에서 두 사람의 사랑은 점점 집착으로 변해 가고, 몇 년 뒤 부와 세련된 모습을 갖추고 돌아온 히스클리프는 다시 한 번 캐시의 삶을 거세게 뒤흔들기 시작한다.",
+    "director": [
+      "에메랄드 페넬"
+    ],
+    "cast": [
+      "마고 로비",
+      "제이콥 엘로디",
+      "홍 차우",
+      "샤자드 라티프",
+      "앨리슨 올리버",
+      "Martin Clunes",
+      "이완 미첼",
+      "에이미 모건",
+      "Jessica Knappett",
+      "Charlotte Mellington"
+    ],
+    "trailer_key": "ThdtxCIdCsY",
+    "homepage": "",
+    "cached_at": "2026-12-04T22:23:51.726891+00:00"
   }
 }
