@@ -728,7 +728,7 @@
     "cast": [],
     "trailer_key": "0u8q095rp-4",
     "homepage": "https://www.coupangplay.com/content/d2b06b64-60ca-4b06-a2bc-004006d47402",
-    "cached_at": "2026-11-27T23:17:45.594761+00:00"
+    "cached_at": "2026-12-05T22:13:06.132308+00:00"
   },
   "tv:301418": {
     "id": 301418,
@@ -760,7 +760,7 @@
     ],
     "trailer_key": "HKj9yCm2R4A",
     "homepage": "https://www.viki.com/tv/41612c-the-affair-was-just-the-beginning",
-    "cached_at": "2026-11-27T23:17:45.686998+00:00"
+    "cached_at": "2026-12-05T22:13:06.341800+00:00"
   },
   "tv:325269": {
     "id": 325269,
@@ -786,7 +786,7 @@
     ],
     "trailer_key": "uUizQtn5sPQ",
     "homepage": "https://www.coupangplay.com/titles/b5af6191-196c-4d72-87ac-8580a2a4c277?type=TVSHOW&availability=SVOD&live=&channel=&rowId=e66158de-1dc8-4516-84c7-76fcf93d22c9&src=page_discover_feed%3AMulti-Hero-Curation-Content%3AALL&sourceType=&supportLive=",
-    "cached_at": "2026-11-27T23:17:45.801793+00:00"
+    "cached_at": "2026-12-05T22:13:06.446385+00:00"
   },
   "tv:325157": {
     "id": 325157,
@@ -809,7 +809,7 @@
     ],
     "trailer_key": "NACxtfU6wNw",
     "homepage": "https://www.coupangplay.com/titles/77218b6c-c58d-4e83-8a00-9264d6dce174?type=TVSHOW&availability=SVOD&live=&channel=&rowId=&trackId=MLRedis&src=page_search%3Aall&sourceType=page_discover_title_detail%3Apage_search&supportLive=",
-    "cached_at": "2026-11-27T23:17:45.906636+00:00"
+    "cached_at": "2026-12-05T22:13:06.585881+00:00"
   },
   "tv:321885": {
     "id": 321885,
@@ -835,7 +835,7 @@
     ],
     "trailer_key": "_A340qygxeM",
     "homepage": "https://www.coupangplay.com/content/19f65d86-36cf-48bc-a343-c2fcfdd37dd4",
-    "cached_at": "2026-11-27T23:17:46.009019+00:00"
+    "cached_at": "2026-12-05T22:13:06.694050+00:00"
   },
   "tv:73048": {
     "id": 73048,
@@ -870,7 +870,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://program.tving.com/tvn/snl",
-    "cached_at": "2026-12-04T22:23:51.932851+00:00"
+    "cached_at": "2026-12-05T22:13:06.801282+00:00"
   },
   "movie:1658705": {
     "id": 1658705,
@@ -899,7 +899,7 @@
     ],
     "trailer_key": "MT6IiqWxWB0",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:44.474835+00:00"
+    "cached_at": "2026-12-05T22:13:05.059963+00:00"
   },
   "tv:224372": {
     "id": 224372,
@@ -1046,7 +1046,7 @@
     ],
     "trailer_key": "TpG4W2WwYBU",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:44.778809+00:00"
+    "cached_at": "2026-12-05T22:13:05.554514+00:00"
   },
   "movie:1461254": {
     "id": 1461254,
@@ -1090,8 +1090,8 @@
     "original_title": "히든페이스",
     "poster_path": "/rkuzlpvaAQIbamiRvEFPqzv4zVk.jpg",
     "backdrop_path": "/g6JXk9xRGUMDjYtBfBMRy3G8t8l.jpg",
-    "vote_average": 5.364,
-    "vote_count": 77,
+    "vote_average": 5.428,
+    "vote_count": 76,
     "release_date": "2024-11-20",
     "genres": [
       "미스터리",
@@ -1116,7 +1116,7 @@
     ],
     "trailer_key": "f4kfsf6C6eU",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:44.679888+00:00"
+    "cached_at": "2026-12-05T22:13:05.445990+00:00"
   },
   "movie:257211": {
     "id": 257211,
@@ -1893,7 +1893,7 @@
     ],
     "trailer_key": "nQWv70PTHFM",
     "homepage": "https://program.kbs.co.kr/2tv/drama/loveotherthanyours",
-    "cached_at": "2026-11-28T22:03:56.578749+00:00"
+    "cached_at": "2026-12-05T22:13:06.244297+00:00"
   },
   "movie:714650": {
     "id": 714650,
@@ -1973,8 +1973,8 @@
     "original_title": "Criminal Minds",
     "poster_path": "/A5hvLZpYcpT2GFA3j8LtI6eINFr.jpg",
     "backdrop_path": "/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg",
-    "vote_average": 8.3,
-    "vote_count": 4225,
+    "vote_average": 8.297,
+    "vote_count": 4241,
     "release_date": "2005-09-22",
     "genres": [
       "범죄",
@@ -1996,7 +1996,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.paramountplus.com/shows/criminal_minds",
-    "cached_at": "2026-11-13T21:17:20.376399+00:00"
+    "cached_at": "2026-12-05T22:13:04.956822+00:00"
   },
   "movie:1242332": {
     "id": 1242332,
@@ -2318,7 +2318,7 @@
     "poster_path": "/8YaP48tVfngbURGldWk1I5odsBK.jpg",
     "backdrop_path": "/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
     "vote_average": 7.904,
-    "vote_count": 30703,
+    "vote_count": 30760,
     "release_date": "2001-11-16",
     "genres": [
       "모험",
@@ -2343,7 +2343,7 @@
     ],
     "trailer_key": "vtJ6eZRanHc",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:44.574151+00:00"
+    "cached_at": "2026-12-05T22:13:05.340555+00:00"
   },
   "tv:1413": {
     "id": 1413,
@@ -2716,8 +2716,8 @@
     "original_title": "군체",
     "poster_path": "/hDPGsJxo8xX0OyqcMB8xI3RdaF3.jpg",
     "backdrop_path": "/iGViga8sDCET1S6GfwOlAbuhSGQ.jpg",
-    "vote_average": 8.167,
-    "vote_count": 1650,
+    "vote_average": 8.16,
+    "vote_count": 1680,
     "release_date": "2026-05-21",
     "genres": [
       "공포",
@@ -2743,7 +2743,7 @@
     ],
     "trailer_key": "AZ6zGFKO1xQ",
     "homepage": "",
-    "cached_at": "2026-11-28T22:03:56.437309+00:00"
+    "cached_at": "2026-12-05T22:13:05.167120+00:00"
   },
   "movie:348": {
     "id": 348,
@@ -3862,7 +3862,7 @@
     "poster_path": "/bo8FuQPWKLqbg3WgAXYISkwrbZ9.jpg",
     "backdrop_path": "/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg",
     "vote_average": 7.709,
-    "vote_count": 24468,
+    "vote_count": 24504,
     "release_date": "2002-11-13",
     "genres": [
       "모험",
@@ -3887,7 +3887,7 @@
     ],
     "trailer_key": "5s8hdouZmG8",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:45.157132+00:00"
+    "cached_at": "2026-12-05T22:13:05.720441+00:00"
   },
   "tv:316702": {
     "id": 316702,
@@ -3964,8 +3964,8 @@
     "original_title": "라이어",
     "poster_path": "/up1YBgPq6lC0ut2JvjguNwLiXw4.jpg",
     "backdrop_path": "/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg",
-    "vote_average": 6.0,
-    "vote_count": 3,
+    "vote_average": 7.0,
+    "vote_count": 5,
     "release_date": "2026-10-30",
     "genres": [
       "범죄",
@@ -3991,7 +3991,7 @@
     ],
     "trailer_key": "fkTp8shK6JA",
     "homepage": "https://program.imbc.com/ThePerfectLie",
-    "cached_at": "2026-11-28T22:03:56.187604+00:00"
+    "cached_at": "2026-12-05T22:13:04.645421+00:00"
   },
   "tv:1100": {
     "id": 1100,
@@ -4465,7 +4465,7 @@
     "poster_path": "/anwNl1xbzXoj5Ax1nVw3WoDzHlw.jpg",
     "backdrop_path": "/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
     "vote_average": 8.015,
-    "vote_count": 24049,
+    "vote_count": 24093,
     "release_date": "2004-05-31",
     "genres": [
       "모험",
@@ -4490,7 +4490,7 @@
     ],
     "trailer_key": "FNHkrMZJowk",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:45.404181+00:00"
+    "cached_at": "2026-12-05T22:13:05.821733+00:00"
   },
   "tv:1877": {
     "id": 1877,
@@ -4584,7 +4584,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-04T22:23:49.865233+00:00"
+    "cached_at": "2026-12-05T22:13:03.653182+00:00"
   },
   "movie:49051": {
     "id": 49051,
@@ -5055,8 +5055,8 @@
     "original_title": "Home Alone",
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "vote_average": 7.475,
-    "vote_count": 13191,
+    "vote_average": 7.477,
+    "vote_count": 13204,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5081,7 +5081,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-04T22:23:50.933361+00:00"
+    "cached_at": "2026-12-05T22:13:04.392781+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5446,7 +5446,7 @@
     "poster_path": "/fvqoI9r1GU2EFkc0xjZ6dKCuDVR.jpg",
     "backdrop_path": "/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
     "vote_average": 7.944,
-    "vote_count": 23639,
+    "vote_count": 23704,
     "release_date": "2021-12-15",
     "genres": [
       "액션",
@@ -5472,7 +5472,7 @@
     ],
     "trailer_key": "yFZh-Wqi7RI",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:43.424910+00:00"
+    "cached_at": "2026-12-05T22:13:04.283991+00:00"
   },
   "movie:1726": {
     "id": 1726,
@@ -5482,7 +5482,7 @@
     "poster_path": "/ziReGUV3xURsWmcmsn2GOunPc0L.jpg",
     "backdrop_path": "/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
     "vote_average": 7.669,
-    "vote_count": 29301,
+    "vote_count": 29389,
     "release_date": "2008-04-30",
     "genres": [
       "액션",
@@ -5508,7 +5508,7 @@
     ],
     "trailer_key": "hgCmHTDMZig",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:44.059933+00:00"
+    "cached_at": "2026-12-05T22:13:04.540451+00:00"
   },
   "movie:569094": {
     "id": 569094,
@@ -5655,8 +5655,8 @@
     "original_title": "Guarding Stars",
     "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
     "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-    "vote_average": 6.722,
-    "vote_count": 214,
+    "vote_average": 6.681,
+    "vote_count": 221,
     "release_date": "2026-11-18",
     "genres": [
       "로맨스",
@@ -5681,7 +5681,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-04T22:23:49.961991+00:00"
+    "cached_at": "2026-12-05T22:13:03.754922+00:00"
   },
   "movie:458638": {
     "id": 458638,
@@ -5713,7 +5713,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-04T22:23:50.180572+00:00"
+    "cached_at": "2026-12-05T22:13:04.002329+00:00"
   },
   "movie:1595124": {
     "id": 1595124,
@@ -5897,7 +5897,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d",
-    "cached_at": "2026-12-04T22:23:51.422980+00:00"
+    "cached_at": "2026-12-05T22:13:04.857888+00:00"
   },
   "movie:986056": {
     "id": 986056,
@@ -5992,7 +5992,7 @@
     ],
     "trailer_key": "Pkn0igHyYLo",
     "homepage": "",
-    "cached_at": "2026-11-27T23:17:45.503751+00:00"
+    "cached_at": "2026-12-05T22:13:06.031976+00:00"
   },
   "tv:105009": {
     "id": 105009,
@@ -6001,8 +6001,8 @@
     "original_title": "東京リベンジャーズ",
     "poster_path": "/qmFk2I6ov8kEVshSMyg1ZBEfvte.jpg",
     "backdrop_path": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
-    "vote_average": 8.411,
-    "vote_count": 1389,
+    "vote_average": 8.409,
+    "vote_count": 1392,
     "release_date": "2021-04-11",
     "genres": [
       "애니메이션",
@@ -6027,7 +6027,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://tokyo-revengers-anime.com/",
-    "cached_at": "2026-11-28T22:03:56.221267+00:00"
+    "cached_at": "2026-12-05T22:13:04.756799+00:00"
   },
   "movie:1159559": {
     "id": 1159559,
@@ -6271,7 +6271,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-04T22:23:50.074297+00:00"
+    "cached_at": "2026-12-05T22:13:03.852807+00:00"
   },
   "movie:1498658": {
     "id": 1498658,
@@ -6300,7 +6300,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-04T22:23:50.285085+00:00"
+    "cached_at": "2026-12-05T22:13:04.113647+00:00"
   },
   "tv:344564": {
     "id": 344564,
@@ -6469,5 +6469,39 @@
     "trailer_key": "ThdtxCIdCsY",
     "homepage": "",
     "cached_at": "2026-12-04T22:23:51.726891+00:00"
+  },
+  "tv:258862": {
+    "id": 258862,
+    "media_type": "tv",
+    "title": "신의 구슬",
+    "original_title": "신의 구슬",
+    "poster_path": "/tBuaSpNvlRcHXbL5GonERovEFxR.jpg",
+    "backdrop_path": "/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+    "vote_average": 10.0,
+    "vote_count": 2,
+    "release_date": "2026-12-05",
+    "genres": [
+      "드라마",
+      "Action & Adventure"
+    ],
+    "runtime": null,
+    "overview": "30년 가까이 지속되는 대몽 항전의 패색이 짙어가던 서기 1258년, 몽골의 대군이 또다시 고려로 침입해 왔다. 고려의 황제는 관세음보살이 의상대사에게 전해주었다는 호국의 보물(*고려판 성배)인 관음보주를 가져오라는 명을 내린다. 백성들의 항전 의지를 일깨울 마지막 희망을 찾기 위해, 야별초 최정예 전사들로 구성된 호송대는 어명을 받들어 강도를 떠난다. 그들은 적지나 다름없는 몽골군의 눈을 피하고, 초토화된 벌판을 지나 백두대간의 험산준령을 넘어야 하는 극한의 여정을 마주하게 된다. 육지에 도달한 호송대는 지금까지 알던 고려의 모습이라고는 할 수 없을 정도로 처참한 상황을 마주하게 되고, 숨 돌릴 틈도 없이 몽골군 최강의 부대에게 추격을 당하게 되는데…",
+    "director": [
+      "정대윤"
+    ],
+    "cast": [
+      "안보현",
+      "이성민",
+      "수현",
+      "하윤경",
+      "윤균상",
+      "배정남",
+      "손우현",
+      "강말금",
+      "정진영"
+    ],
+    "trailer_key": "S2dXojEJVZc",
+    "homepage": "https://tv.jtbc.co.kr/sacredjeuel",
+    "cached_at": "2026-12-05T22:13:05.928100+00:00"
   }
 }
