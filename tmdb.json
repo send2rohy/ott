@@ -870,7 +870,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://program.tving.com/tvn/snl",
-    "cached_at": "2026-12-06T22:17:28.252186+00:00"
+    "cached_at": "2026-12-08T04:06:03.887400+00:00"
   },
   "movie:1658705": {
     "id": 1658705,
@@ -1703,9 +1703,9 @@
     "title": "어벤져스",
     "original_title": "The Avengers",
     "poster_path": "/krgjV3rJtBcEpQehODKXNCt6uFL.jpg",
-    "backdrop_path": "/gHLs7Fy3DzLmLsD4lmfqL55KGcl.jpg",
-    "vote_average": 8.084,
-    "vote_count": 40333,
+    "backdrop_path": "/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+    "vote_average": 8.087,
+    "vote_count": 40595,
     "release_date": "2012-04-25",
     "genres": [
       "SF",
@@ -1731,7 +1731,7 @@
     ],
     "trailer_key": "mck3JCl2uwQ",
     "homepage": "",
-    "cached_at": "2026-11-10T21:14:18.917745+00:00"
+    "cached_at": "2026-12-08T04:06:03.534973+00:00"
   },
   "tv:278113": {
     "id": 278113,
@@ -3827,9 +3827,9 @@
     "title": "비전퀘스트",
     "original_title": "VisionQuest",
     "poster_path": "/eVuezVy7d7h4OWJHbdEagWAHKQd.jpg",
-    "backdrop_path": "/31o1Ufd7bStD5dGEcpzapOjwaqx.jpg",
-    "vote_average": 8.4,
-    "vote_count": 444,
+    "backdrop_path": "/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+    "vote_average": 8.1,
+    "vote_count": 629,
     "release_date": "2026-10-13",
     "genres": [
       "Sci-Fi & Fantasy",
@@ -3852,7 +3852,7 @@
     ],
     "trailer_key": "_uC7fyA37Ts",
     "homepage": "https://www.disneyplus.com/browse/entity-8744ec55-8d14-4631-99b4-c889a2d6013f",
-    "cached_at": "2026-11-13T21:17:20.308031+00:00"
+    "cached_at": "2026-12-08T04:06:03.718946+00:00"
   },
   "movie:672": {
     "id": 672,
@@ -4584,7 +4584,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-06T22:17:26.804763+00:00"
+    "cached_at": "2026-12-08T04:06:03.134371+00:00"
   },
   "movie:49051": {
     "id": 49051,
@@ -5056,7 +5056,7 @@
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
     "vote_average": 7.477,
-    "vote_count": 13221,
+    "vote_count": 13235,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5081,7 +5081,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-06T22:17:27.382876+00:00"
+    "cached_at": "2026-12-08T04:06:03.602877+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5655,8 +5655,8 @@
     "original_title": "Guarding Stars",
     "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
     "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-    "vote_average": 6.67,
-    "vote_count": 229,
+    "vote_average": 6.692,
+    "vote_count": 242,
     "release_date": "2026-11-18",
     "genres": [
       "로맨스",
@@ -5681,7 +5681,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-06T22:17:26.977402+00:00"
+    "cached_at": "2026-12-08T04:06:03.210387+00:00"
   },
   "movie:458638": {
     "id": 458638,
@@ -5713,7 +5713,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-06T22:17:27.180299+00:00"
+    "cached_at": "2026-12-08T04:06:03.356270+00:00"
   },
   "movie:1595124": {
     "id": 1595124,
@@ -5873,7 +5873,7 @@
     "poster_path": "/2OFwsFhAobczgJWnVdwd9oZAF2N.jpg",
     "backdrop_path": "/8GlKBQJTFZp9mpLXJrmNCtdTyxx.jpg",
     "vote_average": 8.2,
-    "vote_count": 1440,
+    "vote_count": 1441,
     "release_date": "1992-10-31",
     "genres": [
       "Kids",
@@ -5897,7 +5897,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d",
-    "cached_at": "2026-12-05T22:13:04.857888+00:00"
+    "cached_at": "2026-12-08T04:06:03.801056+00:00"
   },
   "movie:986056": {
     "id": 986056,
@@ -6271,7 +6271,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-06T22:17:27.077238+00:00"
+    "cached_at": "2026-12-08T04:06:03.273187+00:00"
   },
   "movie:1498658": {
     "id": 1498658,
@@ -6300,7 +6300,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-06T22:17:27.286532+00:00"
+    "cached_at": "2026-12-08T04:06:03.426575+00:00"
   },
   "tv:344564": {
     "id": 344564,
