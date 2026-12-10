@@ -870,7 +870,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://program.tving.com/tvn/snl",
-    "cached_at": "2026-12-09T01:13:33.862168+00:00"
+    "cached_at": "2026-12-10T05:34:12.489078+00:00"
   },
   "movie:1658705": {
     "id": 1658705,
@@ -4584,7 +4584,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-09T01:13:33.036735+00:00"
+    "cached_at": "2026-12-10T05:34:11.175281+00:00"
   },
   "movie:49051": {
     "id": 49051,
@@ -5055,8 +5055,8 @@
     "original_title": "Home Alone",
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "vote_average": 7.478,
-    "vote_count": 13248,
+    "vote_average": 7.477,
+    "vote_count": 13260,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5081,7 +5081,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-09T01:13:33.549395+00:00"
+    "cached_at": "2026-12-10T05:34:12.179012+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5620,8 +5620,8 @@
     "original_title": "In the Grey",
     "poster_path": "/wilN2jrZqClKcgONqyXQUnB4btD.jpg",
     "backdrop_path": "/qcIKxhqGMIj8uujsSoSMZWr8QqU.jpg",
-    "vote_average": 7.5,
-    "vote_count": 1252,
+    "vote_average": 7.489,
+    "vote_count": 1279,
     "release_date": "2026-05-13",
     "genres": [
       "액션",
@@ -5646,7 +5646,7 @@
     ],
     "trailer_key": "Ss6f5k_egaA",
     "homepage": "",
-    "cached_at": "2026-12-02T12:59:10.818098+00:00"
+    "cached_at": "2026-12-10T05:34:11.374126+00:00"
   },
   "movie:1551025": {
     "id": 1551025,
@@ -5722,8 +5722,8 @@
     "original_title": "Steps",
     "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
     "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-    "vote_average": 7.199,
-    "vote_count": 163,
+    "vote_average": 7.356,
+    "vote_count": 222,
     "release_date": "2026-11-20",
     "genres": [
       "애니메이션",
@@ -5752,7 +5752,7 @@
     ],
     "trailer_key": "yW6_97U-tlI",
     "homepage": "https://www.netflix.com/kr/title/81212809",
-    "cached_at": "2026-12-02T12:59:11.100481+00:00"
+    "cached_at": "2026-12-10T05:34:11.479013+00:00"
   },
   "movie:1167307": {
     "id": 1167307,
@@ -5800,8 +5800,8 @@
     "original_title": "The Fantastic 4: First Steps",
     "poster_path": "/vXvcMeUL6dGr9iBhNOMG3SPRHGA.jpg",
     "backdrop_path": "/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-    "vote_average": 6.922,
-    "vote_count": 4236,
+    "vote_average": 6.921,
+    "vote_count": 4286,
     "release_date": "2025-07-23",
     "genres": [
       "SF",
@@ -5827,7 +5827,7 @@
     ],
     "trailer_key": "ZltyHct1UV4",
     "homepage": "",
-    "cached_at": "2026-12-02T12:59:11.724713+00:00"
+    "cached_at": "2026-12-10T05:34:11.952693+00:00"
   },
   "movie:566525": {
     "id": 566525,
@@ -5835,9 +5835,9 @@
     "title": "샹치와 텐 링즈의 전설",
     "original_title": "Shang-Chi and the Legend of the Ten Rings",
     "poster_path": "/14L4NGrqO4r7gJtVRiSRP5rNsL5.jpg",
-    "backdrop_path": "/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
-    "vote_average": 7.474,
-    "vote_count": 11032,
+    "backdrop_path": "/zxWAv1A34kdYslBi4ekMDtgIGUt.jpg",
+    "vote_average": 7.472,
+    "vote_count": 11081,
     "release_date": "2021-09-01",
     "genres": [
       "액션",
@@ -5863,7 +5863,7 @@
     ],
     "trailer_key": "Pj7CadRf82k",
     "homepage": "",
-    "cached_at": "2026-12-02T12:59:11.631067+00:00"
+    "cached_at": "2026-12-10T05:34:12.063497+00:00"
   },
   "tv:4574": {
     "id": 4574,
@@ -5897,7 +5897,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d",
-    "cached_at": "2026-12-09T01:13:33.784770+00:00"
+    "cached_at": "2026-12-10T05:34:12.391427+00:00"
   },
   "movie:986056": {
     "id": 986056,
@@ -6172,8 +6172,8 @@
     "original_title": "Spider-Man: Brand New Day",
     "poster_path": "/mt6uZzy7DAsncHlGGzMsyNgLR6v.jpg",
     "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-    "vote_average": 8.447,
-    "vote_count": 7266,
+    "vote_average": 8.432,
+    "vote_count": 7483,
     "release_date": "2026-07-29",
     "genres": [
       "SF",
@@ -6199,24 +6199,24 @@
     ],
     "trailer_key": "KRarob7gwC4",
     "homepage": "",
-    "cached_at": "2026-12-02T12:59:10.746665+00:00"
+    "cached_at": "2026-12-10T05:34:11.059964+00:00"
   },
   "movie:1458300": {
     "id": 1458300,
     "media_type": "movie",
     "title": "모스키토 볼: 전장의 마지막 터치다운",
     "original_title": "The Mosquito Bowl",
-    "poster_path": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+    "poster_path": "/iJHGCMvzJkuH305Mri79n6bxsxM.jpg",
     "backdrop_path": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-    "vote_average": 7.48,
-    "vote_count": 147,
+    "vote_average": 7.404,
+    "vote_count": 209,
     "release_date": "2026-10-29",
     "genres": [
       "전쟁",
       "드라마"
     ],
     "runtime": 129,
-    "overview": "진주만 공습 이후 미국 해병대에 자원입대한 대학 미식축구 스타 네 명. 전쟁을 겪으며 전우애의 힘과 전쟁의 대가를 깨닫는다.",
+    "overview": "진주만 공습 이후 미국 해병대에 자원입대한 대학 미식축구 스타 네 명. 전쟁을 겪으며 전우애의 힘과 전쟁의 대가를 깨닫는다. 진주만 공격 이후, 미국 최고의 대학 미식축구 스타 네 명이 명성을 내려놓고 해병대에 자원입대한다. 잔혹한 오키나와 침공을 준비하는 동안, 역사상 위대한 선수들이 참여하는 전설적인 경기에 출전하는 네 사람. 해당 경기는 많은 이에게 인생 최후의 시합으로 남게 된다.",
     "director": [
       "피터 버그"
     ],
@@ -6234,7 +6234,7 @@
     ],
     "trailer_key": "5PXjdr_Aeyw",
     "homepage": "https://www.netflix.com/kr/title/81661161",
-    "cached_at": "2026-12-02T12:59:10.902500+00:00"
+    "cached_at": "2026-12-10T05:34:11.275528+00:00"
   },
   "movie:44037": {
     "id": 44037,
@@ -6300,7 +6300,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-09T01:13:33.207838+00:00"
+    "cached_at": "2026-12-10T05:34:11.576293+00:00"
   },
   "tv:344564": {
     "id": 344564,
@@ -6569,7 +6569,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-09T01:13:33.303524+00:00"
+    "cached_at": "2026-12-10T05:34:11.681842+00:00"
   },
   "tv:314647": {
     "id": 314647,
@@ -6601,7 +6601,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tbs.co.jp/GIFT_tbs/",
-    "cached_at": "2026-12-09T01:13:33.376691+00:00"
+    "cached_at": "2026-12-10T05:34:11.777492+00:00"
   },
   "tv:239005": {
     "id": 239005,
@@ -6639,5 +6639,38 @@
     "trailer_key": "PUsjV8wtE5w",
     "homepage": "https://www.disneyplus.com/series/seoul-busters/60AmndJ16vug",
     "cached_at": "2026-12-09T01:13:33.714211+00:00"
+  },
+  "tv:73554": {
+    "id": 73554,
+    "media_type": "tv",
+    "title": "라이어",
+    "original_title": "Liar",
+    "poster_path": "/hQFQok8j8vErenASWIUtBEsbTVY.jpg",
+    "backdrop_path": "/oxFrNX7ylANnN5wLRT3abtxNJjv.jpg",
+    "vote_average": 6.621,
+    "vote_count": 124,
+    "release_date": "2017-09-11",
+    "genres": [
+      "드라마",
+      "범죄",
+      "미스터리"
+    ],
+    "runtime": 46,
+    "overview": "하룻밤에 일어난 하나의 사건, 이를 둘러싼 양측의 서로 다른 진실로 인해 큰 혼란에 빠지게 된다는 내용의 스릴러물",
+    "director": [],
+    "cast": [
+      "조앤 프로갯",
+      "요안 그리피드",
+      "Zoë Tapper",
+      "셸리 콘",
+      "대니 웹",
+      "리치 캠벨",
+      "Katherine Kelly",
+      "Amy Nuttall",
+      "샘 스프루엘"
+    ],
+    "trailer_key": "",
+    "homepage": "https://www.itv.com/hub/liar/2a4547",
+    "cached_at": "2026-12-10T05:34:12.289862+00:00"
   }
 }
