@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
     {
       "rank": 1,
@@ -343,6 +343,21 @@
     },
     {
       "rank": 5,
+      "title": "어벤져스: 인피니티 워",
+      "original_title": "어벤져스: 인피니티 워",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 299536,
+      "tmdb_title": "어벤져스: 인피니티 워",
+      "tmdb_original_title": "Avengers: Infinity War",
+      "source": "top10",
+      "previous_rank": 6,
+      "change": 1
+    },
+    {
+      "rank": 6,
       "title": "스파이더맨: 노 웨이 홈",
       "original_title": "스파이더맨: 노 웨이 홈",
       "season_title": "",
@@ -354,22 +369,7 @@
       "tmdb_original_title": "Spider-Man: No Way Home",
       "source": "top10",
       "previous_rank": 5,
-      "change": 0
-    },
-    {
-      "rank": 6,
-      "title": "어벤져스: 인피니티 워",
-      "original_title": "어벤져스: 인피니티 워",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 299536,
-      "tmdb_title": "어벤져스: 인피니티 워",
-      "tmdb_original_title": "Avengers: Infinity War",
-      "source": "top10",
-      "previous_rank": 8,
-      "change": 2
+      "change": -1
     },
     {
       "rank": 7,
@@ -383,23 +383,23 @@
       "tmdb_title": "닥터 스트레인지: 대혼돈의 멀티버스",
       "tmdb_original_title": "Doctor Strange in the Multiverse of Madness",
       "source": "top10",
-      "previous_rank": 6,
-      "change": -1
+      "previous_rank": 7,
+      "change": 0
     },
     {
       "rank": 8,
-      "title": "데드풀과 울버린",
-      "original_title": "데드풀과 울버린",
+      "title": "어벤져스",
+      "original_title": "어벤져스",
       "season_title": "",
       "platform": "Disney+",
       "category": "movie",
       "media_type": "movie",
-      "tmdb_id": 533535,
-      "tmdb_title": "데드풀과 울버린",
-      "tmdb_original_title": "Deadpool & Wolverine",
+      "tmdb_id": 24428,
+      "tmdb_title": "어벤져스",
+      "tmdb_original_title": "The Avengers",
       "source": "top10",
-      "previous_rank": 7,
-      "change": -1
+      "previous_rank": 10,
+      "change": 2
     },
     {
       "rank": 9,
@@ -418,15 +418,15 @@
     },
     {
       "rank": 10,
-      "title": "어벤져스",
-      "original_title": "어벤져스",
+      "title": "어벤져스: 엔드게임",
+      "original_title": "어벤져스: 엔드게임",
       "season_title": "",
       "platform": "Disney+",
       "category": "movie",
       "media_type": "movie",
-      "tmdb_id": 24428,
-      "tmdb_title": "어벤져스",
-      "tmdb_original_title": "The Avengers",
+      "tmdb_id": 299534,
+      "tmdb_title": "어벤져스: 엔드게임",
+      "tmdb_original_title": "Avengers: Endgame",
       "source": "tmdb_popular",
       "previous_rank": null,
       "change": "NEW"
@@ -454,45 +454,15 @@
       "platform": "Disney+",
       "category": "tv",
       "media_type": "tv",
-      "tmdb_id": 73554,
+      "tmdb_id": 307478,
       "tmdb_title": "라이어",
-      "tmdb_original_title": "Liar",
+      "tmdb_original_title": "라이어",
       "source": "top10",
       "previous_rank": 2,
       "change": 0
     },
     {
       "rank": 3,
-      "title": "스타일 워즈",
-      "original_title": "스타일 워즈",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "tv",
-      "media_type": "tv",
-      "tmdb_id": 340321,
-      "tmdb_title": "스타일 워즈",
-      "tmdb_original_title": "스타일 워즈",
-      "source": "top10",
-      "previous_rank": null,
-      "change": "NEW"
-    },
-    {
-      "rank": 4,
-      "title": "강매강",
-      "original_title": "강매강",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "tv",
-      "media_type": "tv",
-      "tmdb_id": 239005,
-      "tmdb_title": "강매강",
-      "tmdb_original_title": "강매강",
-      "source": "top10",
-      "previous_rank": 3,
-      "change": -1
-    },
-    {
-      "rank": 5,
       "title": "메리 베리 러브",
       "original_title": "메리 베리 러브",
       "season_title": "",
@@ -504,7 +474,37 @@
       "tmdb_original_title": "メリーベリーラブ",
       "source": "top10",
       "previous_rank": 5,
-      "change": 0
+      "change": 2
+    },
+    {
+      "rank": 4,
+      "title": "스타일 워즈",
+      "original_title": "스타일 워즈",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "tv",
+      "media_type": "tv",
+      "tmdb_id": 340321,
+      "tmdb_title": "스타일 워즈",
+      "tmdb_original_title": "스타일 워즈",
+      "source": "top10",
+      "previous_rank": 3,
+      "change": -1
+    },
+    {
+      "rank": 5,
+      "title": "강매강",
+      "original_title": "강매강",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "tv",
+      "media_type": "tv",
+      "tmdb_id": 239005,
+      "tmdb_title": "강매강",
+      "tmdb_original_title": "강매강",
+      "source": "top10",
+      "previous_rank": 4,
+      "change": -1
     },
     {
       "rank": 6,
@@ -518,20 +518,20 @@
       "tmdb_title": "로키",
       "tmdb_original_title": "Loki",
       "source": "top10",
-      "previous_rank": 4,
-      "change": -2
+      "previous_rank": 6,
+      "change": 0
     },
     {
       "rank": 7,
-      "title": "키드냅 게임",
-      "original_title": "키드냅 게임",
+      "title": "메이드 인 코리아",
+      "original_title": "메이드 인 코리아",
       "season_title": "",
       "platform": "Disney+",
       "category": "tv",
       "media_type": "tv",
-      "tmdb_id": 320513,
-      "tmdb_title": "키드냅 게임",
-      "tmdb_original_title": "kiDnap GAME",
+      "tmdb_id": 246473,
+      "tmdb_title": "메이드 인 코리아",
+      "tmdb_original_title": "메이드 인 코리아",
       "source": "top10",
       "previous_rank": null,
       "change": "NEW"
@@ -634,8 +634,8 @@
       "tmdb_id": 671,
       "tmdb_title": "해리 포터와 마법사의 돌",
       "tmdb_original_title": "Harry Potter and the Philosopher's Stone",
-      "previous_rank": 5,
-      "change": 1
+      "previous_rank": 4,
+      "change": 0
     },
     {
       "rank": 5,
@@ -648,8 +648,8 @@
       "tmdb_id": 936075,
       "tmdb_title": "마이클",
       "tmdb_original_title": "Michael",
-      "previous_rank": 4,
-      "change": -1
+      "previous_rank": 5,
+      "change": 0
     },
     {
       "rank": 6,
@@ -676,25 +676,11 @@
       "tmdb_id": 672,
       "tmdb_title": "해리 포터와 비밀의 방",
       "tmdb_original_title": "Harry Potter and the Chamber of Secrets",
-      "previous_rank": 8,
-      "change": 1
+      "previous_rank": 7,
+      "change": 0
     },
     {
       "rank": 8,
-      "title": "“폭풍의 언덕”",
-      "original_title": "폭풍의 언덕",
-      "season_title": "",
-      "platform": "Coupang Play",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 1316092,
-      "tmdb_title": "“폭풍의 언덕”",
-      "tmdb_original_title": "“Wuthering Heights”",
-      "previous_rank": 7,
-      "change": -1
-    },
-    {
-      "rank": 9,
       "title": "왕과 사는 남자",
       "original_title": "왕과 사는 남자",
       "season_title": "",
@@ -705,7 +691,21 @@
       "tmdb_title": "왕과 사는 남자",
       "tmdb_original_title": "왕과 사는 남자",
       "previous_rank": 9,
-      "change": 0
+      "change": 1
+    },
+    {
+      "rank": 9,
+      "title": "“폭풍의 언덕”",
+      "original_title": "폭풍의 언덕",
+      "season_title": "",
+      "platform": "Coupang Play",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 1316092,
+      "tmdb_title": "“폭풍의 언덕”",
+      "tmdb_original_title": "“Wuthering Heights”",
+      "previous_rank": 8,
+      "change": -1
     },
     {
       "rank": 10,

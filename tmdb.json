@@ -381,7 +381,7 @@
     "original_title": "메이드 인 코리아",
     "poster_path": "/lhZCpYVMKZanGTMabOYHTZLD1WY.jpg",
     "backdrop_path": "/fRR6jHutlHuYxMeZp4cZfjgafzd.jpg",
-    "vote_average": 8.098,
+    "vote_average": 8.1,
     "vote_count": 41,
     "release_date": "2025-12-24",
     "genres": [
@@ -400,7 +400,7 @@
     ],
     "trailer_key": "RgbDMRpTHxk",
     "homepage": "https://www.disneyplus.com/browse/entity-5acf7909-5d2f-494e-91a9-2fe0555c220f",
-    "cached_at": "2026-12-02T12:59:12.029901+00:00"
+    "cached_at": "2026-12-11T07:30:38.524851+00:00"
   },
   "tv:220074": {
     "id": 220074,
@@ -680,7 +680,7 @@
     "poster_path": "/z7ilT5rNN9kDo8JZmgyhM6ej2xv.jpg",
     "backdrop_path": "/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
     "vote_average": 8.2,
-    "vote_count": 29591,
+    "vote_count": 29667,
     "release_date": "2019-04-24",
     "genres": [
       "모험",
@@ -690,8 +690,8 @@
     "runtime": 181,
     "overview": "어벤져스의 패배 이후 지구는 초토화됐고 남은 절반의 사람들은 정신적 고통을 호소하며 하루하루를 근근이 버텨나간다. 와칸다에서 싸우다 생존한 히어로들과 우주의 타이탄 행성에서 싸우다 생존한 히어로들이 뿔뿔이 흩어졌는데, 아이언맨과 네뷸라는 우주를 떠돌고 있고 지구에 남아 있는 어벤져스 멤버들은 닉 퓨리가 마지막에 신호를 보내다 만 송신기만 들여다보며 혹시 모를 우주의 응답을 기다리는 중이다. 애초 히어로의 삶을 잠시 내려놓고 가족과 시간을 보내던 호크아이 역시 헤아릴 수 없는 마음의 상처를 입은 채 사라지고 마는데...",
     "director": [
-      "안소니 루소",
-      "조 루소"
+      "조 루소",
+      "안소니 루소"
     ],
     "cast": [
       "로버트 다우니 주니어",
@@ -707,7 +707,7 @@
     ],
     "trailer_key": "nsSUJOaSEMo",
     "homepage": "",
-    "cached_at": "2026-12-03T17:05:53.688787+00:00"
+    "cached_at": "2026-12-11T07:30:38.418949+00:00"
   },
   "tv:284884": {
     "id": 284884,
@@ -870,7 +870,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://program.tving.com/tvn/snl",
-    "cached_at": "2026-12-10T05:34:12.489078+00:00"
+    "cached_at": "2026-12-11T07:30:38.612855+00:00"
   },
   "movie:1658705": {
     "id": 1658705,
@@ -4584,7 +4584,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-10T05:34:11.175281+00:00"
+    "cached_at": "2026-12-11T07:30:38.141045+00:00"
   },
   "movie:49051": {
     "id": 49051,
@@ -4827,7 +4827,7 @@
     ],
     "trailer_key": "PvSU3omH_vo",
     "homepage": "https://www.disneyplus.com/browse/entity-48718a21-c9c9-487a-a655-d81a9f44c7de",
-    "cached_at": "2026-12-03T17:05:53.795694+00:00"
+    "cached_at": "2026-12-11T07:30:38.482821+00:00"
   },
   "movie:674": {
     "id": 674,
@@ -5056,7 +5056,7 @@
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
     "vote_average": 7.477,
-    "vote_count": 13260,
+    "vote_count": 13272,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5081,7 +5081,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-10T05:34:12.179012+00:00"
+    "cached_at": "2026-12-11T07:30:38.370726+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5872,8 +5872,8 @@
     "original_title": "X-Men",
     "poster_path": "/2OFwsFhAobczgJWnVdwd9oZAF2N.jpg",
     "backdrop_path": "/8GlKBQJTFZp9mpLXJrmNCtdTyxx.jpg",
-    "vote_average": 8.199,
-    "vote_count": 1440,
+    "vote_average": 8.2,
+    "vote_count": 1441,
     "release_date": "1992-10-31",
     "genres": [
       "Kids",
@@ -5897,7 +5897,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d",
-    "cached_at": "2026-12-10T05:34:12.391427+00:00"
+    "cached_at": "2026-12-11T07:30:38.577966+00:00"
   },
   "movie:986056": {
     "id": 986056,
@@ -6300,7 +6300,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-10T05:34:11.576293+00:00"
+    "cached_at": "2026-12-11T07:30:38.234661+00:00"
   },
   "tv:344564": {
     "id": 344564,
@@ -6569,7 +6569,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-10T05:34:11.681842+00:00"
+    "cached_at": "2026-12-11T07:30:38.274607+00:00"
   },
   "tv:314647": {
     "id": 314647,
@@ -6601,7 +6601,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tbs.co.jp/GIFT_tbs/",
-    "cached_at": "2026-12-10T05:34:11.777492+00:00"
+    "cached_at": "2026-12-11T07:30:38.321909+00:00"
   },
   "tv:239005": {
     "id": 239005,
