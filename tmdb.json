@@ -870,7 +870,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://program.tving.com/tvn/snl",
-    "cached_at": "2026-12-11T07:30:38.612855+00:00"
+    "cached_at": "2026-12-12T07:29:01.226053+00:00"
   },
   "movie:1658705": {
     "id": 1658705,
@@ -1409,8 +1409,8 @@
     "original_title": "Avengers: Infinity War",
     "poster_path": "/kmP6viwzcEkZeoi1LaVcQemcvZh.jpg",
     "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
-    "vote_average": 8.246,
-    "vote_count": 33551,
+    "vote_average": 8.245,
+    "vote_count": 33620,
     "release_date": "2018-04-25",
     "genres": [
       "모험",
@@ -1420,8 +1420,8 @@
     "runtime": 149,
     "overview": "타노스는 6개의 인피니티 스톤을 획득해 신으로 군림하려 한다. 그것은 곧 인류의 절반을 학살해 우주의 균형을 맞추겠다는 뜻. 타노스는 닥터 스트레인지가 소유한 타임 스톤, 비전의 이마에 박혀 있는 마인드 스톤을 차지하기 위해 지구를 침략한다. 아이언맨과 스파이더맨은 가디언즈 오브 갤럭시의 멤버들과 타노스를 상대한다. 지구에선 캡틴 아메리카, 완다, 블랙 위도우, 블랙 팬서 등이 비전을 지키기 위해 뭉친다.",
     "director": [
-      "조 루소",
-      "안소니 루소"
+      "안소니 루소",
+      "조 루소"
     ],
     "cast": [
       "로버트 다우니 주니어",
@@ -1437,7 +1437,7 @@
     ],
     "trailer_key": "F0kvfk1ghjA",
     "homepage": "",
-    "cached_at": "2026-12-04T22:23:51.110290+00:00"
+    "cached_at": "2026-12-12T07:29:00.502509+00:00"
   },
   "movie:1084242": {
     "id": 1084242,
@@ -3075,8 +3075,8 @@
     "original_title": "メリーベリーラブ",
     "poster_path": "/vMCPcrzBeU603KUZDM374Boprh6.jpg",
     "backdrop_path": "/vPDVee1j6w0hJ2xMJ2bU5HVBA0Z.jpg",
-    "vote_average": 7.2,
-    "vote_count": 12,
+    "vote_average": 7.1,
+    "vote_count": 17,
     "release_date": "2026-10-07",
     "genres": [
       "코미디",
@@ -3102,7 +3102,7 @@
     ],
     "trailer_key": "AS6eCeBIzAQ",
     "homepage": "https://www.ntv.co.jp/merryberrylove",
-    "cached_at": "2026-12-04T22:23:51.222666+00:00"
+    "cached_at": "2026-12-12T07:29:00.750419+00:00"
   },
   "tv:320513": {
     "id": 320513,
@@ -4584,7 +4584,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-11T07:30:38.141045+00:00"
+    "cached_at": "2026-12-12T07:28:59.918105+00:00"
   },
   "movie:49051": {
     "id": 49051,
@@ -5055,8 +5055,8 @@
     "original_title": "Home Alone",
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "vote_average": 7.477,
-    "vote_count": 13272,
+    "vote_average": 7.478,
+    "vote_count": 13280,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5081,7 +5081,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-11T07:30:38.370726+00:00"
+    "cached_at": "2026-12-12T07:29:00.684370+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5897,7 +5897,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d",
-    "cached_at": "2026-12-11T07:30:38.577966+00:00"
+    "cached_at": "2026-12-12T07:29:00.915622+00:00"
   },
   "movie:986056": {
     "id": 986056,
@@ -5906,8 +5906,8 @@
     "original_title": "Thunderbolts*",
     "poster_path": "/iTX4O9gb8Jn0F5N5WgYnbIopdnP.jpg",
     "backdrop_path": "/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
-    "vote_average": 7.291,
-    "vote_count": 4393,
+    "vote_average": 7.284,
+    "vote_count": 4457,
     "release_date": "2025-04-30",
     "genres": [
       "액션",
@@ -5933,7 +5933,7 @@
     ],
     "trailer_key": "4txrPwjxSRI",
     "homepage": "",
-    "cached_at": "2026-12-04T22:23:50.454622+00:00"
+    "cached_at": "2026-12-12T07:29:00.304442+00:00"
   },
   "tv:278573": {
     "id": 278573,
@@ -6300,7 +6300,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-11T07:30:38.234661+00:00"
+    "cached_at": "2026-12-12T07:29:00.024769+00:00"
   },
   "tv:344564": {
     "id": 344564,
@@ -6313,11 +6313,14 @@
     "vote_count": 0,
     "release_date": "2026-12-03",
     "genres": [
-      "드라마"
+      "드라마",
+      "코미디"
     ],
     "runtime": null,
     "overview": "K-뷰티 열풍으로 새 단장한 피부과에서 레드오션 속 생존을 위한 치열한 경쟁과 여우 같은 직원들의 아찔한 기싸움을 그린 메디컬 시트콤.",
-    "director": [],
+    "director": [
+      "안혜진"
+    ],
     "cast": [
       "이수지",
       "김원훈",
@@ -6325,12 +6328,13 @@
       "지예은",
       "안주미",
       "공민정",
+      "김강재",
       "정창환",
       "이아라"
     ],
     "trailer_key": "sDM3EBrcCYQ",
-    "homepage": "",
-    "cached_at": "2026-12-04T22:23:51.840462+00:00"
+    "homepage": "https://www.coupangplay.com/content/924af1e5-ca77-418a-afa2-f84ec7c45b1e",
+    "cached_at": "2026-12-12T07:29:01.157567+00:00"
   },
   "movie:1384216": {
     "id": 1384216,
@@ -6339,8 +6343,8 @@
     "original_title": "The Dog Stars",
     "poster_path": "/cttXvh438Mqp55loQMDofsd4yiC.jpg",
     "backdrop_path": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
-    "vote_average": 7.165,
-    "vote_count": 1136,
+    "vote_average": 7.145,
+    "vote_count": 1240,
     "release_date": "2026-08-26",
     "genres": [
       "액션",
@@ -6366,7 +6370,7 @@
     ],
     "trailer_key": "Qx-j5MM_JdE",
     "homepage": "",
-    "cached_at": "2026-12-04T22:23:50.658635+00:00"
+    "cached_at": "2026-12-12T07:29:00.388019+00:00"
   },
   "movie:453395": {
     "id": 453395,
@@ -6375,8 +6379,8 @@
     "original_title": "Doctor Strange in the Multiverse of Madness",
     "poster_path": "/vL5ktZauR0fZMDOHKjakb1idhuU.jpg",
     "backdrop_path": "/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
-    "vote_average": 7.213,
-    "vote_count": 11236,
+    "vote_average": 7.2,
+    "vote_count": 11289,
     "release_date": "2022-05-04",
     "genres": [
       "판타지",
@@ -6402,7 +6406,7 @@
     ],
     "trailer_key": "mI9oyFMUlfg",
     "homepage": "",
-    "cached_at": "2026-12-04T22:23:50.823655+00:00"
+    "cached_at": "2026-12-12T07:29:00.604037+00:00"
   },
   "tv:103540": {
     "id": 103540,
@@ -6411,8 +6415,8 @@
     "original_title": "Percy Jackson and the Olympians",
     "poster_path": "/3lCExsvn5CKzfRXFUIp7LIoUgfd.jpg",
     "backdrop_path": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-    "vote_average": 7.274,
-    "vote_count": 895,
+    "vote_average": 7.273,
+    "vote_count": 904,
     "release_date": "2023-12-19",
     "genres": [
       "Action & Adventure",
@@ -6433,7 +6437,7 @@
     ],
     "trailer_key": "zoxFqR67yBU",
     "homepage": "https://www.disneyplus.com/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4",
-    "cached_at": "2026-12-04T22:23:51.317986+00:00"
+    "cached_at": "2026-12-12T07:29:00.825438+00:00"
   },
   "movie:1316092": {
     "id": 1316092,
@@ -6442,8 +6446,8 @@
     "original_title": "“Wuthering Heights”",
     "poster_path": "/oDXVQRHTomnm9N569Pu2d38IubP.jpg",
     "backdrop_path": "/2KArIXEUQbLuCYPnvPfQAZqnHpg.jpg",
-    "vote_average": 6.62,
-    "vote_count": 1473,
+    "vote_average": 6.606,
+    "vote_count": 1487,
     "release_date": "2026-02-11",
     "genres": [
       "로맨스",
@@ -6468,7 +6472,7 @@
     ],
     "trailer_key": "ThdtxCIdCsY",
     "homepage": "",
-    "cached_at": "2026-12-04T22:23:51.726891+00:00"
+    "cached_at": "2026-12-12T07:29:01.076288+00:00"
   },
   "tv:258862": {
     "id": 258862,
@@ -6569,7 +6573,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-11T07:30:38.274607+00:00"
+    "cached_at": "2026-12-12T07:29:00.098092+00:00"
   },
   "tv:314647": {
     "id": 314647,
@@ -6601,7 +6605,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tbs.co.jp/GIFT_tbs/",
-    "cached_at": "2026-12-11T07:30:38.321909+00:00"
+    "cached_at": "2026-12-12T07:29:00.221425+00:00"
   },
   "tv:239005": {
     "id": 239005,
@@ -6672,5 +6676,39 @@
     "trailer_key": "",
     "homepage": "https://www.itv.com/hub/liar/2a4547",
     "cached_at": "2026-12-10T05:34:12.289862+00:00"
+  },
+  "tv:1402": {
+    "id": 1402,
+    "media_type": "tv",
+    "title": "워킹 데드",
+    "original_title": "The Walking Dead",
+    "poster_path": "/nXzLSn04H4QyapOSwH76R3UE7Iw.jpg",
+    "backdrop_path": "/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
+    "vote_average": 8.076,
+    "vote_count": 18453,
+    "release_date": "2010-10-31",
+    "genres": [
+      "Action & Adventure",
+      "드라마",
+      "Sci-Fi & Fantasy"
+    ],
+    "runtime": null,
+    "overview": "2010년 10월 AMC에서 방영을 시작한 좀비 아포칼립스물. 조지아 주의 보안관 릭은 범인 검거 중에 총상을 입고 혼수상태에 빠진다. 어느 날 혼수 상태에서 깨어난 릭은 폐허가 되어 버린 세상이 좀비들로 뒤덮여 있는 것을 발견한다. 쇠약해진 몸으로 병원을 빠져나온 릭은 워커라고 불리는 좀비들을 피해 생존자를 찾아다니고, 마을의 생존자 모건 부자의 도움을 받아 건강을 회복한 후 아내 로리와 아들 칼을 찾으러 애틀랜타로 떠나지만, 릭을 반긴 것은 셀 수 없이 많은 워커 무리들. 간신히 전차 내부로 피신한 릭을 백화점에 숨어있던 생존자 일행이 도와서 겨우 전차에서 빠져나오는데...",
+    "director": [],
+    "cast": [
+      "로렌 코핸",
+      "노먼 리더스",
+      "제프리 딘 모건",
+      "멜리사 맥브라이드",
+      "크리스티안 세라토스",
+      "Seth Gilliam",
+      "로스 마퀀드",
+      "Josh McDermitt",
+      "Khary Payton",
+      "Cooper Andrews"
+    ],
+    "trailer_key": "",
+    "homepage": "http://www.amc.com/shows/the-walking-dead--1002293",
+    "cached_at": "2026-12-12T07:29:00.989053+00:00"
   }
 }
