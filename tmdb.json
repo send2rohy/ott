@@ -842,7 +842,7 @@
     "media_type": "tv",
     "title": "SNL 코리아",
     "original_title": "SNL 코리아",
-    "poster_path": "/1feD9WnGOU19juCw79fACNmG7n4.jpg",
+    "poster_path": "/vFCM35OaVZEx5oYHaIP5AgXmcsg.jpg",
     "backdrop_path": "/6IRDbHm8eKNLDfPyAVyEzhLZgCn.jpg",
     "vote_average": 8.2,
     "vote_count": 5,
@@ -870,7 +870,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://program.tving.com/tvn/snl",
-    "cached_at": "2026-12-13T05:52:03.356195+00:00"
+    "cached_at": "2026-12-14T05:30:01.019604+00:00"
   },
   "movie:1658705": {
     "id": 1658705,
@@ -1556,9 +1556,9 @@
     "title": "심슨 가족",
     "original_title": "The Simpsons",
     "poster_path": "/7HKQieF8YqXgTwBVjWFGWaEKNS7.jpg",
-    "backdrop_path": "/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
-    "vote_average": 8.03,
-    "vote_count": 11227,
+    "backdrop_path": "/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
+    "vote_average": 8.031,
+    "vote_count": 11247,
     "release_date": "1989-12-17",
     "genres": [
       "애니메이션",
@@ -1577,7 +1577,7 @@
     ],
     "trailer_key": "IEkFk2k0b08",
     "homepage": "https://www.fox.com/detail/series/SER000852IRHK/the-simpsons",
-    "cached_at": "2026-12-06T22:17:27.787993+00:00"
+    "cached_at": "2026-12-14T05:30:00.417392+00:00"
   },
   "tv:1434": {
     "id": 1434,
@@ -1586,8 +1586,8 @@
     "original_title": "Family Guy",
     "poster_path": "/1pbtcqNDKeWErfsDQo82pTPXQjT.jpg",
     "backdrop_path": "/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
-    "vote_average": 7.419,
-    "vote_count": 5229,
+    "vote_average": 7.418,
+    "vote_count": 5263,
     "release_date": "1999-01-31",
     "genres": [
       "애니메이션",
@@ -1606,7 +1606,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.fox.com/detail/series/SER000854XOPZ/family-guy",
-    "cached_at": "2026-11-24T02:03:30.145398+00:00"
+    "cached_at": "2026-12-14T05:30:00.609163+00:00"
   },
   "tv:1433": {
     "id": 1433,
@@ -4584,7 +4584,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-13T05:52:01.921485+00:00"
+    "cached_at": "2026-12-14T05:29:59.616950+00:00"
   },
   "movie:49051": {
     "id": 49051,
@@ -4871,8 +4871,8 @@
     "original_title": "Michael",
     "poster_path": "/piMZqtd0gGS7OgkhDwiQ7vVViBQ.jpg",
     "backdrop_path": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
-    "vote_average": 8.55,
-    "vote_count": 4851,
+    "vote_average": 8.533,
+    "vote_count": 4896,
     "release_date": "2026-04-22",
     "genres": [
       "음악",
@@ -4897,7 +4897,7 @@
     ],
     "trailer_key": "D5Wbzgi6Ivs",
     "homepage": "",
-    "cached_at": "2026-12-06T22:17:28.049712+00:00"
+    "cached_at": "2026-12-14T05:30:00.923679+00:00"
   },
   "movie:619803": {
     "id": 619803,
@@ -5055,8 +5055,8 @@
     "original_title": "Home Alone",
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "vote_average": 7.479,
-    "vote_count": 13296,
+    "vote_average": 7.48,
+    "vote_count": 13311,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5081,7 +5081,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-13T05:52:02.444193+00:00"
+    "cached_at": "2026-12-14T05:30:00.034987+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -6029,7 +6029,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://tokyo-revengers-anime.com/",
-    "cached_at": "2026-12-13T05:52:02.543723+00:00"
+    "cached_at": "2026-12-14T05:30:00.242396+00:00"
   },
   "movie:1159559": {
     "id": 1159559,
@@ -6074,8 +6074,8 @@
     "original_title": "Loki",
     "poster_path": "/eSdTAyGeqZsQHezhdsCildVzrdK.jpg",
     "backdrop_path": "/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
-    "vote_average": 8.182,
-    "vote_count": 12970,
+    "vote_average": 8.184,
+    "vote_count": 12998,
     "release_date": "2021-06-09",
     "genres": [
       "드라마",
@@ -6094,7 +6094,7 @@
     ],
     "trailer_key": "sRtVv44V4vI",
     "homepage": "https://www.disneyplus.com/series/wp/6pARMvILBGzF",
-    "cached_at": "2026-12-06T22:17:27.690508+00:00"
+    "cached_at": "2026-12-14T05:30:00.142269+00:00"
   },
   "movie:693134": {
     "id": 693134,
@@ -6102,9 +6102,9 @@
     "title": "듄: 파트 2",
     "original_title": "Dune: Part Two",
     "poster_path": "/8AsDR2o5AC3V8Jmj6JH6cpta7dz.jpg",
-    "backdrop_path": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
-    "vote_average": 8.145,
-    "vote_count": 9158,
+    "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+    "vote_average": 8.1,
+    "vote_count": 9247,
     "release_date": "2024-02-27",
     "genres": [
       "SF",
@@ -6129,7 +6129,7 @@
     ],
     "trailer_key": "4JElrZ1WB40",
     "homepage": "",
-    "cached_at": "2026-12-06T22:17:28.161017+00:00"
+    "cached_at": "2026-12-14T05:30:00.817333+00:00"
   },
   "movie:36658": {
     "id": 36658,
@@ -6302,7 +6302,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-13T05:52:02.286486+00:00"
+    "cached_at": "2026-12-14T05:29:59.718852+00:00"
   },
   "tv:344564": {
     "id": 344564,
@@ -6575,7 +6575,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-13T05:52:02.328985+00:00"
+    "cached_at": "2026-12-14T05:29:59.831670+00:00"
   },
   "tv:314647": {
     "id": 314647,
@@ -6607,7 +6607,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tbs.co.jp/GIFT_tbs/",
-    "cached_at": "2026-12-13T05:52:02.364362+00:00"
+    "cached_at": "2026-12-14T05:29:59.933005+00:00"
   },
   "tv:239005": {
     "id": 239005,
@@ -6686,8 +6686,8 @@
     "original_title": "The Walking Dead",
     "poster_path": "/nXzLSn04H4QyapOSwH76R3UE7Iw.jpg",
     "backdrop_path": "/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
-    "vote_average": 8.1,
-    "vote_count": 18454,
+    "vote_average": 8.076,
+    "vote_count": 18456,
     "release_date": "2010-10-31",
     "genres": [
       "Action & Adventure",
@@ -6711,7 +6711,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://www.amc.com/shows/the-walking-dead--1002293",
-    "cached_at": "2026-12-13T05:52:02.664518+00:00"
+    "cached_at": "2026-12-14T05:30:00.512108+00:00"
   },
   "movie:1275779": {
     "id": 1275779,

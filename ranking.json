@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "items": [
     {
       "rank": 1,
@@ -293,8 +293,8 @@
       "tmdb_title": "판타스틱 4: 새로운 출발",
       "tmdb_original_title": "The Fantastic 4: First Steps",
       "source": "top10",
-      "previous_rank": 3,
-      "change": 2
+      "previous_rank": 1,
+      "change": 0
     },
     {
       "rank": 2,
@@ -308,8 +308,8 @@
       "tmdb_title": "썬더볼츠*",
       "tmdb_original_title": "Thunderbolts*",
       "source": "top10",
-      "previous_rank": 1,
-      "change": -1
+      "previous_rank": 2,
+      "change": 0
     },
     {
       "rank": 3,
@@ -323,26 +323,11 @@
       "tmdb_title": "샹치와 텐 링즈의 전설",
       "tmdb_original_title": "Shang-Chi and the Legend of the Ten Rings",
       "source": "top10",
-      "previous_rank": 4,
-      "change": 1
+      "previous_rank": 3,
+      "change": 0
     },
     {
       "rank": 4,
-      "title": "도그 스타: 마지막 희망",
-      "original_title": "도그 스타: 마지막 희망",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 1384216,
-      "tmdb_title": "도그 스타: 마지막 희망",
-      "tmdb_original_title": "The Dog Stars",
-      "source": "top10",
-      "previous_rank": 2,
-      "change": -2
-    },
-    {
-      "rank": 5,
       "title": "어벤져스: 인피니티 워",
       "original_title": "어벤져스: 인피니티 워",
       "season_title": "",
@@ -354,25 +339,10 @@
       "tmdb_original_title": "Avengers: Infinity War",
       "source": "top10",
       "previous_rank": 5,
-      "change": 0
+      "change": 1
     },
     {
-      "rank": 6,
-      "title": "스파이더맨: 노 웨이 홈",
-      "original_title": "스파이더맨: 노 웨이 홈",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 634649,
-      "tmdb_title": "스파이더맨: 노 웨이 홈",
-      "tmdb_original_title": "Spider-Man: No Way Home",
-      "source": "top10",
-      "previous_rank": 6,
-      "change": 0
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "title": "닥터 스트레인지: 대혼돈의 멀티버스",
       "original_title": "닥터 스트레인지: 대혼돈의 멀티버스",
       "season_title": "",
@@ -384,7 +354,37 @@
       "tmdb_original_title": "Doctor Strange in the Multiverse of Madness",
       "source": "top10",
       "previous_rank": 7,
-      "change": 0
+      "change": 2
+    },
+    {
+      "rank": 6,
+      "title": "도그 스타: 마지막 희망",
+      "original_title": "도그 스타: 마지막 희망",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 1384216,
+      "tmdb_title": "도그 스타: 마지막 희망",
+      "tmdb_original_title": "The Dog Stars",
+      "source": "top10",
+      "previous_rank": 4,
+      "change": -2
+    },
+    {
+      "rank": 7,
+      "title": "스파이더맨: 노 웨이 홈",
+      "original_title": "스파이더맨: 노 웨이 홈",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 634649,
+      "tmdb_title": "스파이더맨: 노 웨이 홈",
+      "tmdb_original_title": "Spider-Man: No Way Home",
+      "source": "top10",
+      "previous_rank": 6,
+      "change": -1
     },
     {
       "rank": 8,
@@ -403,6 +403,21 @@
     },
     {
       "rank": 9,
+      "title": "데드풀과 울버린",
+      "original_title": "데드풀과 울버린",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 533535,
+      "tmdb_title": "데드풀과 울버린",
+      "tmdb_original_title": "Deadpool & Wolverine",
+      "source": "top10",
+      "previous_rank": null,
+      "change": "NEW"
+    },
+    {
+      "rank": 10,
       "title": "나 홀로 집에",
       "original_title": "나 홀로 집에",
       "season_title": "",
@@ -414,22 +429,7 @@
       "tmdb_original_title": "Home Alone",
       "source": "tmdb_popular",
       "previous_rank": 9,
-      "change": 0
-    },
-    {
-      "rank": 10,
-      "title": "어벤져스: 엔드게임",
-      "original_title": "어벤져스: 엔드게임",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 299534,
-      "tmdb_title": "어벤져스: 엔드게임",
-      "tmdb_original_title": "Avengers: Endgame",
-      "source": "tmdb_popular",
-      "previous_rank": 10,
-      "change": 0
+      "change": -1
     },
     {
       "rank": 1,
@@ -473,8 +473,8 @@
       "tmdb_title": "로키",
       "tmdb_original_title": "Loki",
       "source": "top10",
-      "previous_rank": 4,
-      "change": 1
+      "previous_rank": 3,
+      "change": 0
     },
     {
       "rank": 4,
@@ -488,26 +488,11 @@
       "tmdb_title": "메리 베리 러브",
       "tmdb_original_title": "メリーベリーラブ",
       "source": "top10",
-      "previous_rank": 3,
-      "change": -1
+      "previous_rank": 4,
+      "change": 0
     },
     {
       "rank": 5,
-      "title": "도쿄 리벤저스",
-      "original_title": "도쿄 리벤저스",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "tv",
-      "media_type": "tv",
-      "tmdb_id": 105009,
-      "tmdb_title": "도쿄 리벤저스",
-      "tmdb_original_title": "東京リベンジャーズ",
-      "source": "top10",
-      "previous_rank": null,
-      "change": "NEW"
-    },
-    {
-      "rank": 6,
       "title": "비전퀘스트",
       "original_title": "비전퀘스트",
       "season_title": "",
@@ -518,8 +503,23 @@
       "tmdb_title": "비전퀘스트",
       "tmdb_original_title": "VisionQuest",
       "source": "top10",
-      "previous_rank": null,
-      "change": "NEW"
+      "previous_rank": 6,
+      "change": 1
+    },
+    {
+      "rank": 6,
+      "title": "도쿄 리벤저스",
+      "original_title": "도쿄 리벤저스",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "tv",
+      "media_type": "tv",
+      "tmdb_id": 105009,
+      "tmdb_title": "도쿄 리벤저스",
+      "tmdb_original_title": "東京リベンジャーズ",
+      "source": "top10",
+      "previous_rank": 5,
+      "change": -1
     },
     {
       "rank": 7,
@@ -533,26 +533,11 @@
       "tmdb_title": "스타일 워즈",
       "tmdb_original_title": "스타일 워즈",
       "source": "top10",
-      "previous_rank": 5,
-      "change": -2
-    },
-    {
-      "rank": 8,
-      "title": "엑스맨",
-      "original_title": "엑스맨",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "tv",
-      "media_type": "tv",
-      "tmdb_id": 4574,
-      "tmdb_title": "엑스맨",
-      "tmdb_original_title": "X-Men",
-      "source": "top10",
-      "previous_rank": 8,
+      "previous_rank": 7,
       "change": 0
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "심슨 가족",
       "original_title": "심슨 가족",
       "season_title": "",
@@ -564,10 +549,10 @@
       "tmdb_original_title": "The Simpsons",
       "source": "tmdb_popular",
       "previous_rank": 9,
-      "change": 0
+      "change": 1
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "워킹 데드",
       "original_title": "워킹 데드",
       "season_title": "",
@@ -579,7 +564,22 @@
       "tmdb_original_title": "The Walking Dead",
       "source": "tmdb_popular",
       "previous_rank": 10,
-      "change": 0
+      "change": 1
+    },
+    {
+      "rank": 10,
+      "title": "패밀리 가이",
+      "original_title": "패밀리 가이",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "tv",
+      "media_type": "tv",
+      "tmdb_id": 1434,
+      "tmdb_title": "패밀리 가이",
+      "tmdb_original_title": "Family Guy",
+      "source": "tmdb_popular",
+      "previous_rank": null,
+      "change": "NEW"
     },
     {
       "rank": 1,
@@ -639,17 +639,17 @@
     },
     {
       "rank": 5,
-      "title": "마이클",
-      "original_title": "마이클",
+      "title": "디스클로저 데이",
+      "original_title": "디스클로저 데이",
       "season_title": "",
       "platform": "Coupang Play",
       "category": "movie",
       "media_type": "movie",
-      "tmdb_id": 936075,
-      "tmdb_title": "마이클",
-      "tmdb_original_title": "Michael",
-      "previous_rank": 5,
-      "change": 0
+      "tmdb_id": 1275779,
+      "tmdb_title": "디스클로저 데이",
+      "tmdb_original_title": "Disclosure Day",
+      "previous_rank": 7,
+      "change": 2
     },
     {
       "rank": 6,
@@ -667,17 +667,17 @@
     },
     {
       "rank": 7,
-      "title": "디스클로저 데이",
-      "original_title": "디스클로저 데이",
+      "title": "마이클",
+      "original_title": "마이클",
       "season_title": "",
       "platform": "Coupang Play",
       "category": "movie",
       "media_type": "movie",
-      "tmdb_id": 1275779,
-      "tmdb_title": "디스클로저 데이",
-      "tmdb_original_title": "Disclosure Day",
-      "previous_rank": null,
-      "change": "NEW"
+      "tmdb_id": 936075,
+      "tmdb_title": "마이클",
+      "tmdb_original_title": "Michael",
+      "previous_rank": 5,
+      "change": -2
     },
     {
       "rank": 8,
@@ -690,8 +690,8 @@
       "tmdb_id": 672,
       "tmdb_title": "해리 포터와 비밀의 방",
       "tmdb_original_title": "Harry Potter and the Chamber of Secrets",
-      "previous_rank": 7,
-      "change": -1
+      "previous_rank": 8,
+      "change": 0
     },
     {
       "rank": 9,
@@ -718,8 +718,8 @@
       "tmdb_id": 1321179,
       "tmdb_title": "왕과 사는 남자",
       "tmdb_original_title": "왕과 사는 남자",
-      "previous_rank": 8,
-      "change": -2
+      "previous_rank": 10,
+      "change": 0
     },
     {
       "rank": 1,
