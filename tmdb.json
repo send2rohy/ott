@@ -870,7 +870,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://program.tving.com/tvn/snl",
-    "cached_at": "2026-12-16T07:19:10.943873+00:00"
+    "cached_at": "2026-12-16T22:31:37.121667+00:00"
   },
   "movie:1658705": {
     "id": 1658705,
@@ -3137,7 +3137,7 @@
     ],
     "trailer_key": "EwlvMXOjxn8",
     "homepage": "https://www.fujitv.co.jp/kidnap-game",
-    "cached_at": "2026-12-03T17:05:53.904888+00:00"
+    "cached_at": "2026-12-16T22:31:37.020123+00:00"
   },
   "movie:321612": {
     "id": 321612,
@@ -5055,8 +5055,8 @@
     "original_title": "Home Alone",
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "vote_average": 7.481,
-    "vote_count": 13333,
+    "vote_average": 7.482,
+    "vote_count": 13341,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5081,7 +5081,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-16T07:19:10.409699+00:00"
+    "cached_at": "2026-12-16T22:31:36.980918+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5897,7 +5897,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d",
-    "cached_at": "2026-12-16T07:19:10.714692+00:00"
+    "cached_at": "2026-12-16T22:31:37.087385+00:00"
   },
   "movie:986056": {
     "id": 986056,
@@ -6644,7 +6644,7 @@
     ],
     "trailer_key": "PUsjV8wtE5w",
     "homepage": "https://www.disneyplus.com/series/seoul-busters/60AmndJ16vug",
-    "cached_at": "2026-12-09T01:13:33.714211+00:00"
+    "cached_at": "2026-12-16T22:31:37.055044+00:00"
   },
   "tv:73554": {
     "id": 73554,
