@@ -870,7 +870,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://program.tving.com/tvn/snl",
-    "cached_at": "2026-12-16T22:31:37.121667+00:00"
+    "cached_at": "2026-12-17T19:36:11.841789+00:00"
   },
   "movie:1658705": {
     "id": 1658705,
@@ -4584,7 +4584,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-16T07:19:09.528889+00:00"
+    "cached_at": "2026-12-17T19:36:11.502923+00:00"
   },
   "movie:49051": {
     "id": 49051,
@@ -5056,7 +5056,7 @@
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
     "vote_average": 7.482,
-    "vote_count": 13341,
+    "vote_count": 13347,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5081,7 +5081,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-16T22:31:36.980918+00:00"
+    "cached_at": "2026-12-17T19:36:11.768632+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5722,8 +5722,8 @@
     "original_title": "Steps",
     "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
     "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-    "vote_average": 7.356,
-    "vote_count": 222,
+    "vote_average": 7.415,
+    "vote_count": 247,
     "release_date": "2026-11-20",
     "genres": [
       "애니메이션",
@@ -5752,7 +5752,7 @@
     ],
     "trailer_key": "yW6_97U-tlI",
     "homepage": "https://www.netflix.com/kr/title/81212809",
-    "cached_at": "2026-12-10T05:34:11.479013+00:00"
+    "cached_at": "2026-12-17T19:36:11.592936+00:00"
   },
   "movie:1167307": {
     "id": 1167307,
@@ -5800,8 +5800,8 @@
     "original_title": "The Fantastic 4: First Steps",
     "poster_path": "/vXvcMeUL6dGr9iBhNOMG3SPRHGA.jpg",
     "backdrop_path": "/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-    "vote_average": 6.921,
-    "vote_count": 4286,
+    "vote_average": 6.917,
+    "vote_count": 4342,
     "release_date": "2025-07-23",
     "genres": [
       "SF",
@@ -5827,7 +5827,7 @@
     ],
     "trailer_key": "ZltyHct1UV4",
     "homepage": "",
-    "cached_at": "2026-12-10T05:34:11.952693+00:00"
+    "cached_at": "2026-12-17T19:36:11.684899+00:00"
   },
   "movie:566525": {
     "id": 566525,
@@ -5836,8 +5836,8 @@
     "original_title": "Shang-Chi and the Legend of the Ten Rings",
     "poster_path": "/14L4NGrqO4r7gJtVRiSRP5rNsL5.jpg",
     "backdrop_path": "/zxWAv1A34kdYslBi4ekMDtgIGUt.jpg",
-    "vote_average": 7.472,
-    "vote_count": 11081,
+    "vote_average": 7.5,
+    "vote_count": 11123,
     "release_date": "2021-09-01",
     "genres": [
       "액션",
@@ -5863,7 +5863,7 @@
     ],
     "trailer_key": "Pj7CadRf82k",
     "homepage": "",
-    "cached_at": "2026-12-10T05:34:12.063497+00:00"
+    "cached_at": "2026-12-17T19:36:11.726948+00:00"
   },
   "tv:4574": {
     "id": 4574,
@@ -5897,7 +5897,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d",
-    "cached_at": "2026-12-16T22:31:37.087385+00:00"
+    "cached_at": "2026-12-17T19:36:11.809280+00:00"
   },
   "movie:986056": {
     "id": 986056,
@@ -6173,9 +6173,9 @@
     "title": "스파이더맨: 브랜드 뉴 데이",
     "original_title": "Spider-Man: Brand New Day",
     "poster_path": "/mt6uZzy7DAsncHlGGzMsyNgLR6v.jpg",
-    "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-    "vote_average": 8.432,
-    "vote_count": 7483,
+    "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+    "vote_average": 8.416,
+    "vote_count": 7640,
     "release_date": "2026-07-29",
     "genres": [
       "SF",
@@ -6201,7 +6201,7 @@
     ],
     "trailer_key": "KRarob7gwC4",
     "homepage": "",
-    "cached_at": "2026-12-10T05:34:11.059964+00:00"
+    "cached_at": "2026-12-17T19:36:11.448351+00:00"
   },
   "movie:1458300": {
     "id": 1458300,
@@ -6607,7 +6607,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tbs.co.jp/GIFT_tbs/",
-    "cached_at": "2026-12-16T07:19:09.994778+00:00"
+    "cached_at": "2026-12-17T19:36:11.629603+00:00"
   },
   "tv:239005": {
     "id": 239005,
@@ -6812,7 +6812,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-16T07:19:09.298529+00:00"
+    "cached_at": "2026-12-17T19:36:11.399465+00:00"
   },
   "movie:615457": {
     "id": 615457,
@@ -6883,7 +6883,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-16T07:19:09.759038+00:00"
+    "cached_at": "2026-12-17T19:36:11.547104+00:00"
   },
   "movie:10191": {
     "id": 10191,
