@@ -1335,9 +1335,9 @@
     "title": "가족계획",
     "original_title": "가족계획",
     "poster_path": "/3Ee1rjX1aycWOHQux9rzLMVWNnt.jpg",
-    "backdrop_path": "/5kLv2yxi2Zj6ZsHssvCR4GvVKWK.jpg",
+    "backdrop_path": "/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
     "vote_average": 8.0,
-    "vote_count": 40,
+    "vote_count": 41,
     "release_date": "2024-11-29",
     "genres": [
       "드라마",
@@ -1345,27 +1345,24 @@
       "코미디",
       "미스터리"
     ],
-    "runtime": 60,
+    "runtime": null,
     "overview": "기억을 자유자재로 편집할 수 있는 특수한 능력을 가진 엄마가 가족들과 합심하여 악당들에게 지옥을 선사하는 이야기",
-    "director": [
-      "김선",
-      "김곡"
-    ],
+    "director": [],
     "cast": [
       "배두나",
-      "류승범",
+      "신성민",
       "백윤식",
       "로몬",
       "이수현",
-      "진서연",
-      "김정현",
-      "남윤호",
-      "유승목",
-      "김국희"
+      "박병은",
+      "강기영",
+      "박호산",
+      "전혜진",
+      "백주희"
     ],
     "trailer_key": "AO6xpxNyqdg",
     "homepage": "",
-    "cached_at": "2026-09-16T03:02:55.998447+00:00"
+    "cached_at": "2026-12-18T19:35:21.645463+00:00"
   },
   "movie:447273": {
     "id": 447273,
@@ -1587,7 +1584,7 @@
     "poster_path": "/1pbtcqNDKeWErfsDQo82pTPXQjT.jpg",
     "backdrop_path": "/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
     "vote_average": 7.418,
-    "vote_count": 5263,
+    "vote_count": 5270,
     "release_date": "1999-01-31",
     "genres": [
       "애니메이션",
@@ -1606,7 +1603,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.fox.com/detail/series/SER000854XOPZ/family-guy",
-    "cached_at": "2026-12-14T05:30:00.609163+00:00"
+    "cached_at": "2026-12-18T19:35:21.440847+00:00"
   },
   "tv:1433": {
     "id": 1433,
@@ -1643,8 +1640,8 @@
     "original_title": "Grey's Anatomy",
     "poster_path": "/lCUvpSvjAPU82HvJ8XfR74Chv5r.jpg",
     "backdrop_path": "/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
-    "vote_average": 8.2,
-    "vote_count": 11156,
+    "vote_average": 8.196,
+    "vote_count": 11171,
     "release_date": "2005-03-27",
     "genres": [
       "드라마"
@@ -1666,7 +1663,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://abc.com/show/b7d90f97-dbb2-4ab5-b141-f9cbeae53581",
-    "cached_at": "2026-12-04T22:23:51.526815+00:00"
+    "cached_at": "2026-12-18T19:35:21.544720+00:00"
   },
   "tv:1911": {
     "id": 1911,
@@ -4584,7 +4581,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-17T19:36:11.502923+00:00"
+    "cached_at": "2026-12-18T19:35:20.798716+00:00"
   },
   "movie:49051": {
     "id": 49051,
@@ -5055,8 +5052,8 @@
     "original_title": "Home Alone",
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "vote_average": 7.482,
-    "vote_count": 13347,
+    "vote_average": 7.483,
+    "vote_count": 13358,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5081,7 +5078,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-17T19:36:11.768632+00:00"
+    "cached_at": "2026-12-18T19:35:21.341380+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -6607,7 +6604,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tbs.co.jp/GIFT_tbs/",
-    "cached_at": "2026-12-17T19:36:11.629603+00:00"
+    "cached_at": "2026-12-18T19:35:21.008921+00:00"
   },
   "tv:239005": {
     "id": 239005,
@@ -6812,7 +6809,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-17T19:36:11.399465+00:00"
+    "cached_at": "2026-12-18T19:35:20.651046+00:00"
   },
   "movie:615457": {
     "id": 615457,
@@ -6883,7 +6880,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-17T19:36:11.547104+00:00"
+    "cached_at": "2026-12-18T19:35:20.897220+00:00"
   },
   "movie:10191": {
     "id": 10191,
@@ -6982,5 +6979,41 @@
     "trailer_key": "dMOOUhY3jx0",
     "homepage": "https://www.hulu.com/series/only-murders-in-the-building-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
     "cached_at": "2026-12-16T07:19:10.610966+00:00"
+  },
+  "movie:99861": {
+    "id": 99861,
+    "media_type": "movie",
+    "title": "어벤져스: 에이지 오브 울트론",
+    "original_title": "Avengers: Age of Ultron",
+    "poster_path": "/y8pY5MIzpPAnF5vYUNm1tw1AzL3.jpg",
+    "backdrop_path": "/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
+    "vote_average": 7.276,
+    "vote_count": 25559,
+    "release_date": "2015-04-22",
+    "genres": [
+      "액션",
+      "모험",
+      "SF"
+    ],
+    "runtime": 141,
+    "overview": "토니 스타크는 뉴욕전쟁 때와 같은 사태가 벌어지지 않도록 한때 가동하려다 중단된 휴면 상태의 평화 유지 프로그램을 작동 시키려 한다. 배너 박사와 함께 지구를 지킬 최강의 인공지능 울트론을 탄생시키게 되지만, 울트론은 예상과 다르게 지배를 벗어나 폭주하기 시작하고 어벤져스는 지구의 운명이 걸린 거대한 시험대에 오르게 된다. 울트론이 자신을 복제해 위협을 가하자 이를 저지하기 위해 아이언맨, 캡틴 아메리카, 토르, 헐크, 블랙위도우, 호크아이 등으로 구성된 어벤져스와 새로 합류하게 되는 퀵 실버, 스칼렛 위치 남매와 불안한 동맹을 맺는다.",
+    "director": [
+      "조스 웨던"
+    ],
+    "cast": [
+      "로버트 다우니 주니어",
+      "크리스 헴스워스",
+      "마크 러팔로",
+      "크리스 에반스",
+      "스칼렛 요한슨",
+      "제레미 레너",
+      "제임스 스페이더",
+      "사무엘 L. 잭슨",
+      "돈 치들",
+      "에런 테일러존슨"
+    ],
+    "trailer_key": "xmYifU6bjro",
+    "homepage": "",
+    "cached_at": "2026-12-18T19:35:21.236053+00:00"
   }
 }
