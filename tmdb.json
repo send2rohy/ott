@@ -679,8 +679,8 @@
     "original_title": "Avengers: Endgame",
     "poster_path": "/z7ilT5rNN9kDo8JZmgyhM6ej2xv.jpg",
     "backdrop_path": "/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-    "vote_average": 8.2,
-    "vote_count": 29667,
+    "vote_average": 8.245,
+    "vote_count": 29767,
     "release_date": "2019-04-24",
     "genres": [
       "모험",
@@ -707,7 +707,7 @@
     ],
     "trailer_key": "nsSUJOaSEMo",
     "homepage": "",
-    "cached_at": "2026-12-11T07:30:38.418949+00:00"
+    "cached_at": "2026-12-19T19:01:41.602012+00:00"
   },
   "tv:284884": {
     "id": 284884,
@@ -1407,7 +1407,7 @@
     "poster_path": "/kmP6viwzcEkZeoi1LaVcQemcvZh.jpg",
     "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
     "vote_average": 8.245,
-    "vote_count": 33620,
+    "vote_count": 33697,
     "release_date": "2018-04-25",
     "genres": [
       "모험",
@@ -1417,8 +1417,8 @@
     "runtime": 149,
     "overview": "타노스는 6개의 인피니티 스톤을 획득해 신으로 군림하려 한다. 그것은 곧 인류의 절반을 학살해 우주의 균형을 맞추겠다는 뜻. 타노스는 닥터 스트레인지가 소유한 타임 스톤, 비전의 이마에 박혀 있는 마인드 스톤을 차지하기 위해 지구를 침략한다. 아이언맨과 스파이더맨은 가디언즈 오브 갤럭시의 멤버들과 타노스를 상대한다. 지구에선 캡틴 아메리카, 완다, 블랙 위도우, 블랙 팬서 등이 비전을 지키기 위해 뭉친다.",
     "director": [
-      "안소니 루소",
-      "조 루소"
+      "조 루소",
+      "안소니 루소"
     ],
     "cast": [
       "로버트 다우니 주니어",
@@ -1434,7 +1434,7 @@
     ],
     "trailer_key": "F0kvfk1ghjA",
     "homepage": "",
-    "cached_at": "2026-12-12T07:29:00.502509+00:00"
+    "cached_at": "2026-12-19T19:01:41.487995+00:00"
   },
   "movie:1084242": {
     "id": 1084242,
@@ -1584,7 +1584,7 @@
     "poster_path": "/1pbtcqNDKeWErfsDQo82pTPXQjT.jpg",
     "backdrop_path": "/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
     "vote_average": 7.418,
-    "vote_count": 5270,
+    "vote_count": 5271,
     "release_date": "1999-01-31",
     "genres": [
       "애니메이션",
@@ -1603,7 +1603,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.fox.com/detail/series/SER000854XOPZ/family-guy",
-    "cached_at": "2026-12-18T19:35:21.440847+00:00"
+    "cached_at": "2026-12-19T19:01:41.820801+00:00"
   },
   "tv:1433": {
     "id": 1433,
@@ -1640,7 +1640,7 @@
     "original_title": "Grey's Anatomy",
     "poster_path": "/lCUvpSvjAPU82HvJ8XfR74Chv5r.jpg",
     "backdrop_path": "/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
-    "vote_average": 8.196,
+    "vote_average": 8.197,
     "vote_count": 11171,
     "release_date": "2005-03-27",
     "genres": [
@@ -1663,7 +1663,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://abc.com/show/b7d90f97-dbb2-4ab5-b141-f9cbeae53581",
-    "cached_at": "2026-12-18T19:35:21.544720+00:00"
+    "cached_at": "2026-12-19T19:01:41.859057+00:00"
   },
   "tv:1911": {
     "id": 1911,
@@ -3091,15 +3091,15 @@
       "남윤수",
       "쿠마다 린카",
       "정순원",
-      "강남",
+      "이효인",
       "김태훈",
       "사토이 켄타",
       "단타 야스노리",
-      "공재경"
+      "강남"
     ],
     "trailer_key": "AS6eCeBIzAQ",
     "homepage": "https://www.ntv.co.jp/merryberrylove",
-    "cached_at": "2026-12-12T07:29:00.750419+00:00"
+    "cached_at": "2026-12-19T19:01:41.726673+00:00"
   },
   "tv:320513": {
     "id": 320513,
@@ -4581,7 +4581,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-18T19:35:20.798716+00:00"
+    "cached_at": "2026-12-19T19:01:41.304420+00:00"
   },
   "movie:49051": {
     "id": 49051,
@@ -5053,7 +5053,7 @@
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
     "vote_average": 7.483,
-    "vote_count": 13358,
+    "vote_count": 13374,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5078,7 +5078,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-18T19:35:21.341380+00:00"
+    "cached_at": "2026-12-19T19:01:41.643485+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5903,8 +5903,8 @@
     "original_title": "Thunderbolts*",
     "poster_path": "/iTX4O9gb8Jn0F5N5WgYnbIopdnP.jpg",
     "backdrop_path": "/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
-    "vote_average": 7.284,
-    "vote_count": 4457,
+    "vote_average": 7.279,
+    "vote_count": 4524,
     "release_date": "2025-04-30",
     "genres": [
       "액션",
@@ -5930,7 +5930,7 @@
     ],
     "trailer_key": "4txrPwjxSRI",
     "homepage": "",
-    "cached_at": "2026-12-12T07:29:00.304442+00:00"
+    "cached_at": "2026-12-19T19:01:41.431152+00:00"
   },
   "tv:278573": {
     "id": 278573,
@@ -6333,7 +6333,7 @@
     ],
     "trailer_key": "sDM3EBrcCYQ",
     "homepage": "https://www.coupangplay.com/content/924af1e5-ca77-418a-afa2-f84ec7c45b1e",
-    "cached_at": "2026-12-12T07:29:01.157567+00:00"
+    "cached_at": "2026-12-19T19:01:42.447869+00:00"
   },
   "movie:1384216": {
     "id": 1384216,
@@ -6378,8 +6378,8 @@
     "original_title": "Doctor Strange in the Multiverse of Madness",
     "poster_path": "/vL5ktZauR0fZMDOHKjakb1idhuU.jpg",
     "backdrop_path": "/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
-    "vote_average": 7.2,
-    "vote_count": 11289,
+    "vote_average": 7.213,
+    "vote_count": 11336,
     "release_date": "2022-05-04",
     "genres": [
       "판타지",
@@ -6405,7 +6405,7 @@
     ],
     "trailer_key": "mI9oyFMUlfg",
     "homepage": "",
-    "cached_at": "2026-12-12T07:29:00.604037+00:00"
+    "cached_at": "2026-12-19T19:01:41.545757+00:00"
   },
   "tv:103540": {
     "id": 103540,
@@ -6604,7 +6604,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tbs.co.jp/GIFT_tbs/",
-    "cached_at": "2026-12-18T19:35:21.008921+00:00"
+    "cached_at": "2026-12-19T19:01:41.379681+00:00"
   },
   "tv:239005": {
     "id": 239005,
@@ -6809,7 +6809,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-18T19:35:20.651046+00:00"
+    "cached_at": "2026-12-19T19:01:41.259689+00:00"
   },
   "movie:615457": {
     "id": 615457,
@@ -6880,7 +6880,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-18T19:35:20.897220+00:00"
+    "cached_at": "2026-12-19T19:01:41.345028+00:00"
   },
   "movie:10191": {
     "id": 10191,
@@ -7015,5 +7015,62 @@
     "trailer_key": "xmYifU6bjro",
     "homepage": "",
     "cached_at": "2026-12-18T19:35:21.236053+00:00"
+  },
+  "tv:344555": {
+    "id": 344555,
+    "media_type": "tv",
+    "title": "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?",
+    "original_title": "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?",
+    "poster_path": "/ySyOMpZZeJL4xuznFk5zdIPOxzM.jpg",
+    "backdrop_path": "/2mIHTRYjrN6cNU47NcNHOzLZYGc.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "release_date": "2026-12-18",
+    "genres": [
+      "Reality"
+    ],
+    "runtime": null,
+    "overview": "카드 한 장에 우정이 흔들린다!  빠니보틀과 궤도가 총 12회에 걸쳐 50명의 게스트를 초대해 36종의 다채로운 보드게임으로 승부를 펼친다. 누구나 한 번쯤 즐겨봤을 법한 친숙한 게임부터 처음 접하는 색다른 게임까지, 매회 새로운 게임과 이야기가 펼쳐진다.  친구도, 동료도, 선후배도 게임 앞에서는 모두 진심이 된다! 보드게임 한 판으로 드러나는 뜻밖의 모습과 유쾌한 승부를 담은 리얼 버라이어티!",
+    "director": [],
+    "cast": [
+      "궤도",
+      "빠니보틀"
+    ],
+    "trailer_key": "",
+    "homepage": "https://ktena.co.kr/bbs/board.php?bo_table=variety&wr_id=160",
+    "cached_at": "2026-12-19T19:01:41.675437+00:00"
+  },
+  "movie:1317410": {
+    "id": 1317410,
+    "media_type": "movie",
+    "title": "슬픈 열대",
+    "original_title": "슬픈 열대",
+    "poster_path": "/d7wrWKhol3cBKfDcaJFg0vgW4NF.jpg",
+    "backdrop_path": "/19zqLF8PKpVuhCs1CZmvzLfyZqQ.jpg",
+    "vote_average": 4.8,
+    "vote_count": 3,
+    "release_date": "2026-11-25",
+    "genres": [
+      "액션",
+      "스릴러",
+      "범죄"
+    ],
+    "runtime": 108,
+    "overview": "버려진 아이들을 킬러로 키워낸 조직 슬픈 열대의 절대자 사부가 살해당했다. 정글을 지배하던 공포의 대상이 사라지자, 형제처럼 자란 조직원들 사이에 균열과 의심이 걷잡을 수 없이 번져가고 그 틈을 타 오랜 동업자들마저 그의 빈자리를 차지하기 위해 움직이기 시작하는데...",
+    "director": [
+      "박훈정"
+    ],
+    "cast": [
+      "이신영",
+      "박유림",
+      "김명민",
+      "박해수",
+      "임백굉",
+      "천이원",
+      "왕백걸"
+    ],
+    "trailer_key": "Ej97lubBViM",
+    "homepage": "",
+    "cached_at": "2026-12-19T19:01:41.897332+00:00"
   }
 }
