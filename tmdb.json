@@ -1603,7 +1603,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.fox.com/detail/series/SER000854XOPZ/family-guy",
-    "cached_at": "2026-12-19T19:01:41.820801+00:00"
+    "cached_at": "2026-12-20T19:08:54.179865+00:00"
   },
   "tv:1433": {
     "id": 1433,
@@ -1641,7 +1641,7 @@
     "poster_path": "/lCUvpSvjAPU82HvJ8XfR74Chv5r.jpg",
     "backdrop_path": "/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
     "vote_average": 8.197,
-    "vote_count": 11171,
+    "vote_count": 11172,
     "release_date": "2005-03-27",
     "genres": [
       "드라마"
@@ -1663,7 +1663,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://abc.com/show/b7d90f97-dbb2-4ab5-b141-f9cbeae53581",
-    "cached_at": "2026-12-19T19:01:41.859057+00:00"
+    "cached_at": "2026-12-20T19:08:54.226851+00:00"
   },
   "tv:1911": {
     "id": 1911,
@@ -3961,8 +3961,8 @@
     "original_title": "라이어",
     "poster_path": "/up1YBgPq6lC0ut2JvjguNwLiXw4.jpg",
     "backdrop_path": "/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg",
-    "vote_average": 7.8,
-    "vote_count": 8,
+    "vote_average": 7.7,
+    "vote_count": 9,
     "release_date": "2026-10-30",
     "genres": [
       "범죄",
@@ -3988,7 +3988,7 @@
     ],
     "trailer_key": "fkTp8shK6JA",
     "homepage": "https://program.imbc.com/ThePerfectLie",
-    "cached_at": "2026-12-13T05:52:02.476304+00:00"
+    "cached_at": "2026-12-20T19:08:54.138540+00:00"
   },
   "tv:1100": {
     "id": 1100,
@@ -5052,8 +5052,8 @@
     "original_title": "Home Alone",
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "vote_average": 7.483,
-    "vote_count": 13374,
+    "vote_average": 7.484,
+    "vote_count": 13384,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5078,7 +5078,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-19T19:01:41.643485+00:00"
+    "cached_at": "2026-12-20T19:08:53.911556+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5442,8 +5442,8 @@
     "original_title": "Spider-Man: No Way Home",
     "poster_path": "/fvqoI9r1GU2EFkc0xjZ6dKCuDVR.jpg",
     "backdrop_path": "/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
-    "vote_average": 7.943,
-    "vote_count": 23763,
+    "vote_average": 7.942,
+    "vote_count": 23813,
     "release_date": "2021-12-15",
     "genres": [
       "액션",
@@ -5469,7 +5469,7 @@
     ],
     "trailer_key": "yFZh-Wqi7RI",
     "homepage": "",
-    "cached_at": "2026-12-13T05:52:02.407922+00:00"
+    "cached_at": "2026-12-20T19:08:53.955382+00:00"
   },
   "movie:1726": {
     "id": 1726,
@@ -5479,7 +5479,7 @@
     "poster_path": "/ziReGUV3xURsWmcmsn2GOunPc0L.jpg",
     "backdrop_path": "/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
     "vote_average": 7.669,
-    "vote_count": 29389,
+    "vote_count": 29505,
     "release_date": "2008-04-30",
     "genres": [
       "액션",
@@ -5500,12 +5500,12 @@
       "숀 토브",
       "파란 타히르",
       "클라크 그렉",
-      "Bill Smitrovich",
+      "빌 스미트로비치",
       "Sayed Badreya"
     ],
     "trailer_key": "hgCmHTDMZig",
     "homepage": "",
-    "cached_at": "2026-12-05T22:13:04.540451+00:00"
+    "cached_at": "2026-12-20T19:08:54.020506+00:00"
   },
   "movie:569094": {
     "id": 569094,
@@ -6000,7 +6000,7 @@
     "original_title": "東京リベンジャーズ",
     "poster_path": "/qmFk2I6ov8kEVshSMyg1ZBEfvte.jpg",
     "backdrop_path": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
-    "vote_average": 8.403,
+    "vote_average": 8.4,
     "vote_count": 1396,
     "release_date": "2021-04-11",
     "genres": [
@@ -6026,7 +6026,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://tokyo-revengers-anime.com/",
-    "cached_at": "2026-12-15T11:54:16.409169+00:00"
+    "cached_at": "2026-12-20T19:08:54.060279+00:00"
   },
   "movie:1159559": {
     "id": 1159559,
@@ -7038,7 +7038,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://ktena.co.kr/bbs/board.php?bo_table=variety&wr_id=160",
-    "cached_at": "2026-12-19T19:01:41.675437+00:00"
+    "cached_at": "2026-12-20T19:08:54.095533+00:00"
   },
   "movie:1317410": {
     "id": 1317410,
