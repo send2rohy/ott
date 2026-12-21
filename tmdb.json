@@ -1553,9 +1553,9 @@
     "title": "심슨 가족",
     "original_title": "The Simpsons",
     "poster_path": "/7HKQieF8YqXgTwBVjWFGWaEKNS7.jpg",
-    "backdrop_path": "/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
-    "vote_average": 8.031,
-    "vote_count": 11247,
+    "backdrop_path": "/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
+    "vote_average": 8.03,
+    "vote_count": 11269,
     "release_date": "1989-12-17",
     "genres": [
       "애니메이션",
@@ -1574,7 +1574,7 @@
     ],
     "trailer_key": "IEkFk2k0b08",
     "homepage": "https://www.fox.com/detail/series/SER000852IRHK/the-simpsons",
-    "cached_at": "2026-12-14T05:30:00.417392+00:00"
+    "cached_at": "2026-12-21T22:26:10.042958+00:00"
   },
   "tv:1434": {
     "id": 1434,
@@ -1584,7 +1584,7 @@
     "poster_path": "/1pbtcqNDKeWErfsDQo82pTPXQjT.jpg",
     "backdrop_path": "/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
     "vote_average": 7.418,
-    "vote_count": 5272,
+    "vote_count": 5274,
     "release_date": "1999-01-31",
     "genres": [
       "애니메이션",
@@ -1603,7 +1603,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.fox.com/detail/series/SER000854XOPZ/family-guy",
-    "cached_at": "2026-12-21T00:26:00.985404+00:00"
+    "cached_at": "2026-12-21T22:26:10.135926+00:00"
   },
   "tv:1433": {
     "id": 1433,
@@ -5053,7 +5053,7 @@
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
     "vote_average": 7.485,
-    "vote_count": 13388,
+    "vote_count": 13405,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5078,7 +5078,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-21T00:26:00.701198+00:00"
+    "cached_at": "2026-12-21T22:26:09.700551+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5087,8 +5087,8 @@
     "original_title": "Home Alone 2: Lost in New York",
     "poster_path": "/eUYFbtuSBuvihNmFgLJtl1Y54fE.jpg",
     "backdrop_path": "/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-    "vote_average": 6.802,
-    "vote_count": 11137,
+    "vote_average": 6.809,
+    "vote_count": 11239,
     "release_date": "1992-11-15",
     "genres": [
       "코미디",
@@ -5114,7 +5114,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-06T22:17:27.475477+00:00"
+    "cached_at": "2026-12-21T22:26:09.803491+00:00"
   },
   "movie:479718": {
     "id": 479718,
@@ -6000,8 +6000,8 @@
     "original_title": "東京リベンジャーズ",
     "poster_path": "/qmFk2I6ov8kEVshSMyg1ZBEfvte.jpg",
     "backdrop_path": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
-    "vote_average": 8.403,
-    "vote_count": 1396,
+    "vote_average": 8.404,
+    "vote_count": 1397,
     "release_date": "2021-04-11",
     "genres": [
       "애니메이션",
@@ -6026,7 +6026,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://tokyo-revengers-anime.com/",
-    "cached_at": "2026-12-21T00:26:00.796273+00:00"
+    "cached_at": "2026-12-21T22:26:09.964692+00:00"
   },
   "movie:1159559": {
     "id": 1159559,
@@ -6072,7 +6072,7 @@
     "poster_path": "/eSdTAyGeqZsQHezhdsCildVzrdK.jpg",
     "backdrop_path": "/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
     "vote_average": 8.184,
-    "vote_count": 12998,
+    "vote_count": 13035,
     "release_date": "2021-06-09",
     "genres": [
       "드라마",
@@ -6091,7 +6091,7 @@
     ],
     "trailer_key": "sRtVv44V4vI",
     "homepage": "https://www.disneyplus.com/series/wp/6pARMvILBGzF",
-    "cached_at": "2026-12-14T05:30:00.142269+00:00"
+    "cached_at": "2026-12-21T22:26:09.895172+00:00"
   },
   "movie:693134": {
     "id": 693134,
@@ -6100,8 +6100,8 @@
     "original_title": "Dune: Part Two",
     "poster_path": "/8AsDR2o5AC3V8Jmj6JH6cpta7dz.jpg",
     "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-    "vote_average": 8.1,
-    "vote_count": 9247,
+    "vote_average": 8.144,
+    "vote_count": 9384,
     "release_date": "2024-02-27",
     "genres": [
       "SF",
@@ -6126,7 +6126,7 @@
     ],
     "trailer_key": "4JElrZ1WB40",
     "homepage": "",
-    "cached_at": "2026-12-14T05:30:00.817333+00:00"
+    "cached_at": "2026-12-21T22:26:10.231754+00:00"
   },
   "movie:36658": {
     "id": 36658,
@@ -6604,7 +6604,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tbs.co.jp/GIFT_tbs/",
-    "cached_at": "2026-12-21T00:26:00.606124+00:00"
+    "cached_at": "2026-12-21T22:26:09.618959+00:00"
   },
   "tv:239005": {
     "id": 239005,
@@ -6809,7 +6809,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-21T00:26:00.414604+00:00"
+    "cached_at": "2026-12-21T22:26:09.474221+00:00"
   },
   "movie:615457": {
     "id": 615457,
@@ -6880,7 +6880,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-21T00:26:00.507513+00:00"
+    "cached_at": "2026-12-21T22:26:09.549924+00:00"
   },
   "movie:10191": {
     "id": 10191,
@@ -7115,8 +7115,8 @@
     "original_title": "무한도전",
     "poster_path": "/fpXfEfcZu5uDTOKqjwXSGgrL4iY.jpg",
     "backdrop_path": "/s2qJb1FLwp1Mse9lY08JqgMp0kw.jpg",
-    "vote_average": 7.5,
-    "vote_count": 21,
+    "vote_average": 7.591,
+    "vote_count": 22,
     "release_date": "2005-04-23",
     "genres": [
       "Reality",
@@ -7141,7 +7141,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://program.imbc.com/challenge",
-    "cached_at": "2026-12-21T00:26:01.080974+00:00"
+    "cached_at": "2026-12-21T22:26:10.383580+00:00"
   },
   "tv:319744": {
     "id": 319744,
@@ -7162,7 +7162,7 @@
     "cast": [],
     "trailer_key": "",
     "homepage": "https://www.mbcplus.com/web/program/contentList.do?programInfoSeq=305&pageIndex=1&channelSeq=&state=Y",
-    "cached_at": "2026-12-21T00:26:01.172395+00:00"
+    "cached_at": "2026-12-21T22:26:10.460462+00:00"
   },
   "tv:273801": {
     "id": 273801,
@@ -7187,5 +7187,72 @@
     "trailer_key": "",
     "homepage": "https://www.hbo.com/content/its-florida-man",
     "cached_at": "2026-12-21T00:26:01.287017+00:00"
+  },
+  "movie:675": {
+    "id": 675,
+    "media_type": "movie",
+    "title": "해리 포터와 불사조 기사단",
+    "original_title": "Harry Potter and the Order of the Phoenix",
+    "poster_path": "/1ItejykqHTbFWbZXdzqlvqriv7K.jpg",
+    "backdrop_path": "/9svsJni0pNROt53QBEj9JqZMuEK.jpg",
+    "vote_average": 7.67,
+    "vote_count": 21656,
+    "release_date": "2007-07-08",
+    "genres": [
+      "모험",
+      "판타지"
+    ],
+    "runtime": 137,
+    "overview": "길고도 지루한 여름 날 호그와트 마법학교 다섯 번째 해를 기다리고 있는 해리포터. 이모부 더즐리 식구들과 참고 사는 것도 지겨운데다 친구 론과 헤르미온느에게서는 편지 한 통 오지 않는다. 그러던 중 예상치 못했던 편지 한 장이 도착한다. 그것은 해리가 학교 밖인 리틀 위닝에서 얄미운 사촌 두들리, 즉 머글 앞에서 디멘터들의 공격을 막는 마법을 사용했기 때문에 호그와트 마법학교에서 퇴학 당하게 되었다는 소식이었다. 앞이 캄캄한 해리. 갑자기 어둠의 마법사 오러들이 나타나 해리를 불사조 기사단의 비밀 장소로 데리고 가는데...",
+    "director": [
+      "데이빗 예이츠"
+    ],
+    "cast": [
+      "다니엘 래드클리프",
+      "루퍼트 그린트",
+      "엠마 왓슨",
+      "이멜다 스턴튼",
+      "헬레나 본햄 카터",
+      "로비 콜트레인",
+      "게리 올드만",
+      "랄프 파인즈",
+      "마이클 갬본",
+      "앨런 릭먼"
+    ],
+    "trailer_key": "_03oRnEFcHw",
+    "homepage": "",
+    "cached_at": "2026-12-21T22:26:10.310073+00:00"
+  },
+  "tv:238680": {
+    "id": 238680,
+    "media_type": "tv",
+    "title": "백월범성",
+    "original_title": "白月梵星",
+    "poster_path": "/6dRJx1TQocnGGRMmcxSulsUyFUG.jpg",
+    "backdrop_path": "/a6t5tRwdNh9MlYub0fr2HetALeh.jpg",
+    "vote_average": 8.114,
+    "vote_count": 35,
+    "release_date": "2025-01-07",
+    "genres": [
+      "드라마",
+      "Sci-Fi & Fantasy"
+    ],
+    "runtime": null,
+    "overview": "장군부의 막내딸 백삭이 은혜를 갚기 위해 신선을 지키려다 뜻밖에 요족 대신 범월을 구하게 되고, 두 사람이 서로를 이용하다가 사랑하게 되는 이야기. 장군부의 막내딸 백삭(백록 역)은 은혜를 갚기 위해 신선을 지키려 한다. 그러던 중 뜻밖에 요족 대신 범월(아오루이펑)을 구한다. 두 사람은 싸우기 보다는 서로를 이용하게 되는데 이 과정에서 투덕거리다가 서로를 사랑하게 되면서 수많은 어려움을 극복해 나가며 서로 가장 진실된 서로를 받아들인다.",
+    "director": [
+      "Chu Yui-bun"
+    ],
+    "cast": [
+      "백록",
+      "敖瑞鵬",
+      "대로와",
+      "상화삼",
+      "Zhang Xin",
+      "程涛",
+      "전이륜"
+    ],
+    "trailer_key": "",
+    "homepage": "https://www.iq.com/album/%E7%99%BD%E6%9C%88%E6%A2%B5%E6%98%9F-2024-21g2e4jxdmp?",
+    "cached_at": "2026-12-21T22:26:10.544321+00:00"
   }
 }
