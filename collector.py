@@ -1,6 +1,8 @@
 import csv
 import html
 import io
+import http.client
+import time
 import json
 import os
 import re
@@ -278,35 +280,22 @@ def parse_rank(value):
 # HTTP
 # ============================================================
 
-def fetch_text(
-    url,
-    timeout=REQUEST_TIMEOUT,
-):
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": USER_AGENT,
-            "Accept-Language":
-                "ko-KR,ko;q=0.9,en;q=0.8",
-        },
-    )
-
-    with urllib.request.urlopen(
-        req,
-        timeout=timeout,
-    ) as response:
-
-        raw = response.read()
-
-        charset = (
-            response.headers.get_content_charset()
-            or "utf-8"
-        )
-
-        return raw.decode(
-            charset,
-            errors="replace",
-        )
+def fetch_text(url, timeout=REQUEST_TIMEOUT):
+    # Retry incomplete HTTP transfers; never parse a truncated TSV or API JSON.
+    attempts = 3 if 'netflix.com/tudum/top10' in url else 1
+    for attempt in range(attempts):
+        req = urllib.request.Request(url, headers={
+            'User-Agent': USER_AGENT,
+            'Accept-Language': 'ko-KR,ko;q=0.9,en;q=0.8',
+            'Accept-Encoding': 'identity',
+        })
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as response:
+                return response.read().decode(response.headers.get_content_charset() or 'utf-8', errors='replace')
+        except (http.client.IncompleteRead, TimeoutError, urllib.error.URLError):
+            if attempt + 1 == attempts:
+                raise
+            time.sleep(attempt + 1)
 
 
 def fetch_json(
@@ -1204,7 +1193,7 @@ def netflix_fix_korean_title(
     return title
 
 
-def get_netflix():
+def get_netflix_tsv():
 
     print(
         "[Netflix] 데이터 수집 중..."
@@ -2420,7 +2409,7 @@ def coupang_is_bad_title(
     return len(title) < 2
 
 
-def extract_coupang_titles(
+def extract_coupang_json_titles(
     text
 ):
 
@@ -3292,6 +3281,136 @@ def print_platform(
 # MAIN
 # ============================================================
 
+# Public HTML tables and catalog cards (December 2026 layout).
+class NetflixTableParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.cell = False
+        self.capture = None
+        self.rank = ''
+        self.title = ''
+        self.rows = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == 'td' and a.get('data-uia') == 'top10-table-row-title':
+            self.cell = True
+            self.rank = self.title = ''
+        elif self.cell and tag == 'span' and 'rank' in a.get('class', '').split():
+            self.capture = 'rank'
+        elif self.cell and tag == 'button':
+            self.capture = 'title'
+
+    def handle_data(self, data):
+        if self.capture == 'rank':
+            self.rank += data
+        elif self.capture == 'title':
+            self.title += data
+
+    def handle_endtag(self, tag):
+        if tag in ('span', 'button'):
+            self.capture = None
+        if tag == 'td' and self.cell:
+            title = clean_title(self.title)
+            rank = parse_rank(self.rank)
+            if title and 1 <= rank <= 10:
+                self.rows.append((rank, title))
+            self.cell = False
+
+
+def netflix_public_table(url, media_type):
+    try:
+        markup = fetch_text(url)
+    except http.client.IncompleteRead as exc:
+        # HTML only: usable if all ten explicit rank cells were received.
+        markup = exc.partial.decode('utf-8', errors='replace')
+    except Exception as exc:
+        print('[Netflix table] failed:', type(exc).__name__)
+        return []
+    parser = NetflixTableParser()
+    parser.feed(markup)
+    by_rank = dict(parser.rows)
+    if set(by_rank) != set(range(1, 11)):
+        return []
+    result = []
+    for rank, title in sorted(by_rank.items()):
+        item = {'rank': rank, 'title': title, 'original_title': title,
+                'season_title': '', 'platform': 'Netflix', 'media_type': media_type,
+                'category': media_type, 'source': 'netflix_top10'}
+        resolved = tmdb_resolve(title, media_type)
+        if resolved:
+            item.update(resolved)
+        result.append(item)
+    return result
+
+
+def get_netflix():
+    print('[Netflix] official Korea TOP10 tables')
+    movies = netflix_public_table(NETFLIX_KR_MOVIE_URL, 'movie')
+    tv = netflix_public_table(NETFLIX_KR_TV_URL, 'tv')
+    if len(movies) != 10 or len(tv) != 10:
+        backup = get_netflix_tsv()
+        if len(movies) != 10:
+            movies = [x for x in backup if x.get('media_type') == 'movie']
+        if len(tv) != 10:
+            tv = [x for x in backup if x.get('media_type') == 'tv']
+    print(f'[Netflix] movies={len(movies)}, tv={len(tv)}')
+    return movies + tv
+
+
+class CoupangCatalogParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.active = False
+        self.top = False
+        self.capture = False
+        self.name = ''
+        self.top_titles = []
+        self.other_titles = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == 'a' and '/content/' in a.get('href', ''):
+            self.active = True
+            self.top = 'OpenTop20Carousel' in a.get('class', '')
+            self.name = a.get('title', '')
+        elif self.active and tag == 'span' and 'accessibleTitle' in a.get('class', ''):
+            self.capture = True
+            self.name = ''
+        elif self.active and tag == 'img' and not self.name:
+            self.name = a.get('alt', '')
+
+    def handle_data(self, data):
+        if self.capture:
+            self.name += data
+
+    def handle_endtag(self, tag):
+        if tag == 'span':
+            self.capture = False
+        if tag == 'a' and self.active:
+            title = clean_title(self.name)
+            if not coupang_is_bad_title(title):
+                (self.top_titles if self.top else self.other_titles).append(title)
+            self.active = self.capture = False
+
+
+def extract_coupang_titles(text):
+    parser = CoupangCatalogParser()
+    parser.feed(text)
+    # Prefer the public weekly TOP20 carousel, then catalog order.
+    candidates = parser.top_titles + parser.other_titles
+    if not candidates:
+        candidates = extract_coupang_json_titles(text)
+    result = []
+    seen = set()
+    for title in candidates:
+        key = normalize_compare(title)
+        if key and key not in seen:
+            seen.add(key)
+            result.append(title)
+    return result[:COUPANG_CANDIDATE_LIMIT]
+
+
 def main():
 
     print("=" * 60)
@@ -3409,6 +3528,27 @@ def main():
         current,
         previous_items,
     )
+
+    # Keep each category's last known list only when its new collection is empty.
+    # Explicit visible date on retained items prevents claiming they are current.
+    previous_date = old_ranking.get('date', '') if isinstance(old_ranking, dict) else ''
+    for item in current:
+        item['collected_date'] = today_string()
+    for platform in ('Netflix', 'Disney+', 'Coupang Play'):
+        for media_type in ('movie', 'tv'):
+            if any(x.get('platform') == platform and x.get('media_type') == media_type for x in current):
+                continue
+            for previous in previous_items:
+                if previous.get('platform') != platform or previous.get('media_type') != media_type:
+                    continue
+                item = dict(previous)
+                date = item.get('collected_date') or previous_date
+                if not date:
+                    continue
+                title = item.get('fresh_title') or item.get('title', '')
+                item.update({'title': f'{title} (이전 자료 {date})', 'fresh_title': title,
+                             'collected_date': date, 'stale': True, 'change': 0})
+                current.append(item)
 
     # --------------------------------------------------------
     # 플랫폼별 정렬
