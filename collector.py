@@ -3038,6 +3038,13 @@ def same_content(
     a,
     b,
 ):
+    # A Netflix series can occupy multiple ranks with different seasons.
+    if a.get('platform') == b.get('platform') == 'Netflix' and a.get('media_type') == b.get('media_type') == 'tv':
+        if normalize_compare(a.get('original_title')) == normalize_compare(b.get('original_title')):
+            return True
+        if a.get('season_title') or b.get('season_title'):
+            return False
+
 
     if (
         a.get("platform")
@@ -3334,11 +3341,23 @@ def netflix_public_table(url, media_type):
         return []
     result = []
     for rank, title in sorted(by_rank.items()):
-        item = {'rank': rank, 'title': title, 'original_title': title,
-                'season_title': '', 'platform': 'Netflix', 'media_type': media_type,
+        base_title, season = title, ''
+        if media_type == 'tv':
+            match = re.search(r':\s*((?:Season|Part|Limited Series)\b.*|Season\d+.*)$', title, re.I)
+            if match:
+                base_title = title[:match.start()].strip()
+                season = match.group(1).strip()
+        item = {'rank': rank, 'title': base_title, 'original_title': title,
+                'season_title': season, 'platform': 'Netflix', 'media_type': media_type,
                 'category': media_type, 'source': 'netflix_top10'}
-        resolved = tmdb_resolve(title, media_type)
-        if resolved:
+        resolved = tmdb_resolve(base_title, media_type)
+        # Only attach metadata when the source title matches an actual TMDB title.
+        # Do not turn a fuzzy match into a different displayed work.
+        if resolved and normalize_title(base_title) in {
+            normalize_title(resolved.get('tmdb_title')),
+            normalize_title(resolved.get('tmdb_original_title')),
+            normalize_title(resolved.get('title')),
+        }:
             item.update(resolved)
         result.append(item)
     return result
