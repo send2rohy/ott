@@ -1583,8 +1583,8 @@
     "original_title": "Family Guy",
     "poster_path": "/1pbtcqNDKeWErfsDQo82pTPXQjT.jpg",
     "backdrop_path": "/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
-    "vote_average": 7.418,
-    "vote_count": 5274,
+    "vote_average": 7.4,
+    "vote_count": 5276,
     "release_date": "1999-01-31",
     "genres": [
       "애니메이션",
@@ -1603,7 +1603,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.fox.com/detail/series/SER000854XOPZ/family-guy",
-    "cached_at": "2026-12-21T22:26:10.135926+00:00"
+    "cached_at": "2026-12-22T20:43:44.935390+00:00"
   },
   "tv:1433": {
     "id": 1433,
@@ -1701,8 +1701,8 @@
     "original_title": "The Avengers",
     "poster_path": "/krgjV3rJtBcEpQehODKXNCt6uFL.jpg",
     "backdrop_path": "/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
-    "vote_average": 8.088,
-    "vote_count": 40684,
+    "vote_average": 8.089,
+    "vote_count": 40796,
     "release_date": "2012-04-25",
     "genres": [
       "SF",
@@ -1728,7 +1728,7 @@
     ],
     "trailer_key": "mck3JCl2uwQ",
     "homepage": "",
-    "cached_at": "2026-12-15T11:54:16.089883+00:00"
+    "cached_at": "2026-12-22T20:43:44.732603+00:00"
   },
   "tv:278113": {
     "id": 278113,
@@ -3825,8 +3825,8 @@
     "original_title": "VisionQuest",
     "poster_path": "/eVuezVy7d7h4OWJHbdEagWAHKQd.jpg",
     "backdrop_path": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
-    "vote_average": 8.1,
-    "vote_count": 647,
+    "vote_average": 8.115,
+    "vote_count": 678,
     "release_date": "2026-10-13",
     "genres": [
       "Sci-Fi & Fantasy",
@@ -3849,7 +3849,7 @@
     ],
     "trailer_key": "_uC7fyA37Ts",
     "homepage": "https://www.disneyplus.com/browse/entity-8744ec55-8d14-4631-99b4-c889a2d6013f",
-    "cached_at": "2026-12-15T11:54:16.332878+00:00"
+    "cached_at": "2026-12-22T20:43:44.869989+00:00"
   },
   "movie:672": {
     "id": 672,
@@ -5053,7 +5053,7 @@
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
     "vote_average": 7.485,
-    "vote_count": 13405,
+    "vote_count": 13418,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5078,7 +5078,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-21T22:26:09.700551+00:00"
+    "cached_at": "2026-12-22T20:43:44.774573+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5087,8 +5087,8 @@
     "original_title": "Home Alone 2: Lost in New York",
     "poster_path": "/eUYFbtuSBuvihNmFgLJtl1Y54fE.jpg",
     "backdrop_path": "/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-    "vote_average": 6.809,
-    "vote_count": 11239,
+    "vote_average": 6.81,
+    "vote_count": 11255,
     "release_date": "1992-11-15",
     "genres": [
       "코미디",
@@ -5114,7 +5114,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-21T22:26:09.803491+00:00"
+    "cached_at": "2026-12-22T20:43:44.828270+00:00"
   },
   "movie:479718": {
     "id": 479718,
@@ -6026,7 +6026,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://tokyo-revengers-anime.com/",
-    "cached_at": "2026-12-21T22:26:09.964692+00:00"
+    "cached_at": "2026-12-22T20:43:44.905576+00:00"
   },
   "movie:1159559": {
     "id": 1159559,
@@ -6604,7 +6604,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tbs.co.jp/GIFT_tbs/",
-    "cached_at": "2026-12-21T22:26:09.618959+00:00"
+    "cached_at": "2026-12-22T20:43:44.632032+00:00"
   },
   "tv:239005": {
     "id": 239005,
@@ -6809,7 +6809,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-21T22:26:09.474221+00:00"
+    "cached_at": "2026-12-22T20:43:44.459678+00:00"
   },
   "movie:615457": {
     "id": 615457,
@@ -7141,7 +7141,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://program.imbc.com/challenge",
-    "cached_at": "2026-12-21T22:26:10.383580+00:00"
+    "cached_at": "2026-12-22T20:43:44.966322+00:00"
   },
   "tv:319744": {
     "id": 319744,
@@ -7162,7 +7162,7 @@
     "cast": [],
     "trailer_key": "",
     "homepage": "https://www.mbcplus.com/web/program/contentList.do?programInfoSeq=305&pageIndex=1&channelSeq=&state=Y",
-    "cached_at": "2026-12-21T22:26:10.460462+00:00"
+    "cached_at": "2026-12-22T20:43:45.003622+00:00"
   },
   "tv:273801": {
     "id": 273801,
@@ -7253,6 +7253,108 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.iq.com/album/%E7%99%BD%E6%9C%88%E6%A2%B5%E6%98%9F-2024-21g2e4jxdmp?",
-    "cached_at": "2026-12-21T22:26:10.544321+00:00"
+    "cached_at": "2026-12-22T20:43:45.040404+00:00"
+  },
+  "movie:623318": {
+    "id": 623318,
+    "media_type": "movie",
+    "title": "Proxies",
+    "original_title": "Proxies",
+    "poster_path": "/eNcY1ooRQjX8xhNVRwJPlcFgwfr.jpg",
+    "backdrop_path": "/bMVyZyhqy3t87KBpfvSWROvBnA4.jpg",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "release_date": "1921-05-01",
+    "genres": [
+      "드라마",
+      "범죄"
+    ],
+    "runtime": 70,
+    "overview": "",
+    "director": [
+      "George D. Baker"
+    ],
+    "cast": [
+      "Norman Kerry",
+      "Zena Keefe",
+      "Raye Dean",
+      "Jack Crosby",
+      "Paul Everton",
+      "William H. Tooker",
+      "Mrs. Schaffer",
+      "Robert Broderick"
+    ],
+    "trailer_key": "",
+    "homepage": "",
+    "cached_at": "2026-12-22T20:43:44.512202+00:00"
+  },
+  "movie:1291595": {
+    "id": 1291595,
+    "media_type": "movie",
+    "title": "인시디어스: 그들이 넘어왔다",
+    "original_title": "Insidious: Out of the Further",
+    "poster_path": "/aKkPEqUtbEtCB5WWJWanHJPFsnZ.jpg",
+    "backdrop_path": "/w2xDGa1252imRPgCbiY48AbkRBn.jpg",
+    "vote_average": 7.611,
+    "vote_count": 1188,
+    "release_date": "2026-08-19",
+    "genres": [
+      "공포",
+      "스릴러"
+    ],
+    "runtime": 106,
+    "overview": "죽은 자들의 영역 ‘더 먼 곳’을 넘나들 수 있는 능력을 가진 ‘젬마’ 아무 것도 모른 채 평범한 일상을 살던 ‘젬마’와 딸 ‘마야’의 주변에 어느 날부터 섬뜩한 악령의 환영들이 들이닥친다.  집과 일터를 가리지 않고 출몰하는 기괴한 악령들로 인해 위험에 처했던 ‘젬마’는 영매사 ‘엘리스’를 만나고 자신이 ‘더 먼 곳’의 악령들을 현실로 불러들이는 ‘운반자’라는 사실을 알게 된다.  악령들은 ‘젬마’를 통로 삼아 진짜 목적을 드러내기 시작하고 ‘더 먼 곳’과 현실의 경계는 점점 무너지는데…  끝내 현실로 넘어온 공포의 실체! 악의 문이 열리고, 모든 것이 뒤집힌다!",
+    "director": [
+      "제이컵 체이스"
+    ],
+    "cast": [
+      "어밀리아 이브",
+      "아일랜드 오스틴",
+      "브랜든 페레아",
+      "린 샤예",
+      "메이지 리처드슨셀러스",
+      "샘 스프루엘",
+      "조셉 로페즈",
+      "로비나 비어드",
+      "Susan Gray",
+      "로라 고든"
+    ],
+    "trailer_key": "e55RhEQfszo",
+    "homepage": "",
+    "cached_at": "2026-12-22T20:43:44.554302+00:00"
+  },
+  "movie:1515392": {
+    "id": 1515392,
+    "media_type": "movie",
+    "title": "배드 데이",
+    "original_title": "Bad Day",
+    "poster_path": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+    "backdrop_path": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
+    "vote_average": 6.192,
+    "vote_count": 234,
+    "release_date": "2026-12-11",
+    "genres": [
+      "코미디"
+    ],
+    "runtime": 103,
+    "overview": "인생 최악의 파란만장한 하루를 보내게 된 싱글맘 조이가 딸과 한 작은 약속을 지키려고 안간힘을 쓴다. 카메론 디아즈 주연의 코미디 영화.",
+    "director": [
+      "Jake Szymanski"
+    ],
+    "cast": [
+      "카메론 디아즈",
+      "렌지 펠리즈",
+      "다니엘 브룩스",
+      "Jessica Belkin",
+      "에드 오닐",
+      "John Higgins",
+      "Emma Pearson",
+      "벤 슈와츠",
+      "Ayden Mayeri",
+      "롭 코드리"
+    ],
+    "trailer_key": "",
+    "homepage": "https://www.netflix.com/kr/title/81481306",
+    "cached_at": "2026-12-22T20:43:44.595922+00:00"
   }
 }
