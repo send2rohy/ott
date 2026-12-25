@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
       "rank": 1,
@@ -15,7 +15,7 @@
       "tmdb_original_title": "Hope",
       "previous_rank": 1,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 2,
@@ -28,7 +28,7 @@
       "source": "netflix_top10",
       "previous_rank": 2,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 3,
@@ -44,7 +44,7 @@
       "tmdb_original_title": "Spider-Man: Brand New Day",
       "previous_rank": 3,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 4,
@@ -57,7 +57,7 @@
       "source": "netflix_top10",
       "previous_rank": 4,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 5,
@@ -73,7 +73,7 @@
       "tmdb_original_title": "Proxies",
       "previous_rank": 5,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 6,
@@ -89,7 +89,7 @@
       "tmdb_original_title": "Nobody",
       "previous_rank": 6,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 7,
@@ -102,7 +102,7 @@
       "source": "netflix_top10",
       "previous_rank": 7,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 8,
@@ -118,7 +118,7 @@
       "tmdb_original_title": "Insidious: Out of the Further",
       "previous_rank": 8,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 9,
@@ -134,7 +134,7 @@
       "tmdb_original_title": "Bad Day",
       "previous_rank": 9,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 10,
@@ -147,7 +147,7 @@
       "source": "netflix_top10",
       "previous_rank": 10,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 1,
@@ -160,7 +160,7 @@
       "source": "netflix_top10",
       "previous_rank": 1,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 2,
@@ -173,7 +173,7 @@
       "source": "netflix_top10",
       "previous_rank": 2,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 3,
@@ -189,7 +189,7 @@
       "tmdb_original_title": "GIFT",
       "previous_rank": 3,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 4,
@@ -202,7 +202,7 @@
       "source": "netflix_top10",
       "previous_rank": 4,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 5,
@@ -215,7 +215,7 @@
       "source": "netflix_top10",
       "previous_rank": 5,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 6,
@@ -228,7 +228,7 @@
       "source": "netflix_top10",
       "previous_rank": 6,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 7,
@@ -241,7 +241,7 @@
       "source": "netflix_top10",
       "previous_rank": 7,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 8,
@@ -254,7 +254,7 @@
       "source": "netflix_top10",
       "previous_rank": 8,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 9,
@@ -267,7 +267,7 @@
       "source": "netflix_top10",
       "previous_rank": 9,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 10,
@@ -280,10 +280,42 @@
       "source": "netflix_top10",
       "previous_rank": 10,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 1,
+      "title": "나 홀로 집에",
+      "original_title": "나 홀로 집에",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 771,
+      "tmdb_title": "나 홀로 집에",
+      "tmdb_original_title": "Home Alone",
+      "source": "top10",
+      "previous_rank": 4,
+      "change": 3,
+      "collected_date": "2026-12-26"
+    },
+    {
+      "rank": 2,
+      "title": "나 홀로 집에 2: 뉴욕을 헤매다",
+      "original_title": "나 홀로 집에 2",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 772,
+      "tmdb_title": "나 홀로 집에 2: 뉴욕을 헤매다",
+      "tmdb_original_title": "Home Alone 2: Lost in New York",
+      "source": "top10",
+      "previous_rank": 10,
+      "change": 8,
+      "collected_date": "2026-12-26"
+    },
+    {
+      "rank": 3,
       "title": "어벤져스: 인피니티 워",
       "original_title": "어벤져스: 인피니티 워",
       "season_title": "",
@@ -295,11 +327,11 @@
       "tmdb_original_title": "Avengers: Infinity War",
       "source": "top10",
       "previous_rank": 1,
-      "change": 0,
-      "collected_date": "2026-12-25"
+      "change": -2,
+      "collected_date": "2026-12-26"
     },
     {
-      "rank": 2,
+      "rank": 4,
       "title": "썬더볼츠*",
       "original_title": "썬더볼츠*",
       "season_title": "",
@@ -311,11 +343,11 @@
       "tmdb_original_title": "Thunderbolts*",
       "source": "top10",
       "previous_rank": 2,
-      "change": 0,
-      "collected_date": "2026-12-25"
+      "change": -2,
+      "collected_date": "2026-12-26"
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "판타스틱 4: 새로운 출발",
       "original_title": "판타스틱 4: 새로운 출발",
       "season_title": "",
@@ -327,40 +359,8 @@
       "tmdb_original_title": "The Fantastic 4: First Steps",
       "source": "top10",
       "previous_rank": 3,
-      "change": 0,
-      "collected_date": "2026-12-25"
-    },
-    {
-      "rank": 4,
-      "title": "나 홀로 집에",
-      "original_title": "나 홀로 집에",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 771,
-      "tmdb_title": "나 홀로 집에",
-      "tmdb_original_title": "Home Alone",
-      "source": "top10",
-      "previous_rank": 8,
-      "change": 4,
-      "collected_date": "2026-12-25"
-    },
-    {
-      "rank": 5,
-      "title": "샹치와 텐 링즈의 전설",
-      "original_title": "샹치와 텐 링즈의 전설",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 566525,
-      "tmdb_title": "샹치와 텐 링즈의 전설",
-      "tmdb_original_title": "Shang-Chi and the Legend of the Ten Rings",
-      "source": "top10",
-      "previous_rank": 4,
-      "change": -1,
-      "collected_date": "2026-12-25"
+      "change": -2,
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 6,
@@ -374,25 +374,25 @@
       "tmdb_title": "어벤져스",
       "tmdb_original_title": "The Avengers",
       "source": "top10",
-      "previous_rank": 5,
-      "change": -1,
-      "collected_date": "2026-12-25"
+      "previous_rank": 6,
+      "change": 0,
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 7,
-      "title": "어벤져스: 에이지 오브 울트론",
-      "original_title": "어벤져스: 에이지 오브 울트론",
+      "title": "샹치와 텐 링즈의 전설",
+      "original_title": "샹치와 텐 링즈의 전설",
       "season_title": "",
       "platform": "Disney+",
       "category": "movie",
       "media_type": "movie",
-      "tmdb_id": 99861,
-      "tmdb_title": "어벤져스: 에이지 오브 울트론",
-      "tmdb_original_title": "Avengers: Age of Ultron",
+      "tmdb_id": 566525,
+      "tmdb_title": "샹치와 텐 링즈의 전설",
+      "tmdb_original_title": "Shang-Chi and the Legend of the Ten Rings",
       "source": "top10",
-      "previous_rank": 7,
-      "change": 0,
-      "collected_date": "2026-12-25"
+      "previous_rank": 5,
+      "change": -2,
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 8,
@@ -406,12 +406,28 @@
       "tmdb_title": "어벤져스: 엔드게임",
       "tmdb_original_title": "Avengers: Endgame",
       "source": "top10",
-      "previous_rank": 6,
-      "change": -2,
-      "collected_date": "2026-12-25"
+      "previous_rank": 8,
+      "change": 0,
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 9,
+      "title": "어벤져스: 에이지 오브 울트론",
+      "original_title": "어벤져스: 에이지 오브 울트론",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 99861,
+      "tmdb_title": "어벤져스: 에이지 오브 울트론",
+      "tmdb_original_title": "Avengers: Age of Ultron",
+      "source": "top10",
+      "previous_rank": 7,
+      "change": -2,
+      "collected_date": "2026-12-26"
+    },
+    {
+      "rank": 10,
       "title": "스파이더맨: 노 웨이 홈",
       "original_title": "스파이더맨: 노 웨이 홈",
       "season_title": "",
@@ -421,26 +437,10 @@
       "tmdb_id": 634649,
       "tmdb_title": "스파이더맨: 노 웨이 홈",
       "tmdb_original_title": "Spider-Man: No Way Home",
-      "source": "top10",
-      "previous_rank": 9,
-      "change": 0,
-      "collected_date": "2026-12-25"
-    },
-    {
-      "rank": 10,
-      "title": "나 홀로 집에 2: 뉴욕을 헤매다",
-      "original_title": "나 홀로 집에 2: 뉴욕을 헤매다",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 772,
-      "tmdb_title": "나 홀로 집에 2: 뉴욕을 헤매다",
-      "tmdb_original_title": "Home Alone 2: Lost in New York",
       "source": "tmdb_popular",
-      "previous_rank": 10,
-      "change": 0,
-      "collected_date": "2026-12-25"
+      "previous_rank": 9,
+      "change": -1,
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 1,
@@ -456,42 +456,10 @@
       "source": "top10",
       "previous_rank": 1,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 2,
-      "title": "강매강",
-      "original_title": "강매강",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "tv",
-      "media_type": "tv",
-      "tmdb_id": 239005,
-      "tmdb_title": "강매강",
-      "tmdb_original_title": "강매강",
-      "source": "top10",
-      "previous_rank": 4,
-      "change": 2,
-      "collected_date": "2026-12-25"
-    },
-    {
-      "rank": 3,
-      "title": "한강",
-      "original_title": "한강",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "tv",
-      "media_type": "tv",
-      "tmdb_id": 211020,
-      "tmdb_title": "한강",
-      "tmdb_original_title": "한강",
-      "source": "top10",
-      "previous_rank": 2,
-      "change": -1,
-      "collected_date": "2026-12-25"
-    },
-    {
-      "rank": 4,
       "title": "로키",
       "original_title": "로키",
       "season_title": "",
@@ -502,12 +470,28 @@
       "tmdb_title": "로키",
       "tmdb_original_title": "Loki",
       "source": "top10",
-      "previous_rank": 3,
-      "change": -1,
-      "collected_date": "2026-12-25"
+      "previous_rank": 4,
+      "change": 2,
+      "collected_date": "2026-12-26"
     },
     {
-      "rank": 5,
+      "rank": 3,
+      "title": "강매강",
+      "original_title": "강매강",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "tv",
+      "media_type": "tv",
+      "tmdb_id": 239005,
+      "tmdb_title": "강매강",
+      "tmdb_original_title": "강매강",
+      "source": "top10",
+      "previous_rank": 2,
+      "change": -1,
+      "collected_date": "2026-12-26"
+    },
+    {
+      "rank": 4,
       "title": "라이어",
       "original_title": "라이어",
       "season_title": "",
@@ -519,27 +503,11 @@
       "tmdb_original_title": "라이어",
       "source": "top10",
       "previous_rank": 5,
-      "change": 0,
-      "collected_date": "2026-12-25"
+      "change": 1,
+      "collected_date": "2026-12-26"
     },
     {
-      "rank": 6,
-      "title": "디즈니 트위스티드 원더랜드: 애니메이션 - 에피소드 오브 사바나클로",
-      "original_title": "디즈니 트위스티드 원더랜드: 애니메이션 - 에피소드 오브 사바나클로",
-      "season_title": "",
-      "platform": "Disney+",
-      "category": "tv",
-      "media_type": "tv",
-      "tmdb_id": 342075,
-      "tmdb_title": "디즈니 트위스티드 원더랜드: 애니메이션 - 에피소드 오브 사바나클로",
-      "tmdb_original_title": "ディズニー ツイステッドワンダーランド ザ アニメーション ～エピソード オブ サバナクロー～",
-      "source": "top10",
-      "previous_rank": null,
-      "change": "NEW",
-      "collected_date": "2026-12-25"
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "title": "비전퀘스트",
       "original_title": "비전퀘스트",
       "season_title": "",
@@ -551,11 +519,11 @@
       "tmdb_original_title": "VisionQuest",
       "source": "top10",
       "previous_rank": 7,
-      "change": 0,
-      "collected_date": "2026-12-25"
+      "change": 2,
+      "collected_date": "2026-12-26"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "키드냅 게임",
       "original_title": "키드냅 게임",
       "season_title": "",
@@ -567,11 +535,27 @@
       "tmdb_original_title": "kiDnap GAME",
       "source": "top10",
       "previous_rank": 8,
-      "change": 0,
-      "collected_date": "2026-12-25"
+      "change": 2,
+      "collected_date": "2026-12-26"
     },
     {
-      "rank": 9,
+      "rank": 7,
+      "title": "메리 베리 러브",
+      "original_title": "메리 베리 러브",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "tv",
+      "media_type": "tv",
+      "tmdb_id": 305551,
+      "tmdb_title": "메리 베리 러브",
+      "tmdb_original_title": "メリーベリーラブ",
+      "source": "top10",
+      "previous_rank": null,
+      "change": "NEW",
+      "collected_date": "2026-12-26"
+    },
+    {
+      "rank": 8,
       "title": "심슨 가족",
       "original_title": "심슨 가족",
       "season_title": "",
@@ -583,24 +567,40 @@
       "tmdb_original_title": "The Simpsons",
       "source": "tmdb_popular",
       "previous_rank": 9,
-      "change": 0,
-      "collected_date": "2026-12-25"
+      "change": 1,
+      "collected_date": "2026-12-26"
     },
     {
-      "rank": 10,
-      "title": "아파트 이웃들이 수상해",
-      "original_title": "아파트 이웃들이 수상해",
+      "rank": 9,
+      "title": "그레이 아나토미",
+      "original_title": "그레이 아나토미",
       "season_title": "",
       "platform": "Disney+",
       "category": "tv",
       "media_type": "tv",
-      "tmdb_id": 107113,
-      "tmdb_title": "아파트 이웃들이 수상해",
-      "tmdb_original_title": "Only Murders in the Building",
+      "tmdb_id": 1416,
+      "tmdb_title": "그레이 아나토미",
+      "tmdb_original_title": "Grey's Anatomy",
       "source": "tmdb_popular",
-      "previous_rank": 6,
-      "change": -4,
-      "collected_date": "2026-12-25"
+      "previous_rank": null,
+      "change": "NEW",
+      "collected_date": "2026-12-26"
+    },
+    {
+      "rank": 10,
+      "title": "패밀리 가이",
+      "original_title": "패밀리 가이",
+      "season_title": "",
+      "platform": "Disney+",
+      "category": "tv",
+      "media_type": "tv",
+      "tmdb_id": 1434,
+      "tmdb_title": "패밀리 가이",
+      "tmdb_original_title": "Family Guy",
+      "source": "tmdb_popular",
+      "previous_rank": null,
+      "change": "NEW",
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 1,
@@ -615,7 +615,7 @@
       "tmdb_original_title": "Dune: Part Two",
       "previous_rank": 1,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 2,
@@ -630,7 +630,7 @@
       "tmdb_original_title": "슬픈 열대",
       "previous_rank": 2,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 3,
@@ -645,7 +645,7 @@
       "tmdb_original_title": "Harry Potter and the Philosopher's Stone",
       "previous_rank": 3,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 4,
@@ -660,25 +660,10 @@
       "tmdb_original_title": "Disclosure Day",
       "previous_rank": 4,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 5,
-      "title": "군체",
-      "original_title": "군체",
-      "season_title": "",
-      "platform": "Coupang Play",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 1375646,
-      "tmdb_title": "군체",
-      "tmdb_original_title": "군체",
-      "previous_rank": 5,
-      "change": 0,
-      "collected_date": "2026-12-25"
-    },
-    {
-      "rank": 6,
       "title": "해리 포터와 비밀의 방",
       "original_title": "해리 포터와 비밀의 방",
       "season_title": "",
@@ -689,8 +674,23 @@
       "tmdb_title": "해리 포터와 비밀의 방",
       "tmdb_original_title": "Harry Potter and the Chamber of Secrets",
       "previous_rank": 6,
-      "change": 0,
-      "collected_date": "2026-12-25"
+      "change": 1,
+      "collected_date": "2026-12-26"
+    },
+    {
+      "rank": 6,
+      "title": "군체",
+      "original_title": "군체",
+      "season_title": "",
+      "platform": "Coupang Play",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 1375646,
+      "tmdb_title": "군체",
+      "tmdb_original_title": "군체",
+      "previous_rank": 5,
+      "change": -1,
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 7,
@@ -705,25 +705,10 @@
       "tmdb_original_title": "Harry Potter and the Prisoner of Azkaban",
       "previous_rank": 7,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 8,
-      "title": "히든페이스",
-      "original_title": "히든페이스",
-      "season_title": "",
-      "platform": "Coupang Play",
-      "category": "movie",
-      "media_type": "movie",
-      "tmdb_id": 936245,
-      "tmdb_title": "히든페이스",
-      "tmdb_original_title": "히든페이스",
-      "previous_rank": 8,
-      "change": 0,
-      "collected_date": "2026-12-25"
-    },
-    {
-      "rank": 9,
       "title": "해리 포터와 불의 잔",
       "original_title": "해리 포터와 불의 잔",
       "season_title": "",
@@ -734,8 +719,23 @@
       "tmdb_title": "해리 포터와 불의 잔",
       "tmdb_original_title": "Harry Potter and the Goblet of Fire",
       "previous_rank": 9,
-      "change": 0,
-      "collected_date": "2026-12-25"
+      "change": 1,
+      "collected_date": "2026-12-26"
+    },
+    {
+      "rank": 9,
+      "title": "히든페이스",
+      "original_title": "히든페이스",
+      "season_title": "",
+      "platform": "Coupang Play",
+      "category": "movie",
+      "media_type": "movie",
+      "tmdb_id": 936245,
+      "tmdb_title": "히든페이스",
+      "tmdb_original_title": "히든페이스",
+      "previous_rank": 8,
+      "change": -1,
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 10,
@@ -750,7 +750,7 @@
       "tmdb_original_title": "Harry Potter and the Order of the Phoenix",
       "previous_rank": 10,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 1,
@@ -765,7 +765,7 @@
       "tmdb_original_title": "가족계획",
       "previous_rank": 1,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 2,
@@ -780,7 +780,7 @@
       "tmdb_original_title": "스마일 클리닉",
       "previous_rank": 2,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 3,
@@ -795,7 +795,7 @@
       "tmdb_original_title": "신의 구슬",
       "previous_rank": 3,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 4,
@@ -810,7 +810,7 @@
       "tmdb_original_title": "사랑이 온다",
       "previous_rank": 4,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 5,
@@ -825,7 +825,7 @@
       "tmdb_original_title": "저스트 메이크업",
       "previous_rank": 5,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 6,
@@ -840,7 +840,7 @@
       "tmdb_original_title": "직장인들",
       "previous_rank": 6,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 7,
@@ -855,7 +855,7 @@
       "tmdb_original_title": "무한도전",
       "previous_rank": 7,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 8,
@@ -870,7 +870,7 @@
       "tmdb_original_title": "연애기숙학교 돌싱N모솔",
       "previous_rank": 8,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 9,
@@ -885,7 +885,7 @@
       "tmdb_original_title": "너 말고 다른 연애",
       "previous_rank": 9,
       "change": 0,
-      "collected_date": "2026-12-25"
+      "collected_date": "2026-12-26"
     },
     {
       "rank": 10,
@@ -898,9 +898,9 @@
       "tmdb_id": 71790,
       "tmdb_title": "스와트",
       "tmdb_original_title": "S.W.A.T.",
-      "previous_rank": null,
-      "change": "NEW",
-      "collected_date": "2026-12-25"
+      "previous_rank": 10,
+      "change": 0,
+      "collected_date": "2026-12-26"
     }
   ]
 }
