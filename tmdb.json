@@ -680,7 +680,7 @@
     "poster_path": "/z7ilT5rNN9kDo8JZmgyhM6ej2xv.jpg",
     "backdrop_path": "/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
     "vote_average": 8.245,
-    "vote_count": 29767,
+    "vote_count": 29849,
     "release_date": "2019-04-24",
     "genres": [
       "모험",
@@ -707,7 +707,7 @@
     ],
     "trailer_key": "nsSUJOaSEMo",
     "homepage": "",
-    "cached_at": "2026-12-19T19:01:41.602012+00:00"
+    "cached_at": "2026-12-26T19:19:04.652378+00:00"
   },
   "tv:284884": {
     "id": 284884,
@@ -1406,8 +1406,8 @@
     "original_title": "Avengers: Infinity War",
     "poster_path": "/kmP6viwzcEkZeoi1LaVcQemcvZh.jpg",
     "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
-    "vote_average": 8.245,
-    "vote_count": 33697,
+    "vote_average": 8.246,
+    "vote_count": 33777,
     "release_date": "2018-04-25",
     "genres": [
       "모험",
@@ -1434,7 +1434,7 @@
     ],
     "trailer_key": "F0kvfk1ghjA",
     "homepage": "",
-    "cached_at": "2026-12-19T19:01:41.487995+00:00"
+    "cached_at": "2026-12-26T19:19:04.616295+00:00"
   },
   "movie:1084242": {
     "id": 1084242,
@@ -1584,7 +1584,7 @@
     "poster_path": "/1pbtcqNDKeWErfsDQo82pTPXQjT.jpg",
     "backdrop_path": "/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
     "vote_average": 7.418,
-    "vote_count": 5286,
+    "vote_count": 5287,
     "release_date": "1999-01-31",
     "genres": [
       "애니메이션",
@@ -1603,7 +1603,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.fox.com/detail/series/SER000854XOPZ/family-guy",
-    "cached_at": "2026-12-25T20:27:02.509531+00:00"
+    "cached_at": "2026-12-26T19:19:04.776328+00:00"
   },
   "tv:1433": {
     "id": 1433,
@@ -1641,7 +1641,7 @@
     "poster_path": "/lCUvpSvjAPU82HvJ8XfR74Chv5r.jpg",
     "backdrop_path": "/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
     "vote_average": 8.196,
-    "vote_count": 11181,
+    "vote_count": 11183,
     "release_date": "2005-03-27",
     "genres": [
       "드라마"
@@ -1663,7 +1663,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://abc.com/show/b7d90f97-dbb2-4ab5-b141-f9cbeae53581",
-    "cached_at": "2026-12-25T20:27:02.463170+00:00"
+    "cached_at": "2026-12-26T19:19:04.756505+00:00"
   },
   "tv:1911": {
     "id": 1911,
@@ -3072,8 +3072,8 @@
     "original_title": "メリーベリーラブ",
     "poster_path": "/vMCPcrzBeU603KUZDM374Boprh6.jpg",
     "backdrop_path": "/vPDVee1j6w0hJ2xMJ2bU5HVBA0Z.jpg",
-    "vote_average": 7.1,
-    "vote_count": 17,
+    "vote_average": 7.139,
+    "vote_count": 18,
     "release_date": "2026-10-07",
     "genres": [
       "코미디",
@@ -3099,7 +3099,7 @@
     ],
     "trailer_key": "AS6eCeBIzAQ",
     "homepage": "https://www.ntv.co.jp/merryberrylove",
-    "cached_at": "2026-12-19T19:01:41.726673+00:00"
+    "cached_at": "2026-12-26T19:19:04.733093+00:00"
   },
   "tv:320513": {
     "id": 320513,
@@ -5052,8 +5052,8 @@
     "original_title": "Home Alone",
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "vote_average": 7.488,
-    "vote_count": 13460,
+    "vote_average": 7.489,
+    "vote_count": 13489,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5078,7 +5078,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-25T20:27:02.311926+00:00"
+    "cached_at": "2026-12-26T19:19:04.504443+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5087,8 +5087,8 @@
     "original_title": "Home Alone 2: Lost in New York",
     "poster_path": "/eUYFbtuSBuvihNmFgLJtl1Y54fE.jpg",
     "backdrop_path": "/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-    "vote_average": 6.812,
-    "vote_count": 11279,
+    "vote_average": 6.813,
+    "vote_count": 11299,
     "release_date": "1992-11-15",
     "genres": [
       "코미디",
@@ -5114,7 +5114,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-25T20:27:02.363708+00:00"
+    "cached_at": "2026-12-26T19:19:04.553828+00:00"
   },
   "movie:479718": {
     "id": 479718,
@@ -5903,8 +5903,8 @@
     "original_title": "Thunderbolts*",
     "poster_path": "/iTX4O9gb8Jn0F5N5WgYnbIopdnP.jpg",
     "backdrop_path": "/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
-    "vote_average": 7.279,
-    "vote_count": 4524,
+    "vote_average": 7.277,
+    "vote_count": 4591,
     "release_date": "2025-04-30",
     "genres": [
       "액션",
@@ -5930,7 +5930,7 @@
     ],
     "trailer_key": "4txrPwjxSRI",
     "homepage": "",
-    "cached_at": "2026-12-19T19:01:41.431152+00:00"
+    "cached_at": "2026-12-26T19:19:04.678125+00:00"
   },
   "tv:278573": {
     "id": 278573,
@@ -6333,7 +6333,7 @@
     ],
     "trailer_key": "sDM3EBrcCYQ",
     "homepage": "https://www.coupangplay.com/content/924af1e5-ca77-418a-afa2-f84ec7c45b1e",
-    "cached_at": "2026-12-19T19:01:42.447869+00:00"
+    "cached_at": "2026-12-26T19:19:04.850248+00:00"
   },
   "movie:1384216": {
     "id": 1384216,
@@ -6604,7 +6604,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tbs.co.jp/GIFT_tbs/",
-    "cached_at": "2026-12-25T20:27:02.256664+00:00"
+    "cached_at": "2026-12-26T19:19:04.477091+00:00"
   },
   "tv:239005": {
     "id": 239005,
@@ -6809,7 +6809,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-25T20:27:02.033969+00:00"
+    "cached_at": "2026-12-26T19:19:04.402848+00:00"
   },
   "movie:615457": {
     "id": 615457,
@@ -7047,8 +7047,8 @@
     "original_title": "슬픈 열대",
     "poster_path": "/d7wrWKhol3cBKfDcaJFg0vgW4NF.jpg",
     "backdrop_path": "/19zqLF8PKpVuhCs1CZmvzLfyZqQ.jpg",
-    "vote_average": 4.8,
-    "vote_count": 3,
+    "vote_average": 5.9,
+    "vote_count": 5,
     "release_date": "2026-11-25",
     "genres": [
       "액션",
@@ -7071,7 +7071,7 @@
     ],
     "trailer_key": "Ej97lubBViM",
     "homepage": "",
-    "cached_at": "2026-12-19T19:01:41.897332+00:00"
+    "cached_at": "2026-12-26T19:19:04.797648+00:00"
   },
   "tv:310326": {
     "id": 310326,
@@ -7141,7 +7141,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://program.imbc.com/challenge",
-    "cached_at": "2026-12-25T20:27:02.585338+00:00"
+    "cached_at": "2026-12-26T19:19:04.868578+00:00"
   },
   "tv:319744": {
     "id": 319744,
@@ -7162,7 +7162,7 @@
     "cast": [],
     "trailer_key": "",
     "homepage": "https://www.mbcplus.com/web/program/contentList.do?programInfoSeq=305&pageIndex=1&channelSeq=&state=Y",
-    "cached_at": "2026-12-25T20:27:02.625390+00:00"
+    "cached_at": "2026-12-26T19:19:04.893091+00:00"
   },
   "tv:273801": {
     "id": 273801,
@@ -7286,7 +7286,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-25T20:27:02.166190+00:00"
+    "cached_at": "2026-12-26T19:19:04.423167+00:00"
   },
   "movie:1291595": {
     "id": 1291595,
@@ -7330,14 +7330,14 @@
     "original_title": "Bad Day",
     "poster_path": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
     "backdrop_path": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
-    "vote_average": 6.21,
-    "vote_count": 255,
+    "vote_average": 6.2,
+    "vote_count": 263,
     "release_date": "2026-12-11",
     "genres": [
       "코미디"
     ],
     "runtime": 103,
-    "overview": "인생 최악의 파란만장한 하루를 보내게 된 싱글맘 조이가 딸과 한 작은 약속을 지키려고 안간힘을 쓴다. 카메론 디아즈 주연의 코미디 영화.",
+    "overview": "늘 벤치만 지키던 막내딸 케이티가 드디어 축구 경기에 나서게 됐다. 가구점에서 일하며 두 딸을 홀로 키우는 조이는 새끼손가락까지 걸고 꼭 보러 가겠다고 약속한다. 그런데 사장에게 외출을 사정하는 사이 차가 견인되고, 벌금은 한 시간 안에 현금으로만 내야 한단다. 부랴부랴 달려간 은행에서는 계좌마저 정지된다. 뭐 하나 하려면 앱부터 깔라는 세상에 참다못해 울분을 쏟아 내자, 주머니 속 천식 흡입기를 총으로 착각한 직원들이 두 손을 번쩍 든다. 졸지에 은행 강도가 된 조이는 큰딸을 짝사랑하는 소년 케이시의 차를 얻어 타고 달아난다. 그사이 그녀의 분노에 찬 연설은 인터넷을 뒤흔들고, 형사들은 시민들이 올린 영상을 따라 거리를 좁혀 온다. 온 도시가 조이를 영웅이라 부르며 환호하지만, 정작 그녀의 눈에는 경기 시작 시각을 향해 달려가는 시곗바늘만 보인다.  \"은행은 털지 않았다. 멘탈이 털렸을 뿐\"",
     "director": [
       "Jake Szymanski"
     ],
@@ -7355,7 +7355,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.netflix.com/kr/title/81481306",
-    "cached_at": "2026-12-25T20:27:02.211887+00:00"
+    "cached_at": "2026-12-26T19:19:04.456828+00:00"
   },
   "tv:62564": {
     "id": 62564,
@@ -7443,6 +7443,105 @@
     ],
     "trailer_key": "",
     "homepage": "http://www.cbs.com/shows/swat/",
-    "cached_at": "2026-12-25T20:27:02.656979+00:00"
+    "cached_at": "2026-12-26T19:19:04.922920+00:00"
+  },
+  "movie:9714": {
+    "id": 9714,
+    "media_type": "movie",
+    "title": "나 홀로 집에 3",
+    "original_title": "Home Alone 3",
+    "poster_path": "/6MJimng1MriEwrou9Vl4WKdO7Pe.jpg",
+    "backdrop_path": "/oHsiqHajO9v8YTuonvcMCkxtpSq.jpg",
+    "vote_average": 5.278,
+    "vote_count": 3472,
+    "release_date": "1997-12-12",
+    "genres": [
+      "코미디",
+      "가족"
+    ],
+    "runtime": 102,
+    "overview": "국제 범죄 조직의 네 악당은 훔친 군사 기밀 칩을 무선 조종 자동차에 숨기지만 공항에서 가방이 뒤바뀌며 물건을 잃어버린다. 자동차는 시카고의 한 할머니를 거쳐 눈을 치워 준 대가로 장난감을 받은 여덟 살 소년 알렉스에게 들어간다. 수두 때문에 학교에 가지 못하고 혼자 집에 머물던 알렉스는 망원경으로 동네를 살피다가 남의 집을 뒤지는 수상한 사람들을 발견한다. 경찰에 신고해도 번번이 증거가 남지 않자 그는 장난감 자동차에 카메라를 달고 직접 악당들의 움직임을 확인한다. 범인들이 자신을 지켜보던 아이와 잃어버린 자동차의 위치를 알아내면서 조용하던 집이 다음 목표가 된다. 알렉스는 어른들의 도움을 기다리는 대신 집 안의 물건과 기발한 함정으로 네 침입자를 맞을 준비를 한다.",
+    "director": [
+      "Raja Gosnell"
+    ],
+    "cast": [
+      "앨릭스 D. 린츠",
+      "Olek Krupa",
+      "리아 킬스테트",
+      "레니 본돌런",
+      "데이비드 손턴",
+      "Haviland Morris",
+      "케빈 킬너",
+      "Marian Seldes",
+      "Seth Smith",
+      "스칼렛 요한슨"
+    ],
+    "trailer_key": "",
+    "homepage": "",
+    "cached_at": "2026-12-26T19:19:04.702801+00:00"
+  },
+  "movie:382399": {
+    "id": 382399,
+    "media_type": "movie",
+    "title": "하이 스트렁",
+    "original_title": "High Strung",
+    "poster_path": "/6OYMGZu9If2S73J6dbuIoDLykgf.jpg",
+    "backdrop_path": "/gcUOGVBi9iAJXqbEwoqkkuUsdCw.jpg",
+    "vote_average": 7.0,
+    "vote_count": 948,
+    "release_date": "2016-04-08",
+    "genres": [
+      "음악",
+      "로맨스",
+      "드라마"
+    ],
+    "runtime": 96,
+    "overview": "버스킹하는 바이올리니스트 조니와 예술학교에 갓 입학한 무용수 루비. 전혀 만날 일 없을 것만 같던 이들은 조니의 바이올린 도난 사건으로 가까워지고, 조니의 아랫집 이웃 스위치 스텝스 멤버들과 친해지면서 상금 2만 5천불의 경연대회에 참여하기로 마음 먹는데…",
+    "director": [
+      "Michael Damian"
+    ],
+    "cast": [
+      "Keenan Kampa",
+      "니콜라스 갈리친",
+      "미즈노 소노야",
+      "제인 시모어",
+      "Richard Southgate",
+      "폴 프리먼",
+      "마커스 엠마누엘 미첼",
+      "Maia Morgenstern",
+      "Anabel Kutay",
+      "John Silver"
+    ],
+    "trailer_key": "",
+    "homepage": "",
+    "cached_at": "2026-12-26T19:19:04.823130+00:00"
+  },
+  "tv:255055": {
+    "id": 255055,
+    "media_type": "tv",
+    "title": "DOC: 닥터 라슨",
+    "original_title": "Doc",
+    "poster_path": "/sZeGoeE4pfPClCLEZHuC8ocReOw.jpg",
+    "backdrop_path": "/iTt37Rl8AidvU5aQf5M4odroCuF.jpg",
+    "vote_average": 7.353,
+    "vote_count": 85,
+    "release_date": "2025-01-07",
+    "genres": [
+      "드라마"
+    ],
+    "runtime": null,
+    "overview": "교통사고로 8년의 기억을 잃은 닥터 라슨이 과거와 현재 사이에서 진실을 마주하며 삶을 재정립해 나가는 이야기",
+    "director": [],
+    "cast": [
+      "몰리 파커",
+      "오마 멧월리",
+      "Amirah Vann",
+      "Jon-Michael Ecker",
+      "펄리시티 허프먼",
+      "Sherilyn Allen"
+    ],
+    "trailer_key": "",
+    "homepage": "https://www.fox.com/detail/series/SER003214BDSJ/doc",
+    "cached_at": "2026-12-26T19:19:04.954843+00:00"
   }
 }
