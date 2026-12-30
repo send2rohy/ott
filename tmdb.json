@@ -1584,7 +1584,7 @@
     "poster_path": "/1pbtcqNDKeWErfsDQo82pTPXQjT.jpg",
     "backdrop_path": "/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
     "vote_average": 7.419,
-    "vote_count": 5294,
+    "vote_count": 5296,
     "release_date": "1999-01-31",
     "genres": [
       "애니메이션",
@@ -1603,7 +1603,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.fox.com/detail/series/SER000854XOPZ/family-guy",
-    "cached_at": "2026-12-29T21:46:23.848110+00:00"
+    "cached_at": "2026-12-30T21:07:41.965523+00:00"
   },
   "tv:1433": {
     "id": 1433,
@@ -4833,8 +4833,8 @@
     "original_title": "Harry Potter and the Goblet of Fire",
     "poster_path": "/uWPnKtu1eutmgBQ2hoWm0Xe8nfN.jpg",
     "backdrop_path": "/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg",
-    "vote_average": 7.803,
-    "vote_count": 23144,
+    "vote_average": 7.801,
+    "vote_count": 23203,
     "release_date": "2005-11-16",
     "genres": [
       "모험",
@@ -4859,7 +4859,7 @@
     ],
     "trailer_key": "uzZ_y3wShe0",
     "homepage": "",
-    "cached_at": "2026-12-23T20:29:10.243288+00:00"
+    "cached_at": "2026-12-30T21:07:42.111405+00:00"
   },
   "movie:936075": {
     "id": 936075,
@@ -5052,8 +5052,8 @@
     "original_title": "Home Alone",
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "vote_average": 7.5,
-    "vote_count": 13545,
+    "vote_average": 7.493,
+    "vote_count": 13557,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5078,7 +5078,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-29T21:46:23.401366+00:00"
+    "cached_at": "2026-12-30T21:07:41.646313+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5182,7 +5182,7 @@
     ],
     "trailer_key": "nLreMDr1Kzo",
     "homepage": "https://ktena.co.kr/bbs/board.php?bo_table=drama&wr_id=52",
-    "cached_at": "2026-12-23T20:29:10.071130+00:00"
+    "cached_at": "2026-12-30T21:07:41.732511+00:00"
   },
   "tv:300954": {
     "id": 300954,
@@ -6604,7 +6604,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tbs.co.jp/GIFT_tbs/",
-    "cached_at": "2026-12-29T21:46:23.013784+00:00"
+    "cached_at": "2026-12-30T21:07:41.414669+00:00"
   },
   "tv:239005": {
     "id": 239005,
@@ -6809,7 +6809,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-29T21:46:22.414488+00:00"
+    "cached_at": "2026-12-30T21:07:41.174375+00:00"
   },
   "movie:615457": {
     "id": 615457,
@@ -6961,7 +6961,7 @@
     "poster_path": "/33BXgcvSut4IMNiAxVqBDwxIljy.jpg",
     "backdrop_path": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
     "vote_average": 8.387,
-    "vote_count": 2398,
+    "vote_count": 2415,
     "release_date": "2021-08-31",
     "genres": [
       "코미디",
@@ -6978,7 +6978,7 @@
     ],
     "trailer_key": "dMOOUhY3jx0",
     "homepage": "https://www.hulu.com/series/only-murders-in-the-building-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
-    "cached_at": "2026-12-23T20:29:10.120646+00:00"
+    "cached_at": "2026-12-30T21:07:41.885701+00:00"
   },
   "movie:99861": {
     "id": 99861,
@@ -7141,7 +7141,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://program.imbc.com/challenge",
-    "cached_at": "2026-12-29T21:46:24.078732+00:00"
+    "cached_at": "2026-12-30T21:07:42.188189+00:00"
   },
   "tv:319744": {
     "id": 319744,
@@ -7412,7 +7412,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
-    "cached_at": "2026-12-24T20:30:09.071572+00:00"
+    "cached_at": "2026-12-30T21:07:41.807292+00:00"
   },
   "tv:71790": {
     "id": 71790,
@@ -7421,8 +7421,8 @@
     "original_title": "S.W.A.T.",
     "poster_path": "/eQOVfnoxU2q670BiFojrLC767vq.jpg",
     "backdrop_path": "/7j4ug9B6JXVeh5HhQjjPScrdj4Z.jpg",
-    "vote_average": 8.018,
-    "vote_count": 1642,
+    "vote_average": 8.016,
+    "vote_count": 1643,
     "release_date": "2017-11-02",
     "genres": [
       "범죄",
@@ -7443,7 +7443,7 @@
     ],
     "trailer_key": "",
     "homepage": "http://www.cbs.com/shows/swat/",
-    "cached_at": "2026-12-29T21:46:24.293727+00:00"
+    "cached_at": "2026-12-30T21:07:42.348762+00:00"
   },
   "movie:9714": {
     "id": 9714,
@@ -7749,7 +7749,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://info.tv.dmm.com/original/himachinojoou/",
-    "cached_at": "2026-12-29T21:46:24.189685+00:00"
+    "cached_at": "2026-12-30T21:07:42.265985+00:00"
   },
   "tv:130368": {
     "id": 130368,
@@ -7768,7 +7768,7 @@
     "runtime": 45,
     "overview": "무란일족이 월존인 '동방청창'에게 멸족당하고, 이 일족의 신녀가 만년 후에 천계에서 가장 낮은 단계인 선녀, '소란화'로 다시 태어난다. 그녀는 무심결에 호천탑에 있던 월존을 부활시킨다. 동방청창이 자유를 얻기 위해선 소란화가 가진 신녀의 혼을 희생시켜 봉인을 풀어야 한다. 이 와중에 사랑과는 인연을 끊었던 대목두가 상냥하고 귀여운 선녀를 사랑하게 되는데...",
     "director": [
-      "Zheng Yi",
+      "伊峥",
       "Qian Jing Wu"
     ],
     "cast": [
@@ -7785,7 +7785,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.netflix.com/title/81622849",
-    "cached_at": "2026-12-29T21:46:24.401116+00:00"
+    "cached_at": "2026-12-30T21:07:42.431698+00:00"
   },
   "movie:44945": {
     "id": 44945,
@@ -7821,7 +7821,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-29T21:46:22.525723+00:00"
+    "cached_at": "2026-12-30T21:07:41.256380+00:00"
   },
   "movie:1457866": {
     "id": 1457866,
@@ -7865,8 +7865,8 @@
     "original_title": "Give Me Some Sugah",
     "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
     "backdrop_path": "/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-    "vote_average": 7.652,
-    "vote_count": 105,
+    "vote_average": 7.653,
+    "vote_count": 108,
     "release_date": "2026-12-16",
     "genres": [
       "드라마"
@@ -7890,7 +7890,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-29T21:46:22.913343+00:00"
+    "cached_at": "2026-12-30T21:07:41.334557+00:00"
   },
   "tv:222371": {
     "id": 222371,
@@ -7926,7 +7926,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tv-asahi.co.jp/unknown/",
-    "cached_at": "2026-12-29T21:46:23.117184+00:00"
+    "cached_at": "2026-12-30T21:07:41.489122+00:00"
   },
   "movie:12445": {
     "id": 12445,
@@ -7962,5 +7962,39 @@
     "trailer_key": "tM7gsg1cGu0",
     "homepage": "",
     "cached_at": "2026-12-29T21:46:23.975294+00:00"
+  },
+  "movie:1436168": {
+    "id": 1436168,
+    "media_type": "movie",
+    "title": "사랑의 하츄핑: 고래보석의 전설",
+    "original_title": "사랑의 하츄핑: 고래보석의 전설",
+    "poster_path": "/tmV1b9s0zKtUx06pkYaRtBAz065.jpg",
+    "backdrop_path": "/mGC9sOyugcUELQ8LH2kl2kQXtFu.jpg",
+    "vote_average": 9.75,
+    "vote_count": 2,
+    "release_date": "2026-08-05",
+    "genres": [
+      "애니메이션",
+      "가족",
+      "모험",
+      "판타지"
+    ],
+    "runtime": 105,
+    "overview": "하츄핑과 단짝이 된 로미는 행복한 나날을 보내고 있지만 하고 싶은 일과 해야만 하는 일 사이에 매번 엄마(벨리타)와 의견이 달라 다투게 되고… 그러던 어느 날, 바다를 뒤흔드는 사건과 함께 엄마는 흔적도 없이 바닷속으로 사라진다. 한 마디 사과도, 한 번의 포옹도 건네지 못한 채 엄마를 잃은 로미. 처음 만나는 바다 앞에서 단짝 하츄핑, 바다소년 카이트, 세 마리의 티니핑들과 함께 용기를 내보는데… 찬란한 바다 도시, 거대한 심해 생명체들과 맞서야 하는 이들. 마침내 로미는 엄마가 한 번도 들려준 적 없던 비밀을 마주하게 된다.",
+    "director": [
+      "김수훈"
+    ],
+    "cast": [
+      "이지현",
+      "조경이",
+      "여민정",
+      "심규혁",
+      "유혜지",
+      "서다혜",
+      "장예나"
+    ],
+    "trailer_key": "AZUjS7hgHxI",
+    "homepage": "",
+    "cached_at": "2026-12-30T21:07:41.566307+00:00"
   }
 }
