@@ -1584,7 +1584,7 @@
     "poster_path": "/1pbtcqNDKeWErfsDQo82pTPXQjT.jpg",
     "backdrop_path": "/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
     "vote_average": 7.419,
-    "vote_count": 5296,
+    "vote_count": 5299,
     "release_date": "1999-01-31",
     "genres": [
       "애니메이션",
@@ -1603,7 +1603,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.fox.com/detail/series/SER000854XOPZ/family-guy",
-    "cached_at": "2026-12-30T21:07:41.965523+00:00"
+    "cached_at": "2026-12-31T21:15:14.564162+00:00"
   },
   "tv:1433": {
     "id": 1433,
@@ -3108,8 +3108,8 @@
     "original_title": "kiDnap GAME",
     "poster_path": "/uTr0dWaVwCVagjLNpZSBkZNTD2m.jpg",
     "backdrop_path": "/f2XoQ4503j04kyPFIA6qqweZaRE.jpg",
-    "vote_average": 6.0,
-    "vote_count": 2,
+    "vote_average": 5.8,
+    "vote_count": 4,
     "release_date": "2026-10-06",
     "genres": [
       "범죄",
@@ -3129,12 +3129,12 @@
       "Joel Torre",
       "นฤภรกมล ฉายแสง",
       "미츠시마 신노스케",
-      "邱士縉",
-      "사쿠라이 유키"
+      "사쿠라이 유키",
+      "岡崎紗絵"
     ],
     "trailer_key": "EwlvMXOjxn8",
     "homepage": "https://www.fujitv.co.jp/kidnap-game",
-    "cached_at": "2026-12-24T20:30:09.105819+00:00"
+    "cached_at": "2026-12-31T21:15:14.547349+00:00"
   },
   "movie:321612": {
     "id": 321612,
@@ -5052,8 +5052,8 @@
     "original_title": "Home Alone",
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "vote_average": 7.493,
-    "vote_count": 13557,
+    "vote_average": 7.494,
+    "vote_count": 13571,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5078,7 +5078,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-30T21:07:41.646313+00:00"
+    "cached_at": "2026-12-31T21:15:14.461123+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5087,8 +5087,8 @@
     "original_title": "Home Alone 2: Lost in New York",
     "poster_path": "/eUYFbtuSBuvihNmFgLJtl1Y54fE.jpg",
     "backdrop_path": "/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-    "vote_average": 6.817,
-    "vote_count": 11338,
+    "vote_average": 6.818,
+    "vote_count": 11352,
     "release_date": "1992-11-15",
     "genres": [
       "코미디",
@@ -5096,7 +5096,7 @@
       "모험"
     ],
     "runtime": 115,
-    "overview": "시카고에 살고 있는 케빈의 가족은 크리스마스에 플로리다에 가기로 되어있다. 그러나 공항의 소란 속에, 홀로 뉴욕행 비행기에 오르게 되어 거대한 도시에 혼자 남게 된 케빈은 기지를 발휘하여 아버지 카드로 플로리자 호텔에 묶게되고, 의심스러워 하는 종업원들을 멋지게 따돌린다. 한편, 감옥을 탈출한 2인조 강도 마브와 해리는 뉴욕의 장난감 가게를 털어 한 몫 잡을 꿈에 부풀어 있는데...",
+    "overview": "크리스마스를 앞두고 형 버즈의 짓궂은 장난 때문에 합창회를 망친 케빈은 혼자만 야단을 맞고 잔뜩 토라진다. 이튿날 가족은 플로리다로 떠나지만, 붐비는 공항에서 아빠와 같은 코트를 입은 남자를 따라간 케빈은 엉뚱하게도 뉴욕행 비행기에 오른다. 손에는 아빠의 지갑과 두둑한 현금이 든 가방이 있다. 기지를 발휘해 플라자 호텔의 스위트룸을 차지한 케빈은 룸서비스와 관광을 즐기며 꿈같은 휴가를 보낸다. 그러나 탈옥한 빈집털이범 해리와 마브도 뉴욕에 숨어들어 장난감 가게를 노리고 있었다. 길 한복판에서 두 도둑과 딱 마주친 케빈은 그들이 품은 원한이 조금도 식지 않았음을 알게 되는데...  \"집을 떠나도 녀석의 크리스마스는 만만치 않다\"",
     "director": [
       "크리스 콜럼버스"
     ],
@@ -5114,7 +5114,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-29T21:46:23.524321+00:00"
+    "cached_at": "2026-12-31T21:15:14.485407+00:00"
   },
   "movie:479718": {
     "id": 479718,
@@ -5478,8 +5478,8 @@
     "original_title": "Iron Man",
     "poster_path": "/ziReGUV3xURsWmcmsn2GOunPc0L.jpg",
     "backdrop_path": "/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
-    "vote_average": 7.669,
-    "vote_count": 29505,
+    "vote_average": 7.7,
+    "vote_count": 29599,
     "release_date": "2008-04-30",
     "genres": [
       "액션",
@@ -5505,7 +5505,7 @@
     ],
     "trailer_key": "hgCmHTDMZig",
     "homepage": "",
-    "cached_at": "2026-12-20T19:08:54.020506+00:00"
+    "cached_at": "2026-12-31T21:15:14.506699+00:00"
   },
   "movie:569094": {
     "id": 569094,
@@ -5797,8 +5797,8 @@
     "original_title": "The Fantastic 4: First Steps",
     "poster_path": "/vXvcMeUL6dGr9iBhNOMG3SPRHGA.jpg",
     "backdrop_path": "/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-    "vote_average": 6.916,
-    "vote_count": 4419,
+    "vote_average": 6.91,
+    "vote_count": 4471,
     "release_date": "2025-07-23",
     "genres": [
       "SF",
@@ -5824,7 +5824,7 @@
     ],
     "trailer_key": "ZltyHct1UV4",
     "homepage": "",
-    "cached_at": "2026-12-24T20:30:08.839364+00:00"
+    "cached_at": "2026-12-31T21:15:14.442476+00:00"
   },
   "movie:566525": {
     "id": 566525,
@@ -6170,9 +6170,9 @@
     "title": "스파이더맨: 브랜드 뉴 데이",
     "original_title": "Spider-Man: Brand New Day",
     "poster_path": "/mt6uZzy7DAsncHlGGzMsyNgLR6v.jpg",
-    "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-    "vote_average": 8.403,
-    "vote_count": 7859,
+    "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+    "vote_average": 8.395,
+    "vote_count": 8023,
     "release_date": "2026-07-29",
     "genres": [
       "SF",
@@ -6198,7 +6198,7 @@
     ],
     "trailer_key": "KRarob7gwC4",
     "homepage": "",
-    "cached_at": "2026-12-24T20:30:08.589614+00:00"
+    "cached_at": "2026-12-31T21:15:14.364752+00:00"
   },
   "movie:1458300": {
     "id": 1458300,
@@ -6604,7 +6604,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tbs.co.jp/GIFT_tbs/",
-    "cached_at": "2026-12-30T21:07:41.414669+00:00"
+    "cached_at": "2026-12-31T21:15:14.402172+00:00"
   },
   "tv:239005": {
     "id": 239005,
@@ -6809,7 +6809,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-30T21:07:41.174375+00:00"
+    "cached_at": "2026-12-31T21:15:14.326616+00:00"
   },
   "movie:615457": {
     "id": 615457,
@@ -7141,7 +7141,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://program.imbc.com/challenge",
-    "cached_at": "2026-12-30T21:07:42.188189+00:00"
+    "cached_at": "2026-12-31T21:15:14.580766+00:00"
   },
   "tv:319744": {
     "id": 319744,
@@ -7821,7 +7821,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-30T21:07:41.256380+00:00"
+    "cached_at": "2026-12-31T21:15:14.343769+00:00"
   },
   "movie:1457866": {
     "id": 1457866,
@@ -7865,13 +7865,13 @@
     "original_title": "Give Me Some Sugah",
     "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
     "backdrop_path": "/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-    "vote_average": 7.653,
-    "vote_count": 108,
+    "vote_average": 7.6,
+    "vote_count": 114,
     "release_date": "2026-12-16",
     "genres": [
       "드라마"
     ],
-    "runtime": 99,
+    "runtime": 98,
     "overview": "레노어 린지의 놀라운 실화를 바탕으로 한 \"기브 미 섬 슈가\". 시카고의 한 베이커리 주인이 믿기지 않는 놀라운 사실을 알게 된 후, 이를 계기로 잃어버린 시간을 되찾고 오랜 상처를 치유하며 삶의 뜻밖의 기적 속에서 새로운 의미를 찾아가는 이야기가 펼쳐진다.",
     "director": [
       "타샤 스미스"
@@ -7890,7 +7890,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-30T21:07:41.334557+00:00"
+    "cached_at": "2026-12-31T21:15:14.382238+00:00"
   },
   "tv:222371": {
     "id": 222371,
@@ -7909,8 +7909,8 @@
     "runtime": 54,
     "overview": "서로에게 말할 수 없는 비밀을 안고 있는 연인이 사는 마을에서 피가 전부 사라진 시체들이 발견되는 연쇄살인 사건이 일어나면서 서로가 감추고 있던 어두운 진실이 차례로 얽히게 되는 러브 서스펜스극",
     "director": [
-      "瑠東東一郎",
-      "金井紘"
+      "金井紘",
+      "瑠東東一郎"
     ],
     "cast": [
       "타카하타 미츠키",
@@ -7926,7 +7926,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tv-asahi.co.jp/unknown/",
-    "cached_at": "2026-12-30T21:07:41.489122+00:00"
+    "cached_at": "2026-12-31T21:15:14.420072+00:00"
   },
   "movie:12445": {
     "id": 12445,
@@ -7996,5 +7996,125 @@
     "trailer_key": "AZUjS7hgHxI",
     "homepage": "",
     "cached_at": "2026-12-30T21:07:41.566307+00:00"
+  },
+  "tv:246748": {
+    "id": 246748,
+    "media_type": "tv",
+    "title": "폭군",
+    "original_title": "폭군",
+    "poster_path": "/vuZfYRDXQsUZ1YbrXBSI3Cs2BeY.jpg",
+    "backdrop_path": "/47fLewzHRpL4vbcaHqQUZhOVF5C.jpg",
+    "vote_average": 7.159,
+    "vote_count": 69,
+    "release_date": "2024-08-14",
+    "genres": [
+      "Action & Adventure",
+      "드라마",
+      "Sci-Fi & Fantasy"
+    ],
+    "runtime": 170,
+    "overview": "국가 정보기관 내부의 비밀 조직이 극비리에 개발해 온 초인 유전자 약물 '폭군 프로그램'. 미국 정보기관이 그 존재를 눈치채고 폐기를 요구하자, 프로그램의 설계자인 최 국장은 마지막 샘플만은 지켜 내기 위해 움직인다. 샘플 탈취를 의뢰받은 금고 기술자 채자경은 이송 차량을 습격해 임무를 완수하지만, 의뢰인의 배신으로 죽음의 문턱까지 내몰린다. 샘플이 배달 사고로 행방을 감추자 각기 다른 목적을 품은 자들이 몰려든다. 프로그램의 완전한 폐기를 위해 한국에 들어온 미국 측 요원 폴, 그리고 관련된 모든 흔적을 지우라는 지시를 받은 은퇴한 청소부 임상까지. 복수를 다짐하며 살아 돌아온 자경을 중심으로 샘플을 둘러싼 피비린내 나는 추격전이 시작된다.",
+    "director": [],
+    "cast": [
+      "차승원",
+      "김선호",
+      "김강우",
+      "조윤수",
+      "무진성",
+      "김주헌",
+      "이기영",
+      "조용근",
+      "저스틴 하비"
+    ],
+    "trailer_key": "40o3rZoW8bk",
+    "homepage": "https://www.disneyplus.com/series/the-tyrant/32FasJr81JkK",
+    "cached_at": "2026-12-31T21:15:14.525382+00:00"
+  },
+  "tv:66573": {
+    "id": 66573,
+    "media_type": "tv",
+    "title": "굿 플레이스",
+    "original_title": "The Good Place",
+    "poster_path": "/sxc7HP4coIrlnft9L4wpvDXih7D.jpg",
+    "backdrop_path": "/tZmlWeFEMvxrjJhBJJcLNXpSRiG.jpg",
+    "vote_average": 7.959,
+    "vote_count": 2198,
+    "release_date": "2016-09-19",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "코미디"
+    ],
+    "runtime": 22,
+    "overview": "살아생전 자기밖에 모르던 그녀. 착하게 살아야 천당 간다더니 그 반대가 되어 버렸다! 사후 세계의 '굿 플레이스'에 남기 위한, 개과천선 프로젝트 하나 둘 셋!",
+    "director": [],
+    "cast": [
+      "크리스틴 벨",
+      "테드 댄슨",
+      "윌리엄 잭슨 하퍼",
+      "자밀라 자밀",
+      "매니 자신토",
+      "달시 카르던"
+    ],
+    "trailer_key": "",
+    "homepage": "http://www.nbc.com/the-good-place",
+    "cached_at": "2026-12-31T21:15:14.597283+00:00"
+  },
+  "tv:319800": {
+    "id": 319800,
+    "media_type": "tv",
+    "title": "NCIS 뉴욕",
+    "original_title": "NCIS: New York",
+    "poster_path": "/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+    "backdrop_path": "/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
+    "vote_average": 6.7,
+    "vote_count": 19,
+    "release_date": "2026-10-06",
+    "genres": [
+      "범죄",
+      "드라마"
+    ],
+    "runtime": null,
+    "overview": "고향 뉴욕으로 돌아온 NCIS의 전설적인 특수 요원 샘. 그는 NCIS 뉴욕 지부에서 능글맞은 요원 닉과 파트너가 되어 새 팀을 함께 이끌며, 세계에서 손꼽히게 중요한 도시이자 항구인 뉴욕을 지키는 중대한 임무를 맡는다.",
+    "director": [],
+    "cast": [
+      "LL 쿨 J",
+      "스콧 칸",
+      "제니퍼 빌즈",
+      "Jacqueline Byers",
+      "Devin Druid",
+      "Shane Harper"
+    ],
+    "trailer_key": "",
+    "homepage": "https://www.cbs.com/shows/ncis-new-york",
+    "cached_at": "2026-12-31T21:15:14.614083+00:00"
+  },
+  "tv:58841": {
+    "id": 58841,
+    "media_type": "tv",
+    "title": "시카고 PD",
+    "original_title": "Chicago P.D.",
+    "poster_path": "/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
+    "backdrop_path": "/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
+    "vote_average": 8.417,
+    "vote_count": 2669,
+    "release_date": "2014-01-08",
+    "genres": [
+      "범죄",
+      "드라마"
+    ],
+    "runtime": null,
+    "overview": "시카고 경찰들의 이야기. 일선에서 직접 범죄자들과 싸우는 제복 경찰들과, 조직범죄나 마약밀매 등의 범죄를 조사하는 정보팀 소속 대원들의 활약을 그린다.",
+    "director": [],
+    "cast": [
+      "Jason Beghe",
+      "Marina Squerciati",
+      "패트릭 존 플러거",
+      "Benjamin Levy Aguilar",
+      "Arienne Mandi",
+      "Amy Morton"
+    ],
+    "trailer_key": "",
+    "homepage": "http://www.nbc.com/chicago-pd",
+    "cached_at": "2026-12-31T21:15:14.631441+00:00"
   }
 }
