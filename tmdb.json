@@ -1336,8 +1336,8 @@
     "original_title": "가족계획",
     "poster_path": "/3Ee1rjX1aycWOHQux9rzLMVWNnt.jpg",
     "backdrop_path": "/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
-    "vote_average": 8.048,
-    "vote_count": 42,
+    "vote_average": 8.1,
+    "vote_count": 45,
     "release_date": "2024-11-29",
     "genres": [
       "드라마",
@@ -1346,7 +1346,7 @@
       "미스터리"
     ],
     "runtime": null,
-    "overview": "기억을 자유자재로 편집할 수 있는 특수한 능력을 가진 엄마가 가족들과 합심하여 악당들에게 지옥을 선사하는 이야기",
+    "overview": "노란 승합차 지붕에 동물병원 간판을 얹고 금수시로 이사 온 다섯 식구. 무뚝뚝한 엄마 영수와 걱정 많은 아빠 철희, 능청스러운 할아버지 강성, 고등학생 쌍둥이 지훈과 지우는 여느 가족처럼 보이지만 사실 피 한 방울 섞이지 않았다. 사람의 기억을 마음대로 고쳐 쓰는 영수는 인간 병기를 길러 내는 비밀 기관 특교대에서 자랐고, 갓난아기였던 쌍둥이를 품에 안은 채 철희, 강성과 함께 그곳을 탈출했다. 추적을 피해 조용히 살아가려던 이들의 바람은 도시에서 실종 사건이 일어나면서 흔들린다. 악인들이 가족의 울타리를 건드리는 순간, 영수는 그들을 집으로 데려와 누구도 상상하지 못한 방식으로 벌하기 시작한다.  \"우리 집 교육 방침, 나쁜 놈은 엄마가 해결한다\"",
     "director": [],
     "cast": [
       "배두나",
@@ -1362,7 +1362,7 @@
     ],
     "trailer_key": "AO6xpxNyqdg",
     "homepage": "",
-    "cached_at": "2026-12-25T20:27:02.549221+00:00"
+    "cached_at": "2027-01-01T21:38:01.471249+00:00"
   },
   "movie:447273": {
     "id": 447273,
@@ -1583,8 +1583,8 @@
     "original_title": "Family Guy",
     "poster_path": "/1pbtcqNDKeWErfsDQo82pTPXQjT.jpg",
     "backdrop_path": "/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
-    "vote_average": 7.419,
-    "vote_count": 5299,
+    "vote_average": 7.42,
+    "vote_count": 5301,
     "release_date": "1999-01-31",
     "genres": [
       "애니메이션",
@@ -1603,7 +1603,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.fox.com/detail/series/SER000854XOPZ/family-guy",
-    "cached_at": "2026-12-31T21:15:14.564162+00:00"
+    "cached_at": "2027-01-01T21:38:01.337937+00:00"
   },
   "tv:1433": {
     "id": 1433,
@@ -1640,14 +1640,14 @@
     "original_title": "Grey's Anatomy",
     "poster_path": "/lCUvpSvjAPU82HvJ8XfR74Chv5r.jpg",
     "backdrop_path": "/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
-    "vote_average": 8.2,
-    "vote_count": 11188,
+    "vote_average": 8.196,
+    "vote_count": 11190,
     "release_date": "2005-03-27",
     "genres": [
       "드라마"
     ],
     "runtime": null,
-    "overview": "시애틀에 있는 병원 의사들의 삶에 대한 이야기. 의사로서의 감정과 개인적인 감정에 대한 묘사가 적절히 조화를 이루어 그려진다. 인턴이지만 결국 레지던트가 되는 메러디스 그레이는 시애틀 병원의 동료 의사들과 함께 사적, 직업적인 열정에 휩쓸리는 자신을 발견한다.",
+    "overview": "전설적인 외과 의사의 딸 메러디스 그레이가 시애틀 그레이스 병원에서 인턴 생활을 시작한다. 첫 근무는 무려 48시간. 승부욕 강한 크리스티나, 모델 출신의 이지, 다정하지만 서툰 조지, 거만한 알렉스가 수술실에 먼저 들어가려고 경쟁하고, 호랑이 같은 레지던트 베일리는 숨 돌릴 틈조차 주지 않는다. 생사가 오가는 병실에서 실수하고 좌절하는 동안 경쟁자들은 어느새 서로를 버티게 하는 동료가 되어 간다. 하지만 메러디스에게는 어머니의 이름만큼이나 난처한 문제가 하나 더 있다. 전날 밤 술집에서 만나 하룻밤을 보낸 남자가 하필이면 그녀의 상사, 신경외과 의사 데릭 셰퍼드였는데...  \"심장을 고치는 법은 배워도, 마음을 다루는 법은 배운 적 없다\"",
     "director": [],
     "cast": [
       "엘렌 폼페오",
@@ -1663,7 +1663,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://abc.com/show/b7d90f97-dbb2-4ab5-b141-f9cbeae53581",
-    "cached_at": "2026-12-29T00:07:20.762634+00:00"
+    "cached_at": "2027-01-01T21:38:01.413898+00:00"
   },
   "tv:1911": {
     "id": 1911,
@@ -5053,7 +5053,7 @@
     "poster_path": "/vqe3WPiHAgCiAHXGVHSJPDG9OgO.jpg",
     "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
     "vote_average": 7.494,
-    "vote_count": 13571,
+    "vote_count": 13584,
     "release_date": "1990-11-16",
     "genres": [
       "코미디",
@@ -5078,7 +5078,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-31T21:15:14.461123+00:00"
+    "cached_at": "2027-01-01T21:38:01.045970+00:00"
   },
   "movie:772": {
     "id": 772,
@@ -5833,8 +5833,8 @@
     "original_title": "Shang-Chi and the Legend of the Ten Rings",
     "poster_path": "/14L4NGrqO4r7gJtVRiSRP5rNsL5.jpg",
     "backdrop_path": "/zxWAv1A34kdYslBi4ekMDtgIGUt.jpg",
-    "vote_average": 7.469,
-    "vote_count": 11177,
+    "vote_average": 7.468,
+    "vote_count": 11230,
     "release_date": "2021-09-01",
     "genres": [
       "액션",
@@ -5842,7 +5842,7 @@
       "판타지"
     ],
     "runtime": 132,
-    "overview": "초인적인 능력을 가진 텐 링즈의 힘으로 수세기 동안 어둠의 세상을 지배해 온 웬우. 샹치는 아버지 웬우 밑에서 암살자로 훈련을 받았지만 이를 거부하고 평범함 삶을 선택한다. 샌프란시스코로 떠나와 자신의 진짜 이름을 숨긴 채 션이란 가명으로 살아가는 샹치. 웬우가 수장으로 있는 조직 텐 링즈의 일원인 레이저 피스트가 찾아와 샹치의 펜던트를 훔쳐가자 샹치는 친구 케이티와 함께 연이 끊겼던 동생 샤링을 염려하며 그녀가 숨어 지내는 마카오로 찾아간다. 텐 링즈의 마법 같은 힘을 통해 수천년 동안 지구의 역사를 혼란에 빠뜨렸던 웬우는 자신의 아들딸을 다시 불러들여 새로운 계략을 꾸민다.",
+    "overview": "샌프란시스코에서 주차 대행 일을 하는 숀은 단짝 케이티와 평범한 나날을 보낸다. 그런데 여느 때처럼 올라탄 버스에서 괴한들이 어머니가 남긴 펜던트를 노리고 덤벼들자, 숀은 믿을 수 없는 무술로 그들을 상대한다. 놀란 케이티 앞에서 그는 오래 숨겨 온 진짜 이름을 밝힌다. 샹치. 열 개의 고리에 깃든 힘으로 긴 세월 어둠의 조직 텐 링즈를 이끌어 온 웬우의 아들이자, 암살자로 길러지다 달아난 소년이었다. 같은 펜던트를 지닌 여동생 샤링도 위험하다고 직감한 그는 케이티와 함께 마카오로 날아간다. 그러나 오빠에게 버림받았다고 여겨 온 샤링의 눈빛은 차갑고, 남매 앞에 아버지 웬우가 다시 모습을 드러내는데...  \"이름은 버릴 수 있어도 핏줄은 버릴 수 없다\"",
     "director": [
       "데스틴 대니얼 크레턴"
     ],
@@ -5860,7 +5860,7 @@
     ],
     "trailer_key": "Pj7CadRf82k",
     "homepage": "",
-    "cached_at": "2026-12-24T20:30:08.943254+00:00"
+    "cached_at": "2027-01-01T21:38:01.261478+00:00"
   },
   "tv:4574": {
     "id": 4574,
@@ -6604,7 +6604,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tbs.co.jp/GIFT_tbs/",
-    "cached_at": "2026-12-31T21:15:14.402172+00:00"
+    "cached_at": "2027-01-01T21:38:00.888095+00:00"
   },
   "tv:239005": {
     "id": 239005,
@@ -6809,7 +6809,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-31T21:15:14.326616+00:00"
+    "cached_at": "2027-01-01T21:38:00.646297+00:00"
   },
   "movie:615457": {
     "id": 615457,
@@ -6988,7 +6988,7 @@
     "poster_path": "/y8pY5MIzpPAnF5vYUNm1tw1AzL3.jpg",
     "backdrop_path": "/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
     "vote_average": 7.276,
-    "vote_count": 25624,
+    "vote_count": 25675,
     "release_date": "2015-04-22",
     "genres": [
       "액션",
@@ -6996,7 +6996,7 @@
       "SF"
     ],
     "runtime": 141,
-    "overview": "토니 스타크는 뉴욕전쟁 때와 같은 사태가 벌어지지 않도록 한때 가동하려다 중단된 휴면 상태의 평화 유지 프로그램을 작동 시키려 한다. 배너 박사와 함께 지구를 지킬 최강의 인공지능 울트론을 탄생시키게 되지만, 울트론은 예상과 다르게 지배를 벗어나 폭주하기 시작하고 어벤져스는 지구의 운명이 걸린 거대한 시험대에 오르게 된다. 울트론이 자신을 복제해 위협을 가하자 이를 저지하기 위해 아이언맨, 캡틴 아메리카, 토르, 헐크, 블랙위도우, 호크아이 등으로 구성된 어벤져스와 새로 합류하게 되는 퀵 실버, 스칼렛 위치 남매와 불안한 동맹을 맺는다.",
+    "overview": "어벤져스는 하이드라의 비밀 기지를 습격해 로키의 창을 되찾는다. 그곳에서 토니 스타크는 완다가 건 환각에 빠져 동료들이 모두 쓰러진 미래를 본다. 두려움에 사로잡힌 그는 배너 박사와 함께 창에 깃든 힘으로 지구를 지킬 인공지능 '울트론'을 만들려 한다. 그러나 스스로 깨어난 울트론은 인류의 역사를 훑어본 뒤 평화를 가로막는 존재가 바로 인간이라고 결론짓는다. 울트론은 스타크에게 원한을 품은 완다와 피에트로 남매를 끌어들여 영웅들의 마음부터 무너뜨린다. 서로를 향한 믿음마저 흔들리는 어벤져스는 자신들이 불러낸 재앙을 막아 낼 수 있을까?  \"평화를 위해 만든 방패가 인류를 겨눈다\"",
     "director": [
       "조스 웨던"
     ],
@@ -7014,7 +7014,7 @@
     ],
     "trailer_key": "xmYifU6bjro",
     "homepage": "",
-    "cached_at": "2026-12-25T20:27:02.416366+00:00"
+    "cached_at": "2027-01-01T21:38:01.162112+00:00"
   },
   "tv:344555": {
     "id": 344555,
@@ -7141,7 +7141,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://program.imbc.com/challenge",
-    "cached_at": "2026-12-31T21:15:14.580766+00:00"
+    "cached_at": "2027-01-01T21:38:01.541798+00:00"
   },
   "tv:319744": {
     "id": 319744,
@@ -7821,7 +7821,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-31T21:15:14.343769+00:00"
+    "cached_at": "2027-01-01T21:38:00.736691+00:00"
   },
   "movie:1457866": {
     "id": 1457866,
@@ -7865,8 +7865,8 @@
     "original_title": "Give Me Some Sugah",
     "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
     "backdrop_path": "/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-    "vote_average": 7.6,
-    "vote_count": 114,
+    "vote_average": 7.653,
+    "vote_count": 118,
     "release_date": "2026-12-16",
     "genres": [
       "드라마"
@@ -7890,7 +7890,7 @@
     ],
     "trailer_key": "",
     "homepage": "",
-    "cached_at": "2026-12-31T21:15:14.382238+00:00"
+    "cached_at": "2027-01-01T21:38:00.826795+00:00"
   },
   "tv:222371": {
     "id": 222371,
@@ -7909,8 +7909,8 @@
     "runtime": 54,
     "overview": "서로에게 말할 수 없는 비밀을 안고 있는 연인이 사는 마을에서 피가 전부 사라진 시체들이 발견되는 연쇄살인 사건이 일어나면서 서로가 감추고 있던 어두운 진실이 차례로 얽히게 되는 러브 서스펜스극",
     "director": [
-      "金井紘",
-      "瑠東東一郎"
+      "瑠東東一郎",
+      "金井紘"
     ],
     "cast": [
       "타카하타 미츠키",
@@ -7926,7 +7926,7 @@
     ],
     "trailer_key": "",
     "homepage": "https://www.tv-asahi.co.jp/unknown/",
-    "cached_at": "2026-12-31T21:15:14.420072+00:00"
+    "cached_at": "2027-01-01T21:38:00.956814+00:00"
   },
   "movie:12445": {
     "id": 12445,
@@ -8115,6 +8115,67 @@
     ],
     "trailer_key": "",
     "homepage": "http://www.nbc.com/chicago-pd",
-    "cached_at": "2026-12-31T21:15:14.631441+00:00"
+    "cached_at": "2027-01-01T21:38:01.600176+00:00"
+  },
+  "tv:124101": {
+    "id": 124101,
+    "media_type": "tv",
+    "title": "나의 직장상사는 코미디언",
+    "original_title": "Hacks",
+    "poster_path": "/qxexf66Mqxub05VuRKOL2U0qJtP.jpg",
+    "backdrop_path": "/bbAR4qKxjnjyKAt4YMrL725Mtfw.jpg",
+    "vote_average": 7.6,
+    "vote_count": 432,
+    "release_date": "2021-05-13",
+    "genres": [
+      "코미디",
+      "드라마"
+    ],
+    "runtime": null,
+    "overview": "나이도 취향도 웃음 코드도 모두 다르지만 웃겨야만 한다는 목표는 같은 전설적인 스탠딩 코미디언 데버라와 젊은 작가 에이바의 우정 그리고 티키타카를 그린 코미디 드라마.",
+    "director": [],
+    "cast": [
+      "진 스마트",
+      "해나 아인바인더",
+      "칼 클레몬스 홉킨스",
+      "Paul W. Downs",
+      "Megan Stalter",
+      "Mark Indelicato",
+      "로즈 엡두"
+    ],
+    "trailer_key": "1qIczW4sv6M",
+    "homepage": "https://www.hbomax.com/shows/hacks/67e940b7-aab2-46ce-a62b-c7308cde9de7",
+    "cached_at": "2027-01-01T21:38:01.680084+00:00"
+  },
+  "tv:2734": {
+    "id": 2734,
+    "media_type": "tv",
+    "title": "로 앤 오더: 성범죄전담반",
+    "original_title": "Law & Order: Special Victims Unit",
+    "poster_path": "/7a8WhPYJU7fNFnES90QL5Oiq6Xj.jpg",
+    "backdrop_path": "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+    "vote_average": 7.961,
+    "vote_count": 4462,
+    "release_date": "1999-09-20",
+    "genres": [
+      "범죄",
+      "드라마",
+      "미스터리"
+    ],
+    "runtime": null,
+    "overview": "추악한 성범죄를 수사하는 뉴욕 경찰 성범죄전담수사반의 활약을 그린 드라마.",
+    "director": [],
+    "cast": [
+      "마리슈카 하기테이",
+      "아이스-티",
+      "켈리 기디시",
+      "피터 스카나비노",
+      "Aimé Donna Kelly",
+      "Kevin Kane",
+      "Corey Cott"
+    ],
+    "trailer_key": "",
+    "homepage": "http://www.nbc.com/law-and-order-special-victims-unit",
+    "cached_at": "2027-01-01T21:38:01.836328+00:00"
   }
 }
